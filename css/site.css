@@ -99,3 +99,13 @@ details > summary::-webkit-details-marker { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .roll-up, .roll-down { animation: none; }
 }
+
+/* Dual Diagnosis "Substance Use Disorders" tabs (CSS-only): each tab is a radio; show the panel
+   whose data-sud matches the checked one. */
+.sud-panel { display: none; }
+.sud:has(input[value="alcohol"]:checked) [data-sud="alcohol"],
+.sud:has(input[value="opioid"]:checked) [data-sud="opioid"],
+.sud:has(input[value="cannabis"]:checked) [data-sud="cannabis"],
+.sud:has(input[value="stimulant"]:checked) [data-sud="stimulant"],
+.sud:has(input[value="benzodiazepine"]:checked) [data-sud="benzodiazepine"],
+.sud:has(input[value="other"]:checked) [data-sud="other"] { display: flex; }

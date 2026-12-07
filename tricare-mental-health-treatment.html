@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRICARE Mental Health Treatment in Los Angeles | NuView</title>
+  <meta name="description" content="Outpatient mental health treatment in Los Angeles for TRICARE beneficiaries. NuView is in network for the TRICARE West Region through TriWest. PHP, IOP and telehealth, with free benefits verification." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#1c837a', dark: '#015049' },
+            ink: '#141515',
+            mint: '#f0fffe',
+            muted: '#7b7d7b',
+            field: '#e7e9ea',
+          },
+          fontFamily: {
+            serif: ['Baskervville', 'Georgia', 'serif'],
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          keyframes: {
+            marquee: { '0%': { transform: 'translateX(0)' }, '100%': { transform: 'translateX(-50%)' } },
+            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(10px)' } },
+          },
+          animation: {
+            marquee: 'marquee 30s linear infinite',
+            float: 'float 2.4s ease-in-out infinite',
+          },
+        },
+      },
+    };
+  </script>
+  <style type="text/tailwindcss">
+    @layer components {
+      .wrap { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-20; }
+      .h2 { @apply font-serif font-normal text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[54px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
+      .body-text { @apply text-base leading-[26px] sm:text-[18px] sm:leading-[28px]; }
+      .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-b-4 px-6 py-5 text-sm font-semibold uppercase leading-4 transition-colors sm:px-10; }
+      .btn-primary { @apply btn border-brand border-b-brand-dark bg-brand text-white hover:bg-[#17736b]; }
+      .btn-outline { @apply btn border-ink text-ink hover:bg-ink/5; }
+      .btn-white { @apply btn border-white border-b-ink bg-white text-ink drop-shadow-[0_4px_8px_rgba(0,0,0,0.1)] hover:bg-mint; }
+      .btn-outline-white { @apply btn border-white text-white hover:bg-white/10; }
+      .btn-pair { @apply grid w-full grid-cols-1 gap-4 sm:flex sm:w-auto sm:flex-wrap sm:gap-5; } /* mobile: equal full-width stack; sm+: Figma widths */
+      .pill { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand/10 py-1.5 pl-3 pr-3.5 text-[13px] font-medium uppercase leading-5 tracking-[1.3px] text-brand; }
+      .arrow-btn { @apply flex size-11 shrink-0 items-center justify-center rounded-full transition disabled:opacity-40 max-sm:[&>img]:size-5 sm:size-14; } /* smaller on mobile */
+      .arrow-prev { @apply arrow-btn border border-brand/35 bg-white hover:bg-mint; }
+      .arrow-next { @apply arrow-btn bg-brand hover:bg-[#17736b]; }
+    }
+  </style>
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+
+<body class="bg-mint font-sans text-ink antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header class="group/header sticky top-0 z-50">
+    <div class="mx-auto max-w-[1440px] px-4 py-3 sm:px-8 sm:py-4 xl:px-12">
+      <div class="flex items-center justify-between gap-4 rounded-[20px] bg-white/70 p-2 backdrop-blur-md">
+        <a href="index.html" class="shrink-0 pl-1">
+          <img src="assets/nuview-logo.svg" alt="NuView Treatment Center" width="192" height="47" class="h-9 w-auto sm:h-[46.75px]" />
+        </a>
+
+        <nav class="hidden items-center gap-4 xl:flex min-[1400px]:gap-6" aria-label="Main">
+          <a href="who-we-are.html" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="tel:3233077997" class="btn-primary !px-5 !py-4 sm:!px-10 sm:!py-5" aria-label="Call (323) 307-7997">
+            <img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />
+          </a>
+          <label class="flex size-12 cursor-pointer items-center justify-center rounded-xl text-ink hover:bg-ink/5 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 xl:hidden">
+          <input id="menu-toggle" type="checkbox" class="sr-only" aria-controls="mobile-menu" aria-label="Menu" />
+            <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </label>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="mt-2 hidden rounded-[20px] bg-white p-3 shadow-[0_0_50px_rgba(0,0,0,0.08)] max-xl:group-has-[#menu-toggle:checked]/header:block" aria-label="Mobile">
+        <a href="who-we-are.html" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative isolate overflow-x-clip bg-mint">
+
+    <!-- ============ PAGE HERO ============ -->
+    <section class="wrap pb-16 pt-4 sm:pt-6 lg:pb-24 xl:pb-[120px] xl:pt-8">
+      <div class="relative overflow-hidden rounded-3xl border border-brand/[0.12] bg-gradient-to-r from-[#e2f6f4] to-[#f6fdfc] px-5 py-12 sm:px-10 sm:py-16 lg:rounded-[32px] xl:pl-16 xl:pr-14">
+        <div class="relative z-10 mx-auto flex max-w-[1160px] flex-col items-center gap-6 text-center">
+          <h1 class="font-serif text-[36px] font-normal leading-[1.2] text-[#212321] sm:text-5xl xl:text-[56px] xl:leading-[1.12]">TRICARE <span class="italic">Mental Health Treatment</span> in Los Angeles</h1>
+          <div class="flex flex-col gap-3 text-base leading-[1.65] text-[#212321]/85">
+            <p>If you're a TRICARE beneficiary looking for mental health support, you don't have to figure out your treatment options or insurance requirements on your own.</p>
+            <p>NuView provides outpatient mental health treatment in Los Angeles and is in-network for the TRICARE West Region through TriWest, subject to your specific plan and any applicable referral or authorization requirements. Our admissions team can verify your benefits and help you understand what to expect before treatment begins.</p>
+          </div>
+          <div class="btn-pair sm:justify-center sm:gap-4">
+            <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Speak with Admissions</a>
+            <a href="#verify-insurance" class="btn-outline"><img src="assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a>
+          </div>
+          <p class="rounded-lg bg-ink/[0.06] px-3.5 py-2 text-[13px] leading-5 text-ink/80">Clinically reviewed by <a href="https://nuviewtreatment.com/our-staff/linda-whiteside" target="_blank" rel="noopener" class="font-semibold text-brand hover:underline">Linda Whiteside, MA, LPCC</a> | Updated <time datetime="2026-10-28">28 October 2026</time></p>
+          <!-- Accreditation badges -->
+          <ul class="flex flex-wrap items-center justify-center gap-6 sm:gap-8" aria-label="Accreditations">
+            <li><a href="https://www.jointcommission.org/en-us/about-us/recognizing-excellence/find-accredited-organizations/677132" target="_blank" rel="noopener"><img src="assets/badge-jointcommission.png" alt="The Joint Commission Gold Seal of Approval" class="size-16 object-contain sm:size-20" /></a></li>
+            <li><a href="https://www.legitscript.com/websites/?checker_keywords=nuviewtreatment.com" target="_blank" rel="noopener"><img src="assets/badge-legitscript.png" alt="LegitScript Certified" class="h-16 w-[59px] object-contain sm:h-20 sm:w-[74px]" /></a></li>
+            <li><a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="relative block h-16 w-[62px] overflow-hidden sm:h-20 sm:w-[77px]"><img src="assets/accr-6.png" alt="California DHCS" class="absolute max-w-none" style="height:100%;left:-106.52%;top:-1.39%;width:313.04%" /></a></li>
+            <li><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" target="_blank" rel="noopener" class="relative block h-16 w-[98px] overflow-hidden sm:h-20 sm:w-[123px]" aria-label="TriWest Healthcare Alliance"><span class="absolute overflow-hidden" style="inset:27.65% 1.77% 27.35% 0.61%"><img src="assets/logo-tricare.png" alt="TriWest Healthcare Alliance" class="absolute max-w-none" style="height:333.33%;left:0;top:-116.67%;width:100%" /></span></a></li>
+          </ul>
+        </div>
+        <!-- Decorative brand mark (same placement as the other page heroes) -->
+        <div class="pointer-events-none absolute hidden sm:block" style="top:146px;right:68px;width:457px;height:390px;transform:translate(50%,-50%) rotate(21.29deg)" aria-hidden="true">
+          <img src="assets/hero-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEED IMMEDIATE HELP (dark band) ============ -->
+    <section class="bg-[#284244]">
+      <div class="wrap flex flex-col items-start gap-6 py-12 sm:flex-row sm:items-center sm:gap-10 sm:py-16 xl:py-20">
+        <span class="flex size-[72px] shrink-0 items-center justify-center rounded-full bg-white sm:size-[88px]"><img src="assets/vet-crisis-shield.svg" alt="" class="size-[34px] sm:size-[41px]" /></span>
+        <div class="flex flex-1 flex-col gap-3.5 text-white/80">
+          <h2 class="font-serif text-[28px] leading-[1.15] sm:text-[32px]">Need <span class="italic">Immediate Help?</span></h2>
+          <p class="text-base leading-[26px] sm:text-[18px] sm:leading-[30px]">Call or text <a href="tel:988" class="text-white underline">988 and press 1</a> or text <a href="sms:838255" class="text-white underline">838255</a> for the Veterans Crisis Line. If there is immediate danger, call <a href="tel:911" class="text-white underline">911</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ IS TRICARE ACCEPTED ============ -->
+    <section class="wrap flex flex-col gap-10 py-16 lg:gap-16 lg:py-24 xl:gap-[120px] xl:py-[120px]">
+      <div class="flex flex-col gap-6 lg:flex-row lg:gap-16">
+        <h2 class="h2 text-[#212321] lg:w-[380px] lg:shrink-0 xl:w-[440px]">Is TRICARE Accepted for <span class="italic">Mental Health Treatment</span> at NuView?</h2>
+        <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85">
+          <p>Yes. NuView is in network for the TRICARE West Region through TriWest, the regional contractor that manages the TRICARE West Region.</p>
+          <p><span class="font-semibold">Not sure which region you're in?</span> Check your ZIP code on <a href="https://www.tricare.mil/" target="_blank" rel="noopener" class="font-semibold underline hover:text-brand">tricare.mil</a> or contact our admissions team to verify your coverage.</p>
+        </div>
+      </div>
+      <div class="flex flex-col items-center gap-6 rounded-3xl bg-[#e6f9f7] px-5 py-10 text-center sm:px-10 sm:py-14 xl:px-20 xl:py-[72px]">
+        <h2 class="h2 text-[#212321]">Does TRICARE Cover <span class="italic">Therapy and Mental Health Treatment?</span></h2>
+        <div class="flex flex-col items-center gap-8 xl:gap-12">
+          <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85">
+            <p>Yes. TRICARE covers mental health services, including therapy and other behavioral health care, though specific requirements depend on your plan and beneficiary status. TRICARE coverage can include outpatient mental health care, psychiatry, medication management, and higher levels of care when medically necessary.</p>
+            <p>If you want to understand how your insurance applies specifically to treatment at NuView, contact our admissions team for benefits verification.</p>
+          </div>
+          <a href="https://nuviewtreatment.com/insurance/tricare" target="_blank" rel="noopener" class="btn-primary max-sm:w-full">Learn more about TRICARE</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENTAL HEALTH CARE FOR TRICARE BENEFICIARIES (program cards) ============ -->
+    <section class="wrap flex flex-col items-center gap-10 pb-16 lg:gap-12 lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 w-full text-[#212321]">Mental Health Care for <span class="italic">TRICARE Beneficiaries</span></h2>
+      <div class="grid w-full gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+        <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
+          <div class="flex flex-col gap-4">
+            <span class="block size-12 sm:size-14"><img src="assets/svc-individual.svg" alt="" class="m-1 size-10" /></span>
+            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Individual Therapy</h3>
+            <p class="text-base leading-[1.5] text-[#212321]/75 sm:text-[18px]">One-on-one sessions with a licensed therapist.</p>
+          </div>
+          <a href="https://nuviewtreatment.com/individual-therapy" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+        </div>
+        <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
+          <div class="flex flex-col gap-4">
+            <span class="block size-12 sm:size-14"><img src="assets/svc-group.svg" alt="" class="m-1 size-10" /></span>
+            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Group Therapy</h3>
+            <p class="text-base leading-[1.5] text-[#212321]/75 sm:text-[18px]">Peer support facilitated by a clinician.</p>
+          </div>
+          <a href="group-therapy.html" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+        </div>
+        <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
+          <div class="flex flex-col gap-4">
+            <span class="block size-12 sm:size-14"><img src="assets/svc-case.svg" alt="" class="m-1 size-10" /></span>
+            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Case Management</h3>
+            <p class="text-base leading-[1.5] text-[#212321]/75 sm:text-[18px]">Coordinated support connecting you with the right resources throughout treatment.</p>
+          </div>
+          <a href="https://nuviewtreatment.com/case-management" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+        </div>
+        <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
+          <div class="flex flex-col gap-4">
+            <span class="block size-12 sm:size-14"><img src="assets/svc-medical.svg" alt="" class="m-1 size-10" /></span>
+            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Medical Services</h3>
+            <p class="text-base leading-[1.5] text-[#212321]/75 sm:text-[18px]">Oversight from a psychiatric provider and clinical team as part of your care.</p>
+          </div>
+          <a href="medical-services.html" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+        </div>
+      </div>
+      <p class="text-center text-base leading-[1.6] text-[#212321] sm:text-[18px]">If you’re looking for a therapist or psychiatrist who accepts TRICARE in Los Angeles, NuView offers several forms of mental health care that can be incorporated into your treatment plan based on your needs and clinical assessment.</p>
+    </section>
+
+    <!-- ============ LEVELS OF CARE ============ -->
+    <section class="wrap flex flex-col gap-10 pb-16 lg:gap-12 lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 text-[#212321]">Levels <span class="italic">of Care</span></h2>
+      <div class="flex flex-col gap-4 lg:gap-6">
+        <div class="flex flex-col gap-5 rounded-2xl bg-white p-6 shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-8 lg:flex-row lg:items-center lg:gap-14 lg:px-12 lg:py-10">
+          <div class="flex items-center gap-5 lg:w-[360px] lg:shrink-0 lg:gap-6 xl:w-[440px]">
+            <div class="relative size-14 shrink-0 overflow-hidden sm:size-16">
+              <div class="absolute" style="inset:37.43% 6.25% 6.25% 37.22%"><img src="assets/svc-php-vector.svg" alt="" class="absolute inset-0 size-full max-w-none" /></div>
+              <div class="absolute" style="inset:0 18.22% 18.52% 0"><img src="assets/svc-php-group.svg" alt="" class="absolute inset-0 size-full max-w-none" /></div>
+            </div>
+            <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-ink sm:text-2xl">Partial Hospitalization Program (PHP)</h3>
+          </div>
+          <div class="flex flex-1 flex-col items-start gap-4 text-ink">
+            <p class="text-base leading-7 sm:text-[18px]">PHP provides a structured, full-day level of outpatient care for mental health concerns. It offers more support than traditional outpatient care while allowing you to return home outside of treatment hours.</p>
+            <a href="https://nuviewtreatment.com/treatment-programs/partial-hospitalization-program" target="_blank" rel="noopener" class="text-sm font-semibold uppercase leading-4 underline hover:text-brand">Learn more about PHP</a>
+          </div>
+        </div>
+        <div class="flex flex-col gap-5 rounded-2xl bg-white p-6 shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-8 lg:flex-row lg:items-center lg:gap-14 lg:px-12 lg:py-10">
+          <div class="flex items-center gap-5 lg:w-[360px] lg:shrink-0 lg:gap-6 xl:w-[440px]">
+            <div class="relative size-14 shrink-0 overflow-hidden sm:size-16">
+              <div class="absolute" style="inset:38.37% 3.13% 3.12% 39.34%"><img src="assets/svc-iop-vector.svg" alt="" class="absolute inset-0 size-full max-w-none" /></div>
+              <div class="absolute" style="inset:3.13% 14.83% 13.29% 3.13%"><img src="assets/svc-iop-group.svg" alt="" class="absolute inset-0 size-full max-w-none" /></div>
+            </div>
+            <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-ink sm:text-2xl">Intensive Outpatient Program (IOP)</h3>
+          </div>
+          <div class="flex flex-1 flex-col items-start gap-4 text-ink">
+            <p class="text-base leading-7 sm:text-[18px]">IOP provides structured mental health treatment while allowing you to keep up more of your work, school, or family responsibilities. The frequency and intensity of care are designed around clinical needs.</p>
+            <a href="https://nuviewtreatment.com/treatment-programs/intensive-outpatient-program" target="_blank" rel="noopener" class="text-sm font-semibold uppercase leading-4 underline hover:text-brand">Learn more about IOP</a>
+          </div>
+        </div>
+        <div class="flex flex-col gap-5 rounded-2xl bg-white p-6 shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-8 lg:flex-row lg:items-center lg:gap-14 lg:px-12 lg:py-10">
+          <div class="flex items-center gap-5 lg:w-[360px] lg:shrink-0 lg:gap-6 xl:w-[440px]">
+            <div class="relative size-14 shrink-0 overflow-hidden sm:size-16">
+              <div class="absolute" style="inset:38.54% 3.13% 12.85% 48.26%"><img src="assets/svc-tele-vector.svg" alt="" class="absolute inset-0 size-full max-w-none" /></div>
+              <div class="absolute" style="inset:12.5% 7.77% 13.58% 3.13%"><img src="assets/svc-tele-group.svg" alt="" class="absolute inset-0 size-full max-w-none" /></div>
+            </div>
+            <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-ink sm:text-2xl">Telehealth</h3>
+          </div>
+          <div class="flex flex-1 flex-col items-start gap-4 text-ink">
+            <p class="text-base leading-7 sm:text-[18px]">For eligible California residents, telehealth can provide access to mental health care through secure virtual services.</p>
+            <a href="https://nuviewtreatment.com/treatment-programs/telehealth" target="_blank" rel="noopener" class="text-sm font-semibold uppercase leading-4 underline hover:text-brand">Learn more about Telehealth Treatment</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONDITIONS WE TREAT ============ -->
+    <section class="wrap flex flex-col gap-10 pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-6 text-center">
+        <h2 class="h2 text-[#212321]">Conditions <span class="italic">We Treat</span></h2>
+        <p class="text-base leading-[1.65] text-[#212321]/85">NuView provides mental health treatment for a range of concerns, including:</p>
+      </div>
+      <!-- Mobile: horizontal swipe slider; sm and up: grid -->
+      <div class="no-scrollbar -mx-5 -my-4 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 py-4 sm:mx-0 sm:my-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:py-0 lg:grid-cols-4 lg:gap-6">
+        <div class="flex w-[85%] shrink-0 snap-start flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] sm:w-auto xl:gap-12">
+          <div class="relative size-12 shrink-0">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
+            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:13.19% 14.58% 20.84% 14.58%"><div class="absolute" style="inset:-2.37% -2.21%"><img src="assets/icon-support.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+          </div>
+          <div class="flex flex-col gap-4 text-[#262323]">
+            <h3 class="font-serif text-2xl font-medium capitalize leading-8">PTSD and trauma</h3>
+            <p class="text-base leading-[1.6] sm:text-[18px] sm:leading-7">Support for trauma-related symptoms, distressing memories, avoidance, and changes in mood or behavior.</p>
+          </div>
+        </div>
+        <div class="flex w-[85%] shrink-0 snap-start flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] sm:w-auto xl:gap-12">
+          <div class="relative size-12 shrink-0"><img src="assets/dd-heart-tint.svg" alt="" class="absolute left-0 top-0 size-[60px] max-w-none" /></div>
+          <div class="flex flex-col gap-4 text-[#262323]">
+            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Depression</h3>
+            <p class="text-base leading-[1.6] sm:text-[18px] sm:leading-7">Treatment for persistent sadness, loss of interest, low motivation, and other depressive symptoms.</p>
+          </div>
+        </div>
+        <div class="flex w-[85%] shrink-0 snap-start flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] sm:w-auto xl:gap-12">
+          <div class="relative size-12 shrink-0">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
+            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:11.67% 13.33% 13.33% 18.75%"><div class="absolute" style="inset:-2.08% -2.3%"><img src="assets/icon-assessment.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+          </div>
+          <div class="flex flex-col gap-4 text-[#262323]">
+            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Anxiety</h3>
+            <p class="text-base leading-[1.6] sm:text-[18px] sm:leading-7">Care for excessive worry, fear, panic, and anxiety-related difficulties.</p>
+          </div>
+        </div>
+        <div class="flex w-[85%] shrink-0 snap-start flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] sm:w-auto xl:gap-12">
+          <div class="relative size-12 shrink-0">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
+            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:20.83% 10.42%"><div class="absolute" style="inset:-2.68% -1.97%"><img src="assets/ins-who-member.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+          </div>
+          <div class="flex flex-col gap-4 text-[#262323]">
+            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Stress related to military life</h3>
+            <p class="text-base leading-[1.6] sm:text-[18px] sm:leading-7">Support for service-related stress, transitions, relationship challenges, and other pressures that can affect mental health.</p>
+          </div>
+        </div>
+      </div>
+      <p class="text-center text-base leading-[1.6] text-[#212321] sm:text-[18px]">Mental health concerns can also occur alongside substance use. If you're experiencing both, <a href="dual-diagnosis-treatment.html" class="underline hover:text-brand">learn more about co-occurring mental health and substance use treatment</a>.</p>
+    </section>
+
+    <!-- ============ TRICARE COVERAGE FOR MILITARY FAMILIES (white card) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col items-start gap-6 rounded-3xl bg-white px-5 py-8 shadow-[0_12px_40px_rgba(0,0,0,0.07)] sm:p-10 xl:p-14">
+        <h2 class="h2 text-[#212321]">TRICARE Coverage <span class="italic">for Military Families</span></h2>
+        <p class="text-base leading-[1.6] text-[#212321]/85">Eligible spouses and dependents may also receive TRICARE mental health benefits, depending on their eligibility and specific plan. Requirements for referrals, authorizations, and network care can differ by plan and beneficiary status.</p>
+        <a href="military-families.html" class="btn-primary max-sm:w-full max-sm:whitespace-normal max-sm:px-5 max-sm:text-center max-sm:leading-5">Learn more about support for military families</a>
+      </div>
+    </section>
+
+    <!-- ============ REFERRALS & AUTHORIZATIONS ============ -->
+    <section class="wrap flex flex-col items-center gap-10 pb-16 lg:gap-12 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-6 text-center text-[#212321]">
+        <h2 class="h2">Referrals and <span class="italic">Authorizations</span></h2>
+        <p class="body-text">Referral and authorization requirements depend on your TRICARE plan, beneficiary status, and the type of care you need.</p>
+      </div>
+      <div class="grid w-full gap-4 lg:grid-cols-2 lg:gap-6">
+        <div class="flex flex-col gap-5 rounded-[20px] bg-white px-6 py-7 sm:flex-row sm:gap-6 sm:px-8 sm:py-9">
+          <div class="relative size-16 shrink-0">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
+            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:20.83% 10.42%"><div class="absolute" style="inset:-2.68% -1.97%"><img src="assets/ins-who-member.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+          </div>
+          <div class="flex flex-1 flex-col gap-2">
+            <h3 class="font-serif text-[24px] leading-[1.25] text-[#212321] sm:text-[26px]">Therapy and medication management</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85">Under TRICARE’s general rules, routine office-based outpatient therapy often doesn’t need a referral for Prime or Select members. At NuView, we provide therapy through structured programs (PHP and IOP), so the requirements below apply.</p>
+          </div>
+        </div>
+        <div class="flex flex-col gap-5 rounded-[20px] bg-white px-6 py-7 sm:flex-row sm:gap-6 sm:px-8 sm:py-9">
+          <div class="relative size-16 shrink-0">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
+            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:12.08% 15.83% 14.58% 10.42%"><div class="absolute" style="inset:-2.13% -2.12%"><img src="assets/ins-who-family.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+          </div>
+          <div class="flex flex-1 flex-col gap-2">
+            <h3 class="font-serif text-[24px] leading-[1.25] text-[#212321] sm:text-[26px]">PHP and IOP</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85">These higher levels of care may require a referral or authorization, depending on your TRICARE plan and how TriWest, the West Region contractor, handles it. Our admissions team verifies what applies before treatment begins.</p>
+          </div>
+        </div>
+      </div>
+      <p class="text-center text-base leading-[1.65] text-[#212321]/85">Our admissions team can verify what requirements apply to your specific coverage before you begin treatment.</p>
+    </section>
+
+    <!-- ============ WHAT TO EXPECT: COSTS & COPAYS (dark band) ============ -->
+    <section class="bg-[#284244]">
+      <div class="wrap flex flex-col items-start gap-6 py-12 sm:flex-row sm:items-center sm:gap-10 sm:py-16 xl:py-20">
+        <span class="flex size-[72px] shrink-0 items-center justify-center rounded-full bg-white sm:size-[88px]"><img src="assets/mf-receipt.svg" alt="" class="size-[34px] sm:size-[41px]" /></span>
+        <div class="flex flex-1 flex-col gap-3.5 text-white/80">
+          <h2 class="font-serif text-[28px] leading-[1.15] sm:text-[32px]">What to Expect: <span class="italic">Costs &amp; Copays</span></h2>
+          <div class="flex flex-col gap-3 text-base leading-[26px] sm:text-[18px] sm:leading-[30px]">
+            <p>Your out-of-pocket costs depend on your TRICARE plan, beneficiary status, network requirements, and the type of treatment you receive.</p>
+            <p>Rather than estimate a cost that may not apply to you, our admissions team verifies your benefits and helps you understand any applicable deductible, copay, or coinsurance before treatment begins.</p>
+            <p>You can also review current TRICARE information about <a href="https://www.tricare.mil/Costs" target="_blank" rel="noopener" class="font-semibold underline hover:text-white">costs and coverage</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE VERIFY + FORM ============ -->
+    <section id="verify-insurance" class="wrap flex scroll-mt-28 flex-col gap-10 py-16 lg:py-24 xl:py-[120px]">
+      <div class="flex flex-col gap-6 text-ink">
+        <h2 class="h2"><span class="italic">What We Verify</span> Before You Begin</h2>
+        <p class="text-base leading-7 text-ink/85 sm:text-[18px]">Before you begin treatment, our admissions team confirms:</p>
+      </div>
+      <div class="flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-12 xl:gap-16">
+        <div class="flex flex-1 flex-col gap-6">
+          <ul class="flex w-full flex-col">
+            <li class="flex items-start gap-3.5 border-b border-brand/15 py-4"><img src="assets/ins-check-list.svg" alt="" class="mt-px size-[22px] shrink-0" /><div class="flex flex-col gap-1 text-base leading-6"><span class="font-semibold text-ink">Eligibility:</span><span class="text-ink/75">Whether your TRICARE coverage is active and you qualify for benefits</span></div></li>
+            <li class="flex items-start gap-3.5 border-b border-brand/15 py-4"><img src="assets/ins-check-list.svg" alt="" class="mt-px size-[22px] shrink-0" /><div class="flex flex-col gap-1 text-base leading-6"><span class="font-semibold text-ink">Plan and network:</span><span class="text-ink/75">Which TRICARE plan and regional network apply to your coverage</span></div></li>
+            <li class="flex items-start gap-3.5 border-b border-brand/15 py-4"><img src="assets/ins-check-list.svg" alt="" class="mt-px size-[22px] shrink-0" /><div class="flex flex-col gap-1 text-base leading-6"><span class="font-semibold text-ink">Behavioral health benefits:</span><span class="text-ink/75">Which mental health services may be covered under your specific plan</span></div></li>
+            <li class="flex items-start gap-3.5 border-b border-brand/15 py-4"><img src="assets/ins-check-list.svg" alt="" class="mt-px size-[22px] shrink-0" /><div class="flex flex-col gap-1 text-base leading-6"><span class="font-semibold text-ink">Level of care:</span><span class="text-ink/75">Whether the recommended treatment program is covered under your benefits</span></div></li>
+            <li class="flex items-start gap-3.5 border-b border-brand/15 py-4"><img src="assets/ins-check-list.svg" alt="" class="mt-px size-[22px] shrink-0" /><div class="flex flex-col gap-1 text-base leading-6"><span class="font-semibold text-ink">Referral or prior authorization:</span><span class="text-ink/75">Whether either is required before treatment begins</span></div></li>
+            <li class="flex items-start gap-3.5 border-b border-brand/15 py-4"><img src="assets/ins-check-list.svg" alt="" class="mt-px size-[22px] shrink-0" /><div class="flex flex-col gap-1 text-base leading-6"><span class="font-semibold text-ink">Out-of-pocket costs:</span><span class="text-ink/75">What you may be responsible for, including applicable deductibles, copays, or coinsurance</span></div></li>
+          </ul>
+          <p class="text-base leading-7 text-ink/85 sm:text-[18px]">You'll have a clearer understanding of your coverage and next steps before committing to treatment.</p>
+        </div>
+        <div class="w-full shrink-0 rounded-3xl border border-brand/15 bg-[#e6f9f7] p-5 sm:p-10 lg:w-[480px] xl:w-[560px]">
+          <form class="flex flex-col gap-4" action="#" method="post">
+            <div class="grid gap-4 sm:grid-cols-2">
+              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">First name*</span><input type="text" name="first_name" required autocomplete="given-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Last name*</span><input type="text" name="last_name" required autocomplete="family-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            </div>
+            <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Email*</span><input type="email" name="email" required autocomplete="email" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Phone number*</span><input type="tel" name="phone" required autocomplete="tel" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Date of birth:*</span><input type="date" name="dob" required autocomplete="bday" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            </div>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Name of Insurance Provider*</span><input type="text" name="insurance_provider" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Member ID/Policy Number*</span><input type="text" name="member_id" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            </div>
+            <label class="flex flex-col gap-2">
+              <span class="text-base font-medium leading-6">I am inquiring for*</span>
+              <span class="relative">
+                <select name="inquiring_for" required class="w-full appearance-none rounded-xl border border-field bg-white py-2.5 pl-4 pr-10 text-sm leading-[21px] text-ink outline-none invalid:text-[rgba(33,35,33,0.45)] focus:border-brand focus:ring-2 focus:ring-brand/20">
+                  <option value="" disabled selected>Select an option</option>
+                  <option>Myself</option>
+                  <option>A loved one</option>
+                  <option>A client / patient</option>
+                </select>
+                <img src="assets/icon-select-chevron.svg" alt="" class="pointer-events-none absolute right-4 top-1/2 size-5 -translate-y-1/2" />
+              </span>
+            </label>
+            <label class="flex items-start gap-4">
+              <input type="checkbox" name="sms_consent" class="mt-0.5 size-5 shrink-0 appearance-none rounded border border-field bg-white checked:border-brand checked:bg-brand checked:bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22><path d=%22M5 10.5l3 3 7-7%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>')] focus:ring-2 focus:ring-brand/20" />
+              <span class="text-xs capitalize leading-4 text-muted">I agree to receive recurring automated text messages at the phone number provided. Msg &amp; data rates may apply. Msg frequency varies. Reply HELP for help and STOP to cancel. View our <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> and <a href="https://nuviewtreatment.com/privacy-policy" target="_blank" rel="noopener" class="font-bold underline">Privacy Policy</a>.</span>
+            </label>
+            <div><button type="submit" class="btn-primary">Submit</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GETTING STARTED (timeline) ============ -->
+    <section class="wrap flex flex-col items-center gap-12 pb-16 lg:gap-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex max-w-[900px] flex-col items-center gap-6 text-center text-[#262323]">
+        <h2 class="h2">Getting <span class="italic">Started</span></h2>
+        <p class="text-base font-light leading-7 sm:text-[18px]">Getting started with mental health treatment at NuView can be straightforward:</p>
+      </div>
+      <!-- Steps: vertical with a connector on mobile, horizontal row with one connector line from md up -->
+      <ol class="relative grid w-full gap-8 md:grid-cols-4 md:gap-8">
+        <li class="pointer-events-none absolute left-[11.5%] right-[11.5%] top-[31px] hidden h-0.5 bg-brand/25 md:block" aria-hidden="true"></li>
+        <li class="relative flex gap-5 max-md:pb-2 max-md:[&:not(:last-child)]:before:absolute max-md:[&:not(:last-child)]:before:-bottom-8 max-md:[&:not(:last-child)]:before:left-[31px] max-md:[&:not(:last-child)]:before:top-16 max-md:[&:not(:last-child)]:before:w-0.5 max-md:[&:not(:last-child)]:before:bg-brand/25 max-md:[&:not(:last-child)]:before:content-[''] md:flex-col md:items-center md:text-center">
+          <span class="relative flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">01</span>
+          <div class="flex flex-col gap-2 pt-3 md:gap-5 md:pt-0">
+            <h3 class="font-serif text-[22px] font-medium leading-8 text-[#212321] sm:text-2xl">Contact NuView</h3>
+            <p class="text-base leading-7 text-[#212321]/80 sm:text-[18px]">Speak confidentially with our admissions team.</p>
+          </div>
+        </li>
+        <li class="relative flex gap-5 max-md:pb-2 max-md:[&:not(:last-child)]:before:absolute max-md:[&:not(:last-child)]:before:-bottom-8 max-md:[&:not(:last-child)]:before:left-[31px] max-md:[&:not(:last-child)]:before:top-16 max-md:[&:not(:last-child)]:before:w-0.5 max-md:[&:not(:last-child)]:before:bg-brand/25 max-md:[&:not(:last-child)]:before:content-[''] md:flex-col md:items-center md:text-center">
+          <span class="relative flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">02</span>
+          <div class="flex flex-col gap-2 pt-3 md:gap-5 md:pt-0">
+            <h3 class="font-serif text-[22px] font-medium leading-8 text-[#212321] sm:text-2xl">Verify your TRICARE benefits</h3>
+            <p class="text-base leading-7 text-[#212321]/80 sm:text-[18px]">We'll review your plan, network, and applicable requirements.</p>
+          </div>
+        </li>
+        <li class="relative flex gap-5 max-md:pb-2 max-md:[&:not(:last-child)]:before:absolute max-md:[&:not(:last-child)]:before:-bottom-8 max-md:[&:not(:last-child)]:before:left-[31px] max-md:[&:not(:last-child)]:before:top-16 max-md:[&:not(:last-child)]:before:w-0.5 max-md:[&:not(:last-child)]:before:bg-brand/25 max-md:[&:not(:last-child)]:before:content-[''] md:flex-col md:items-center md:text-center">
+          <span class="relative flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">03</span>
+          <div class="flex flex-col gap-2 pt-3 md:gap-5 md:pt-0">
+            <h3 class="font-serif text-[22px] font-medium leading-8 text-[#212321] sm:text-2xl">Complete a confidential assessment</h3>
+            <p class="text-base leading-7 text-[#212321]/80 sm:text-[18px]">Our clinical team will learn more about your concerns and treatment needs.</p>
+          </div>
+        </li>
+        <li class="relative flex gap-5 max-md:pb-2 max-md:[&:not(:last-child)]:before:absolute max-md:[&:not(:last-child)]:before:-bottom-8 max-md:[&:not(:last-child)]:before:left-[31px] max-md:[&:not(:last-child)]:before:top-16 max-md:[&:not(:last-child)]:before:w-0.5 max-md:[&:not(:last-child)]:before:bg-brand/25 max-md:[&:not(:last-child)]:before:content-[''] md:flex-col md:items-center md:text-center">
+          <span class="relative flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">04</span>
+          <div class="flex flex-col gap-2 pt-3 md:gap-5 md:pt-0">
+            <h3 class="font-serif text-[22px] font-medium leading-8 text-[#212321] sm:text-2xl">Begin treatment</h3>
+            <p class="text-base leading-7 text-[#212321]/80 sm:text-[18px]">Once your appropriate level of care and any required authorization are confirmed, you can begin your treatment program.</p>
+          </div>
+        </li>
+      </ol>
+      <p class="text-center text-base text-[#262323] sm:text-[18px]">Verifying your benefits does not obligate you to enter treatment.</p>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="relative pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="wrap flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-12 xl:gap-20">
+        <div class="flex flex-1 flex-col gap-8 lg:sticky lg:top-[120px] lg:gap-[120px]">
+          <h2 class="h2 text-[#212321]">Frequently Asked Questions About <span class="italic">TRICARE Mental Health Treatment</span></h2>
+          <div><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a></div>
+        </div>
+        <div class="flex flex-1 flex-col">
+          <details class="group border-b border-muted" name="faq" open>
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Does TRICARE cover therapy?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">Yes. TRICARE covers mental health services, including therapy, although referral and authorization requirements can vary depending on your plan and beneficiary status.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Does TRICARE cover PTSD treatment?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">TRICARE provides coverage for mental health treatment, which can include care for PTSD and other trauma-related conditions when treatment is medically necessary and covered under your specific plan. Our team can verify how your benefits apply to PTSD treatment at NuView.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Does TRICARE cover depression treatment?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">TRICARE covers mental health services that may be used to treat depression, subject to your specific plan requirements and applicable medical-necessity and authorization rules.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Does TRICARE cover anxiety treatment?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">Mental health treatment for anxiety may be covered under TRICARE. The services available and any referral or authorization requirements depend on your specific plan and beneficiary status.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Do I need a referral for therapy with TRICARE?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">It depends on your plan and the type of care. Routine office-based outpatient therapy often doesn’t need a referral, but NuView provides therapy through structured programs (PHP and IOP), where a referral or authorization may be required depending on your plan and TriWest. Our team verifies what applies before you begin.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Can I do therapy online with TRICARE?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">TRICARE covers virtual mental health care, with the same referral and authorization requirements as in-person care. NuView offers telehealth to eligible California residents. Whether virtual treatment at NuView is covered depends on your specific plan, network, and authorization requirements.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA (teal) ============ -->
+    <section class="wrap pb-12">
+      <div class="relative flex flex-col items-center gap-10 overflow-hidden rounded-2xl bg-brand px-6 py-12 sm:p-12 xl:gap-12 xl:p-20">
+        <div class="flex max-w-[1184px] flex-col items-center gap-6 text-center text-white">
+          <h2 class="h2">Verify Your TRICARE Benefits <span class="italic">Today</span></h2>
+          <div class="body-text flex flex-col gap-2">
+            <p>Understanding your TRICARE mental health benefits shouldn't require you to sort through complicated insurance language on your own.</p>
+            <p>Our admissions team can verify your coverage, explain applicable referral or authorization requirements, and help you understand your treatment options at NuView.</p>
+            <p>Insurance verification is complimentary, confidential, and comes with no obligation.</p>
+          </div>
+        </div>
+        <div class="btn-pair relative z-10 sm:justify-center">
+          <a href="tel:3233077997" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" />Speak with Admissions</a>
+          <a href="#verify-insurance" class="btn-outline-white"><img src="assets/icon-shield-white.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a>
+        </div>
+        <!-- Decorative brand mark + glow -->
+        <div class="pointer-events-none absolute right-[80px] top-[70px] size-[300px] -translate-y-1/2 translate-x-1/2 rotate-[21.29deg] sm:right-[130px] sm:top-[100px] sm:h-[461px] sm:w-[460px]" aria-hidden="true">
+          <img src="assets/cta-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+        <div class="pointer-events-none absolute left-[-152px] top-[274px] size-[497px]" aria-hidden="true">
+          <div class="absolute" style="inset:-50.3%"><img src="assets/cta-glow.svg" alt="" class="block size-full max-w-none" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDITORIAL NOTE ============ -->
+    <div class="wrap pb-16 lg:pb-24 xl:px-[160px] xl:pb-[60px]">
+      <p class="flex items-start justify-center gap-3 rounded-xl border border-brand/20 bg-brand/[0.08] px-5 py-4 text-base leading-6 text-ink sm:items-center sm:px-8 sm:py-5">
+        <img src="assets/icon-shield-check-24.svg" alt="" class="size-6 shrink-0" />
+        <span>This content has been reviewed and edited in accordance with our editorial policy. <a href="https://nuviewtreatment.com/editorial-policy" target="_blank" rel="noopener" class="underline hover:text-brand">Read our editorial policy</a></span>
+      </p>
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative bg-ink text-white">
+    <div class="mx-auto flex max-w-[1440px] flex-col gap-12 px-5 pb-12 pt-16 sm:px-8 lg:pt-24 xl:px-12 xl:pt-[120px]">
+      <div class="grid gap-12 md:grid-cols-2 xl:flex xl:items-start">
+        <div class="flex flex-col gap-4 xl:flex-1">
+          <img src="assets/nuview-logo-white.svg" alt="NuView Treatment Center" width="131" height="32" class="h-8 w-[131px]" />
+          <p class="body-text">NuView Treatment Center offers evidence-based, personalized care for persons facing substance use and mental health challenges. Our licensed clinicians deliver personalized services, grounded in scientific, ethical, and privacy standards to ensure your safety and lasting recovery.</p>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-4">
+              <img src="assets/badge-legitscript.png" alt="LegitScript Certified" class="h-24 w-[89px] object-cover" loading="lazy" />
+              <img src="assets/badge-jointcommission.png" alt="The Joint Commission National Quality Approval" class="size-24 object-cover" loading="lazy" />
+            </div>
+            <img src="assets/badge-recovery.png" alt="Recovery.com" class="h-auto w-full max-w-[298px] object-cover" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-6 whitespace-nowrap">
+          <p class="text-[18px] font-semibold capitalize leading-7">Explore</p>
+          <ul class="flex flex-col gap-5 text-[18px] leading-7">
+            <li><a href="index.html" class="underline hover:text-[#8fd6cf]">Home</a></li>
+            <li><a href="who-we-are.html" class="underline hover:text-[#8fd6cf]">About Us</a></li>
+            <li><a href="our-facility.html" class="underline hover:text-[#8fd6cf]">Our Facility</a></li>
+            <li><a href="https://nuviewtreatment.com/what-we-treat" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">What We Treat</a></li>
+            <li><a href="https://nuviewtreatment.com/php-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">PHP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/iop-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">IOP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/aa-meetings-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">AA Meetings</a></li>
+            <li><a href="https://nuviewtreatment.com/admission-process" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Admission</a></li>
+            <li><a href="contact-us.html" class="underline hover:text-[#8fd6cf]">Contact Us</a></li>
+            <li><a href="https://nuviewtreatment.com/blog" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-5 xl:w-[305px]">
+          <p class="text-[18px] font-semibold capitalize leading-7">Quick Contact</p>
+          <div class="flex flex-col gap-4 text-[18px] leading-8">
+            <div class="flex items-center gap-4"><img src="assets/footer-phone.svg" alt="" class="size-5 shrink-0" /><a href="tel:3233077997" class="underline hover:text-[#8fd6cf]">(323) 307-7997</a></div>
+            <div class="flex items-center gap-4"><img src="assets/footer-mail.svg" alt="" class="size-5 shrink-0" /><a href="mailto:info@nuviewtreatment.com" class="break-all underline hover:text-[#8fd6cf]">info@nuviewtreatment.com</a></div>
+            <div class="flex items-start gap-4">
+              <span class="relative mt-1.5 size-5 shrink-0 overflow-hidden"><span class="absolute" style="inset:8.33% 12.5% 0.78% 12.5%"><img src="assets/footer-location.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span></span>
+              <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">2370 S Robertson Blvd Los Angeles, CA 90034</a>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="block overflow-hidden rounded-xl">
+            <img src="assets/footer-map.jpg" alt="Map showing NuView Treatment Center location" class="h-[193px] w-full object-cover" loading="lazy" />
+          </a>
+        </div>
+
+        <div class="xl:w-[330px]">
+          <div class="flex flex-col items-center gap-5 rounded-2xl bg-mint p-6">
+            <p class="text-center font-serif text-2xl capitalize leading-8 text-[#101111]">Are you covered for behavioral health treatment? Check your insurance.</p>
+            <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Check My Insurance</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-white/10 p-4 text-xs capitalize leading-4">
+        <p class="mb-4">Disclaimer: The information on this website is provided for general informational purposes only and describes services offered by NuView Treatment Center. It is not a substitute for professional medical advice, diagnosis, or treatment, or for a comprehensive psychiatric and physical evaluation by a licensed clinician. Do not disregard or delay seeking professional advice because of something you read on this site. Treatment plans and outcomes vary, and no specific results are guaranteed.</p>
+        <p class="mb-4">If you are experiencing an emergency, call 911 or go to the nearest emergency room. If you or someone you know is in crisis, call or text 988 (U.S. Suicide &amp; Crisis Lifeline).</p>
+        <p>See our <a href="https://nuviewtreatment.com/privacy-policy" target="_blank" rel="noopener" class="underline">Privacy Policy</a> for more information.</p>
+      </div>
+
+      <img src="assets/line-footer.svg" alt="" class="h-px w-full" />
+
+      <p class="text-center text-xs capitalize leading-6">
+        <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="font-bold underline">Certified by the State Department of Health Care Services 190093AP 11/30/2028</a><br />
+        ©2026 NuView Treatment Center. All Rights Reserved |
+        <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> |
+        <a href="#" class="font-bold underline">Editorial Policy</a> |
+        <a href="#" class="font-bold underline">Cookie Settings</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/sliders.js"></script>
+</body>
+</html>
