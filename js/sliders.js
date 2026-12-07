@@ -1,4 +1,4 @@
-// The only script on the site: the looping card sliders and the accreditation logo slider.
+// The only script on the site: the looping card sliders, the accreditation logo slider and click-to-play videos.
 // Without it the sliders still work as plain swipe/scroll rows (their HTML uses scroll-snap).
 
 // Seamless carousels. Each row gets a copy of its items before and after the real ones and
@@ -131,4 +131,46 @@ document.querySelectorAll('[data-logo-slider]').forEach(slider => {
   ['mouseenter', 'touchstart', 'focusin'].forEach(ev => slider.addEventListener(ev, () => paused = true, { passive: true }));
   ['mouseleave', 'touchend', 'focusout'].forEach(ev => slider.addEventListener(ev, () => paused = false, { passive: true }));
   if (!reduceMotion) setInterval(() => { if (!paused && !document.hidden) carousel.next(); }, 2500);
+});
+
+// Click-to-play video: a [data-video] box shows its thumbnail until its [data-play] button is
+// clicked, then the video plays inside the same frame.
+//   data-video-src="assets/x.mp4" -> the site's own video file (plays anywhere, even offline)
+//   data-video="<YouTube ID>"     -> YouTube player; also the fallback if the file is missing.
+// YouTube blocks its player on pages opened straight from disk (file://, "Error 153").
+document.querySelectorAll('[data-video]').forEach(box => {
+  const btn = box.querySelector('[data-play]');
+  if (!btn) return;
+  const id = encodeURIComponent(box.dataset.video || '');
+  const file = box.dataset.videoSrc;
+  const label = btn.getAttribute('aria-label') || 'Video';
+
+  function playYouTube() {
+    if (!id) return;
+    const iframe = document.createElement('iframe');
+    iframe.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+    iframe.title = label;
+    iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    iframe.allowFullscreen = true;
+    iframe.className = 'absolute inset-0 size-full border-0';
+    box.appendChild(iframe);
+    iframe.focus();
+  }
+
+  btn.addEventListener('click', () => {
+    btn.remove();
+    if (!file) return playYouTube();
+    const video = document.createElement('video');
+    video.src = file;
+    video.controls = true;
+    video.autoplay = true;
+    video.playsInline = true;
+    video.setAttribute('aria-label', label);
+    video.className = 'absolute inset-0 size-full bg-black object-contain';
+    video.addEventListener('error', () => { video.remove(); playYouTube(); }, { once: true });
+    box.appendChild(video);
+    video.play().catch(() => {});
+    video.focus();
+  });
 });

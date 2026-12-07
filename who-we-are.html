@@ -195,9 +195,10 @@
         </div>
       </div>
 
-      <div class="relative overflow-hidden rounded-2xl bg-white shadow-[0_0_50px_rgba(0,0,0,0.05)]">
+      <!-- Video: thumbnail until play is clicked, then js/sliders.js plays assets/welcome-video.mp4 in this frame (YouTube ID in data-video is the fallback) -->
+      <div class="relative overflow-hidden rounded-2xl bg-white shadow-[0_0_50px_rgba(0,0,0,0.05)]" data-video="NKko6xIyG54" data-video-src="assets/welcome-video.mp4">
         <img src="assets/about-video.jpg" alt="A woman speaking about her recovery at NuView Treatment Center" class="aspect-[4/3] w-full object-cover sm:aspect-[1280/597]" loading="lazy" />
-        <button type="button" class="absolute left-1/2 top-1/2 size-16 -translate-x-1/2 -translate-y-1/2 rounded-full backdrop-blur-sm transition-transform hover:scale-105 sm:size-24" aria-label="Play video">
+        <button type="button" class="absolute left-1/2 top-1/2 size-16 -translate-x-1/2 -translate-y-1/2 rounded-full backdrop-blur-sm transition-transform hover:scale-105 sm:size-24" aria-label="Play welcome video" data-play>
           <img src="assets/icon-play.svg" alt="" class="block size-full" />
         </button>
       </div>
