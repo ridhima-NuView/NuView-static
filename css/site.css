@@ -35,3 +35,9 @@ details > summary::-webkit-details-marker { display: none; }
   .animate-marquee, .animate-float { animation: none; }
   details::details-content { transition: none; }
 }
+
+/* Our Staff: show only the cards whose data-team includes the checked filter tab ("All" shows everything) */
+.staff:has(input[value="leadership"]:checked) [data-team]:not([data-team~="leadership"]),
+.staff:has(input[value="operations"]:checked) [data-team]:not([data-team~="operations"]),
+.staff:has(input[value="clinical"]:checked) [data-team]:not([data-team~="clinical"]),
+.staff:has(input[value="medical"]:checked) [data-team]:not([data-team~="medical"]) { display: none; }

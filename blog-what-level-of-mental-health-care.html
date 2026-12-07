@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What Level of Mental Health Care Do You Need? | NuView Treatment Center</title>
+  <meta name="description" content="Outpatient therapy, IOP, PHP, residential or inpatient? Learn the different levels of mental health care and how clinicians decide which one fits your needs." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#1c837a', dark: '#015049' },
+            ink: '#141515',
+            mint: '#f0fffe',
+            muted: '#7b7d7b',
+            field: '#e7e9ea',
+          },
+          fontFamily: {
+            serif: ['Baskervville', 'Georgia', 'serif'],
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          keyframes: {
+            marquee: { '0%': { transform: 'translateX(0)' }, '100%': { transform: 'translateX(-50%)' } },
+            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(10px)' } },
+          },
+          animation: {
+            marquee: 'marquee 30s linear infinite',
+            float: 'float 2.4s ease-in-out infinite',
+          },
+        },
+      },
+    };
+  </script>
+  <style type="text/tailwindcss">
+    @layer components {
+      .wrap { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-20; }
+      .h2 { @apply font-serif font-normal text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[54px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
+      .body-text { @apply text-base leading-[26px] sm:text-[18px] sm:leading-[28px]; }
+      .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-b-4 px-6 py-5 text-sm font-semibold uppercase leading-4 transition-colors sm:px-10; }
+      .btn-primary { @apply btn border-brand border-b-brand-dark bg-brand text-white hover:bg-[#17736b]; }
+      .btn-outline { @apply btn border-ink text-ink hover:bg-ink/5; }
+      .btn-white { @apply btn border-white border-b-ink bg-white text-ink drop-shadow-[0_4px_8px_rgba(0,0,0,0.1)] hover:bg-mint; }
+      .btn-outline-white { @apply btn border-white text-white hover:bg-white/10; }
+      .btn-pair { @apply grid w-full grid-cols-1 gap-4 sm:flex sm:w-auto sm:flex-wrap sm:gap-5; } /* mobile: equal full-width stack; sm+: Figma widths */
+      .pill { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand/10 py-1.5 pl-3 pr-3.5 text-[13px] font-medium uppercase leading-5 tracking-[1.3px] text-brand; }
+      .arrow-btn { @apply flex size-11 shrink-0 items-center justify-center rounded-full transition disabled:opacity-40 max-sm:[&>img]:size-5 sm:size-14; } /* smaller on mobile */
+      .arrow-prev { @apply arrow-btn border border-brand/35 bg-white hover:bg-mint; }
+      .arrow-next { @apply arrow-btn bg-brand hover:bg-[#17736b]; }
+    }
+  </style>
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+
+<body class="bg-mint font-sans text-ink antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header class="group/header sticky top-0 z-50">
+    <div class="mx-auto max-w-[1440px] px-4 py-3 sm:px-8 sm:py-4 xl:px-12">
+      <div class="flex items-center justify-between gap-4 rounded-[20px] bg-white/70 p-2 backdrop-blur-md">
+        <a href="index.html" class="shrink-0 pl-1">
+          <img src="assets/nuview-logo.svg" alt="NuView Treatment Center" width="192" height="47" class="h-9 w-auto sm:h-[46.75px]" />
+        </a>
+
+        <nav class="hidden items-center gap-4 xl:flex min-[1400px]:gap-6" aria-label="Main">
+          <a href="who-we-are.html" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="tel:3233077997" class="btn-primary !px-5 !py-4 sm:!px-10 sm:!py-5" aria-label="Call (323) 307-7997">
+            <img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />
+          </a>
+          <label class="flex size-12 cursor-pointer items-center justify-center rounded-xl text-ink hover:bg-ink/5 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 xl:hidden">
+          <input id="menu-toggle" type="checkbox" class="sr-only" aria-controls="mobile-menu" aria-label="Menu" />
+            <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </label>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="mt-2 hidden rounded-[20px] bg-white p-3 shadow-[0_0_50px_rgba(0,0,0,0.08)] max-xl:group-has-[#menu-toggle:checked]/header:block" aria-label="Mobile">
+        <a href="who-we-are.html" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative isolate overflow-x-clip bg-mint">
+
+    <!-- ============ BLOG HERO (teal band + featured image) ============ -->
+    <section class="relative overflow-hidden">
+      <div class="wrap flex flex-col items-center gap-5 pt-12 text-center sm:pt-16 xl:pt-24">
+        <h1 class="max-w-[1040px] font-serif text-[36px] font-normal leading-[46px] text-ink sm:text-5xl sm:leading-[60px] xl:text-[56px] xl:leading-[70px]">What Level of <span class="italic">Mental Health Care</span> Do You Need?</h1>
+        <ul class="flex flex-wrap items-center justify-center gap-3 text-[13px] leading-5 text-ink/90">
+          <li class="rounded-full border border-brand/35 bg-white/[0.12] px-3.5 py-1.5">Author: <a href="https://nuviewtreatment.com/editorial-policy#who-reviews-our-content" target="_blank" rel="noopener" class="font-semibold underline hover:text-brand">Editorial Team</a></li>
+          <li class="flex items-center gap-2 rounded-full border border-brand/35 bg-white/[0.12] py-1.5 pl-1.5 pr-3.5"><img src="assets/avatar-joseph-mwangi.png" alt="" class="size-[26px] rounded-full" /><span>Clinically Reviewed by: <a href="our-staff.html" class="font-semibold underline hover:text-brand">Joseph Mwangi, PMHNP-BC</a></span></li>
+          <li class="rounded-full border border-brand/35 bg-white/[0.12] px-3.5 py-1.5">Updated on: <time datetime="2026-09-30" class="font-semibold">September 30, 2026</time></li>
+        </ul>
+        <div class="relative mt-5 w-full max-w-[1120px] sm:mt-8 xl:mt-[30px]">
+          <!-- Teal band: runs from the top of the section to ~59% down the image, full viewport width -->
+          <div class="pointer-events-none absolute bottom-[41%] left-1/2 top-[-2000px] -z-10 w-screen -translate-x-1/2 bg-brand/[0.12]" aria-hidden="true"></div>
+          <img src="assets/blog-featured.jpg" alt="Wooden blocks showing faces from sad to happy, with a hand holding the happiest one" class="aspect-[1120/513] w-full rounded-2xl object-cover shadow-[0_24px_60px_rgba(20,21,21,0.16)] sm:rounded-[28px]" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDITORIAL NOTE ============ -->
+    <div class="wrap pb-10 pt-10 sm:pb-12 sm:pt-12 xl:pb-16 xl:pt-20">
+      <p class="flex items-start justify-center gap-3 rounded-xl bg-brand/[0.08] px-5 py-3.5 text-[15px] leading-6 text-ink/75 sm:items-center">
+        <img src="assets/icon-shield-check.svg" alt="" class="mt-0.5 size-5 shrink-0 sm:mt-0" />
+        <span>This content has been reviewed and edited in accordance with our editorial policy. <a href="https://nuviewtreatment.com/editorial-policy" target="_blank" rel="noopener" class="text-ink underline hover:text-brand">Read our editorial policy</a></span>
+      </p>
+    </div>
+
+    <!-- ============ ARTICLE + SIDEBAR ============ -->
+    <div class="wrap flex flex-col gap-10 pb-16 lg:grid lg:grid-cols-[minmax(0,1fr)_340px] lg:items-start lg:gap-10 lg:pb-24 xl:grid-cols-[minmax(0,1fr)_382px] xl:gap-12 xl:pb-[120px]">
+
+      <article class="flex flex-col gap-10 text-base leading-[26px] text-ink/85 sm:text-[18px] sm:leading-[30px] xl:gap-12">
+        <p class="flex items-start gap-3 rounded-xl bg-brand/[0.08] px-5 py-3.5 text-[15px] italic leading-[26px]">
+          <img src="assets/icon-shield-check.svg" alt="" class="mt-1 size-5 shrink-0" />
+          <span>Disclaimer: This article is for informational purposes only and is not a replacement for expert medical or mental health advice. If you or a loved one is struggling with a mental health condition, please contact a licensed treatment provider. Call 9-1-1 or your local emergency number in case of emergencies or other urgent needs.</span>
+        </p>
+
+        <p class="text-ink">Mental health care does not come in a one-size-fits-all box. It is not meant to, either. Every person is unique, so are their challenges and experiences. This is why mental health care exists on a continuum. Finding the right level of mental health care for yourself becomes the bridge between healing and cycling back to your old patterns. In this article, we will explore the different levels of mental health care and what can be the right fit for your needs and goals.</p>
+
+        <section class="flex flex-col gap-6">
+          <h2 id="different-levels" class="scroll-mt-32 font-serif text-2xl font-medium capitalize leading-8 text-ink">What Are the Different Levels of Mental Health Care?</h2>
+          <p>Here is a simple overview of the different levels of <a href="https://nuviewtreatment.com/mental-health-disorders" target="_blank" rel="noopener" class="underline hover:text-brand">mental health care</a>:</p>
+          <div class="overflow-x-auto rounded-[20px] border border-brand/15 bg-white">
+              <table class="w-full min-w-[600px] table-fixed text-left text-[15px] leading-6 text-ink/90">
+                <thead class="bg-brand text-white">
+                  <tr><th scope="col" class="px-[18px] py-4 font-semibold">Level of Care</th><th scope="col" class="px-[18px] py-4 font-semibold">Time Commitment</th><th scope="col" class="px-[18px] py-4 font-semibold">Structure</th><th scope="col" class="px-[18px] py-4 font-semibold">Best Fit</th></tr>
+                </thead>
+                <tbody>
+                  <tr class=""><th scope="row" class="px-[18px] py-4 align-middle font-semibold">Weekly Outpatient Therapy</th><td class="px-[18px] py-4 align-middle">1 to 2 sessions per week</td><td class="px-[18px] py-4 align-middle">Low</td><td class="px-[18px] py-4 align-middle">Stable and managing</td></tr>
+                  <tr class="bg-[#e6f9f7]"><th scope="row" class="px-[18px] py-4 align-middle font-semibold">IOP</th><td class="px-[18px] py-4 align-middle">3 to 5 days per week</td><td class="px-[18px] py-4 align-middle">Moderate</td><td class="px-[18px] py-4 align-middle">Functioning but struggling</td></tr>
+                  <tr class=""><th scope="row" class="px-[18px] py-4 align-middle font-semibold">PHP</th><td class="px-[18px] py-4 align-middle">5 days per week</td><td class="px-[18px] py-4 align-middle">High</td><td class="px-[18px] py-4 align-middle">Needs more structured care</td></tr>
+                  <tr class="bg-[#e6f9f7]"><th scope="row" class="px-[18px] py-4 align-middle font-semibold">Residential</th><td class="px-[18px] py-4 align-middle">24/7, live-in facility</td><td class="px-[18px] py-4 align-middle">Very high</td><td class="px-[18px] py-4 align-middle">Needs constant care</td></tr>
+                  <tr class=""><th scope="row" class="px-[18px] py-4 align-middle font-semibold">Inpatient</th><td class="px-[18px] py-4 align-middle">24/7 hospitalization</td><td class="px-[18px] py-4 align-middle">Highest</td><td class="px-[18px] py-4 align-middle">Serious safety and stability concerns</td></tr>
+                </tbody>
+              </table>
+            </div>
+          <div class="flex flex-col gap-3.5 rounded-[20px] bg-white p-6 sm:px-8 sm:py-7">
+              <h3 class="font-serif text-2xl font-medium leading-8 text-ink">Begin By Understanding What Level Of Care Fits Your Needs</h3>
+              <p>If you are unsure what level of mental health care best fits your needs, goals, and circumstances, you do not have to do it on your own. Speak with licensed mental health specialists in safe, confidential settings to understand what level of care best fits your needs and goals.</p>
+              <p class="font-semibold text-brand">Call <a href="tel:3233077997" class="underline hover:text-brand-dark">(323) 307-7997</a></p>
+            </div>
+        </section>
+
+        <section class="flex flex-col gap-6">
+          <h2 id="outpatient-therapy" class="scroll-mt-32 font-serif text-2xl font-medium capitalize leading-8 text-ink">What Is Outpatient Therapy?</h2>
+          <div class="flex flex-col gap-4 text-ink">
+            <p>Weekly outpatient therapy is typically the beginning point - where most start off for their mental health and co-occurring <a href="https://nuviewtreatment.com/substance-use-disorder" target="_blank" rel="noopener" class="underline hover:text-brand">substance use concerns (if any)</a>.</p>
+            <p>You receive 1-2 sessions per week, which can range anywhere between 45 minutes and an hour. It enables you to explore your inner struggles in safe, confidential settings while also giving you practical tools to cope with your challenges in a productive manner.</p>
+          </div>
+        </section>
+
+        <section class="flex flex-col gap-6">
+          <h2 id="intensive-outpatient-program" class="scroll-mt-32 font-serif text-2xl font-medium capitalize leading-8 text-ink">What Is an Intensive Outpatient Program?</h2>
+          <div class="flex flex-col gap-4 text-ink">
+            <p>An <a href="https://nuviewtreatment.com/treatment-programs/intensive-outpatient-program" target="_blank" rel="noopener" class="underline hover:text-brand">intensive outpatient program (IOP)</a> is the next level of mental health care that comes after weekly outpatient therapy. It can also be a step-down level of mental health care when a person is transitioning from higher levels of care to daily life.</p>
+            <p>An IOP runs for 9-15 hours per week, with morning, afternoon, and <a href="https://nuviewtreatment.com/treatment-programs/evening-iop" target="_blank" rel="noopener" class="underline hover:text-brand">evening treatment sessions</a> that can be scheduled around your daily routine. Alongside therapy, you will also receive <a href="https://nuviewtreatment.com/group-therapy/medication-management" target="_blank" rel="noopener" class="underline hover:text-brand">medication management</a>, <a href="https://nuviewtreatment.com/group-therapy/coping-skills" target="_blank" rel="noopener" class="underline hover:text-brand">coping and life skills training</a>, <a href="https://nuviewtreatment.com/group-therapy/relapse-prevention" target="_blank" rel="noopener" class="underline hover:text-brand">relapse prevention</a>, community building, aftercare, and other case management services.</p>
+            <p>More consistent care in your life means you can apply what you learn in real-life settings with greater consistency and ease.</p>
+          </div>
+        </section>
+
+        <section class="flex flex-col gap-6">
+          <h2 id="partial-hospitalization-program" class="scroll-mt-32 font-serif text-2xl font-medium capitalize leading-8 text-ink">What Is a Partial Hospitalization Program?</h2>
+          <div class="flex flex-col gap-4 text-ink">
+            <p>A <a href="https://nuviewtreatment.com/treatment-programs/partial-hospitalization-program" target="_blank" rel="noopener" class="underline hover:text-brand">partial hospitalization program (PHP)</a> is the highest level of outpatient mental health care. It can also be a step-down level of mental health care from residential or inpatient programs.</p>
+            <p>A PHP offers the same services as an IOP, but at a higher intensity. PHP typically involves 6 hours of structured treatment per day, for 5 days per week. It is ideal for more severe mental health concerns, especially when you do not require hospitalization. As it is of greater intensity than IOP, it may require more careful time commitment, too.</p>
+          </div>
+        </section>
+
+        <section class="flex flex-col gap-6">
+          <h2 id="residential-and-inpatient" class="scroll-mt-32 font-serif text-2xl font-medium capitalize leading-8 text-ink">What Are Residential and Inpatient Programs?</h2>
+          <div class="flex flex-col gap-4">
+            <p>Beyond outpatient levels of mental health care, we have residential and inpatient programs that have you living in a residential or hospital facility, respectively, to provide 24/7 supervision.</p>
+            <p>They are meant to provide constant care and monitor safety and stability risks.</p>
+            <p>While they provide similar services as IOPs and PHPs, they isolate you from your triggers and stressors so that you can slow down, reset, and recover in a more protected setting.</p>
+          </div>
+        </section>
+
+        <section class="flex flex-col gap-6">
+          <h2 id="how-to-know" class="scroll-mt-32 font-serif text-2xl font-medium capitalize leading-8 text-ink">How to Know What Level of Care You May Need?</h2>
+          <div class="flex flex-col gap-4">
+            <p>When it comes to mental health treatment levels - know that there is no one-size-fits-all answer for everyone. It depends on your symptoms, experiences, needs, and goals.</p>
+            <p>While only a <a href="our-staff.html" class="underline hover:text-brand">licensed mental health practitioner</a> can conduct a clinical assessment and recommend the right level of care for you, here are some factors to consider that can point you toward the right direction:</p>
+          </div>
+          <ul class="flex flex-col gap-3">
+              <li class="flex items-start gap-3"><img src="assets/list-dot.svg" alt="" class="h-[18px] w-1.5 shrink-0" />If day-to-day feels manageable but you need that bit of external support, weekly therapy may be enough right now.</li>
+              <li class="flex items-start gap-3"><img src="assets/list-dot.svg" alt="" class="h-[18px] w-1.5 shrink-0" />If you are struggling and need more consistent care, even while you are still functioning, then an intensive outpatient program (IOP) may provide the level of structure you need.</li>
+              <li class="flex items-start gap-3"><img src="assets/list-dot.svg" alt="" class="h-[18px] w-1.5 shrink-0" />If daily life feels difficult to manage and you need more intensive care without the need for hospitalization, then a partial hospitalization program (PHP) can be the best option.</li>
+              <li class="flex items-start gap-3"><img src="assets/list-dot.svg" alt="" class="h-[18px] w-1.5 shrink-0" />If there are safety and stability concerns involved, then a higher level of care, like residential or inpatient care, can be recommended.</li>
+            </ul>
+        </section>
+
+        <section class="flex flex-col gap-6">
+          <h2 id="how-clinicians-determine" class="scroll-mt-32 font-serif text-2xl font-medium capitalize leading-8 text-ink">How Do Clinicians Determine the Right Level of Care for You?</h2>
+          <p>When you reach out to licensed and qualified clinicians regarding the level of care you need for your mental health concerns, they will conduct clinical assessments or a comprehensive psychiatric evaluation for more complex conditions to confirm:</p>
+          <ul class="flex flex-col gap-3">
+              <li class="flex items-start gap-3"><img src="assets/list-dot.svg" alt="" class="h-[18px] w-1.5 shrink-0" />Your symptoms and how they impact your daily life and functioning</li>
+              <li class="flex items-start gap-3"><img src="assets/list-dot.svg" alt="" class="h-[18px] w-1.5 shrink-0" />How manageable do things feel right now for you</li>
+              <li class="flex items-start gap-3"><img src="assets/list-dot.svg" alt="" class="h-[18px] w-1.5 shrink-0" />How much care and structure do you need to move toward healing and personal growth</li>
+              <li class="flex items-start gap-3"><img src="assets/list-dot.svg" alt="" class="h-[18px] w-1.5 shrink-0" />Whether the structure can help you at this stage of your recovery.</li>
+            </ul>
+        </section>
+
+        <section class="flex flex-col gap-6">
+          <h2 id="you-are-not-alone" class="scroll-mt-32 font-serif text-2xl font-medium capitalize leading-8 text-ink">You Do Not Have to Figure This Out On Your Own</h2>
+          <div class="flex flex-col gap-[30px]">
+            <p>If you have started exploring the question, “What level of mental health care do I need?”, you do not have to navigate this on your own.</p>
+            <p>When you reach out for the care you need and deserve at the <a href="index.html" class="hover:text-brand">NuView Treatment Center</a>, licensed and experienced mental health specialists will sit with you to understand your story, experiences, symptoms, needs, and goals to offer clarity on what your next steps can be and what level of mental health care you need for a personalized, empowering healing journey.</p>
+          </div>
+          <div class="flex flex-col gap-3.5 rounded-[20px] bg-white p-6 sm:px-8 sm:py-7">
+              <h3 class="font-serif text-2xl font-medium leading-8 text-ink">Take The Next Step Toward Getting The Right Level Of Care</h3>
+              <p>Reach out to licensed mental health specialists at NuView to understand what your next step toward getting the right level of care can be. Without having to commit to anything right away, a positive change can begin with a simple conversation.</p>
+              <div class="btn-pair"><a href="https://nuviewtreatment.com/admission-process" target="_blank" rel="noopener" class="btn-primary">Get Clarity On Your Options</a></div>
+            </div>
+        </section>
+      </article>
+
+      <!-- Sidebar. Below lg its cards join the page flow: Contents moves above the article, the rest follow it. -->
+      <aside class="contents lg:sticky lg:top-[120px] lg:flex lg:max-h-[calc(100vh-136px)] lg:flex-col lg:gap-6 lg:overflow-y-auto lg:overscroll-contain lg:[scrollbar-width:thin]" aria-label="Article sidebar">
+        <details class="rounded-[20px] border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] group/toc order-first lg:order-none lg:shrink-0" open>
+          <summary class="flex cursor-pointer items-center justify-between gap-4 text-[18px] font-semibold leading-7">
+            Contents
+            <img src="assets/icon-chevron-down-24.svg" alt="" class="size-6 shrink-0 transition-transform group-open/toc:rotate-180" />
+          </summary>
+          <nav aria-label="Contents" data-toc>
+            <ol class="flex flex-col gap-3 pt-4 text-[15px] leading-[22px]">
+              <li><a href="#different-levels" aria-current="true" class="block border-l-2 border-brand/20 pl-3 text-ink/80 transition-colors hover:text-brand aria-[current=true]:border-brand aria-[current=true]:font-medium aria-[current=true]:text-brand">What Are the Different Levels of Mental Health Care?</a></li>
+              <li><a href="#outpatient-therapy" class="block border-l-2 border-brand/20 pl-3 text-ink/80 transition-colors hover:text-brand aria-[current=true]:border-brand aria-[current=true]:font-medium aria-[current=true]:text-brand">What Is Outpatient Therapy?</a></li>
+              <li><a href="#intensive-outpatient-program" class="block border-l-2 border-brand/20 pl-3 text-ink/80 transition-colors hover:text-brand aria-[current=true]:border-brand aria-[current=true]:font-medium aria-[current=true]:text-brand">What Is an Intensive Outpatient Program?</a></li>
+              <li><a href="#partial-hospitalization-program" class="block border-l-2 border-brand/20 pl-3 text-ink/80 transition-colors hover:text-brand aria-[current=true]:border-brand aria-[current=true]:font-medium aria-[current=true]:text-brand">What Is a Partial Hospitalization Program?</a></li>
+              <li><a href="#residential-and-inpatient" class="block border-l-2 border-brand/20 pl-3 text-ink/80 transition-colors hover:text-brand aria-[current=true]:border-brand aria-[current=true]:font-medium aria-[current=true]:text-brand">What Are Residential and Inpatient Programs?</a></li>
+              <li><a href="#how-to-know" class="block border-l-2 border-brand/20 pl-3 text-ink/80 transition-colors hover:text-brand aria-[current=true]:border-brand aria-[current=true]:font-medium aria-[current=true]:text-brand">How to Know What Level of Care You May Need?</a></li>
+              <li><a href="#how-clinicians-determine" class="block border-l-2 border-brand/20 pl-3 text-ink/80 transition-colors hover:text-brand aria-[current=true]:border-brand aria-[current=true]:font-medium aria-[current=true]:text-brand">How Do Clinicians Determine the Right Level of Care for You?</a></li>
+              <li><a href="#you-are-not-alone" class="block border-l-2 border-brand/20 pl-3 text-ink/80 transition-colors hover:text-brand aria-[current=true]:border-brand aria-[current=true]:font-medium aria-[current=true]:text-brand">You Do Not Have to Figure This Out On Your Own</a></li>
+            </ol>
+          </nav>
+        </details>
+
+        <div class="rounded-[20px] border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] flex flex-col gap-4 lg:shrink-0">
+          <h2 class="text-[18px] font-semibold leading-7">Get Help Today!</h2>
+          <form class="flex flex-col gap-4" action="#" method="post">
+            <div class="grid gap-4 sm:grid-cols-2">
+              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">First name*</span><input type="text" name="first_name" required autocomplete="given-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Last name*</span><input type="text" name="last_name" required autocomplete="family-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            </div>
+            <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Email*</span><input type="email" name="email" required autocomplete="email" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Phone number*</span><input type="tel" name="phone" required autocomplete="tel" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Date of birth:*</span><input type="date" name="dob" required autocomplete="bday" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            </div>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Name of Insurance Provider*</span><input type="text" name="insurance_provider" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Member ID/Policy Number*</span><input type="text" name="member_id" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            </div>
+            <label class="flex flex-col gap-2">
+              <span class="text-base font-medium leading-6">I am inquiring for*</span>
+              <span class="relative">
+                <select name="inquiring_for" required class="w-full appearance-none rounded-xl border border-field bg-white py-2.5 pl-4 pr-10 text-sm leading-[21px] text-ink outline-none invalid:text-[rgba(33,35,33,0.45)] focus:border-brand focus:ring-2 focus:ring-brand/20">
+                  <option value="" disabled selected>Select an option</option>
+                  <option>Myself</option>
+                  <option>A loved one</option>
+                  <option>A client / patient</option>
+                </select>
+                <img src="assets/icon-select-chevron.svg" alt="" class="pointer-events-none absolute right-4 top-1/2 size-5 -translate-y-1/2" />
+              </span>
+            </label>
+            <label class="flex items-start gap-4">
+              <input type="checkbox" name="sms_consent" class="mt-0.5 size-5 shrink-0 appearance-none rounded border border-field bg-white checked:border-brand checked:bg-brand checked:bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22><path d=%22M5 10.5l3 3 7-7%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>')] focus:ring-2 focus:ring-brand/20" />
+              <span class="text-xs capitalize leading-4 text-muted">I agree to receive recurring automated text messages at the phone number provided. Msg &amp; data rates may apply. Msg frequency varies. Reply HELP for help and STOP to cancel. View our <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> and <a href="https://nuviewtreatment.com/privacy-policy" target="_blank" rel="noopener" class="font-bold underline">Privacy Policy</a>.</span>
+            </label>
+            <div class="btn-pair"><button type="submit" class="btn-primary">Submit</button></div>
+          </form>
+        </div>
+
+        <div class="rounded-[20px] border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] flex flex-col gap-3.5 lg:shrink-0">
+          <h2 class="text-[18px] font-semibold leading-7">Related Blogs</h2>
+          <a href="https://nuviewtreatment.com/blog/what-is-aa" target="_blank" rel="noopener" class="flex items-center gap-3 rounded-[14px] bg-[#e6f9f7] px-4 py-3.5 text-[15px] font-medium leading-[22px] text-ink transition-colors hover:bg-brand/15"><span class="flex-1">Alcoholics Anonymous (AA): A Community That Helps You Rebuild</span><img src="assets/icon-chevron-right-teal.svg" alt="" class="size-[18px] shrink-0" /></a>
+          <a href="https://nuviewtreatment.com/blog/what-happens-when-you-bottle-up-emotions" target="_blank" rel="noopener" class="flex items-center gap-3 rounded-[14px] bg-[#e6f9f7] px-4 py-3.5 text-[15px] font-medium leading-[22px] text-ink transition-colors hover:bg-brand/15"><span class="flex-1">What Happens When You Bottle Up Emotions and How to Cope</span><img src="assets/icon-chevron-right-teal.svg" alt="" class="size-[18px] shrink-0" /></a>
+          <a href="https://nuviewtreatment.com/blog/how-a-person-with-bipolar-thinks" target="_blank" rel="noopener" class="flex items-center gap-3 rounded-[14px] bg-[#e6f9f7] px-4 py-3.5 text-[15px] font-medium leading-[22px] text-ink transition-colors hover:bg-brand/15"><span class="flex-1">How A Person With Bipolar Thinks?</span><img src="assets/icon-chevron-right-teal.svg" alt="" class="size-[18px] shrink-0" /></a>
+        </div>
+      </aside>
+    </div>
+
+    <!-- ============ HELPFUL READINGS ============ -->
+    <section class="wrap flex flex-col gap-8 pb-16 lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 text-ink">Helpful <span class="italic">Readings</span></h2>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="group relative flex flex-col overflow-hidden rounded-[20px] border border-brand/[0.12] bg-white">
+          <img src="assets/blog-read-1.jpg" alt="A blue plate with letter tiles spelling DETOX" class="h-[220px] w-full object-cover" loading="lazy" />
+          <div class="flex flex-col gap-2.5 p-6">
+            <time datetime="2026-11-20" class="text-[13px] font-medium leading-5 text-brand">November 20, 2026</time>
+            <h3 class="font-serif text-[22px] font-medium leading-[30px] text-ink"><a href="https://nuviewtreatment.com/blog/how-to-stop-ptsd-nightmares" target="_blank" rel="noopener" class="after:absolute after:inset-0 group-hover:text-brand">PTSD Nightmares: Why They Happen and How to Stop Them</a></h3>
+          </div>
+        </article>
+        <article class="group relative flex flex-col overflow-hidden rounded-[20px] border border-brand/[0.12] bg-white">
+          <img src="assets/blog-read-2.jpg" alt="Paper speech bubbles with question marks" class="h-[220px] w-full object-cover" loading="lazy" />
+          <div class="flex flex-col gap-2.5 p-6">
+            <time datetime="2026-11-05" class="text-[13px] font-medium leading-5 text-brand">November 5, 2026</time>
+            <h3 class="font-serif text-[22px] font-medium leading-[30px] text-ink"><a href="https://nuviewtreatment.com/blog/military-drug-test" target="_blank" rel="noopener" class="after:absolute after:inset-0 group-hover:text-brand">Military Drug Test: What’s Tested, Detection Windows, and Consequences</a></h3>
+          </div>
+        </article>
+        <article class="group relative flex flex-col overflow-hidden rounded-[20px] border border-brand/[0.12] bg-white">
+          <img src="assets/blog-read-3.jpg" alt="Road signs pointing “This way” and “That way”" class="h-[220px] w-full object-cover" loading="lazy" />
+          <div class="flex flex-col gap-2.5 p-6">
+            <time datetime="2026-11-03" class="text-[13px] font-medium leading-5 text-brand">November 3, 2026</time>
+            <h3 class="font-serif text-[22px] font-medium leading-[30px] text-ink"><a href="https://nuviewtreatment.com/blog/weight-loss-medications-and-alcohol" target="_blank" rel="noopener" class="after:absolute after:inset-0 group-hover:text-brand">Can Weight-Loss Medications Change Your Relationship With Alcohol?</a></h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CTA (teal) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="relative flex flex-col items-center gap-10 overflow-hidden rounded-2xl bg-brand px-6 py-12 sm:p-12 xl:gap-12 xl:p-20">
+        <div class="flex max-w-[1184px] flex-col items-center gap-6 text-center text-white">
+          <h2 class="h2">Everyone is Welcome Here and <span class="italic">We All Have Your Back</span></h2>
+          <div class="body-text flex flex-col gap-5">
+            <p>Your healing journey deserves a personalized approach. At NuView, we integrate expertise in behavioral therapy, mental health, and substance use treatment to create a customized recovery plan tailored to your unique needs.</p>
+            <p class="font-semibold">Connect with our Admissions Specialists today.</p>
+          </div>
+        </div>
+        <div class="btn-pair relative z-10 sm:justify-center">
+          <a href="tel:3233077997" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" />Call Us</a>
+          <a href="index.html#verify-insurance" class="btn-outline-white"><img src="assets/icon-shield-white.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a>
+        </div>
+        <!-- Decorative brand mark + glow -->
+        <div class="pointer-events-none absolute right-[80px] top-[70px] size-[300px] -translate-y-1/2 translate-x-1/2 rotate-[21.29deg] sm:right-[130px] sm:top-[100px] sm:h-[461px] sm:w-[460px]" aria-hidden="true">
+          <img src="assets/cta-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+        <div class="pointer-events-none absolute left-[-152px] top-[274px] size-[497px]" aria-hidden="true">
+          <div class="absolute" style="inset:-50.3%"><img src="assets/cta-glow.svg" alt="" class="block size-full max-w-none" /></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative bg-ink text-white">
+    <div class="mx-auto flex max-w-[1440px] flex-col gap-12 px-5 pb-12 pt-16 sm:px-8 lg:pt-24 xl:px-12 xl:pt-[120px]">
+      <div class="grid gap-12 md:grid-cols-2 xl:flex xl:items-start">
+        <div class="flex flex-col gap-4 xl:flex-1">
+          <img src="assets/nuview-logo-white.svg" alt="NuView Treatment Center" width="131" height="32" class="h-8 w-[131px]" />
+          <p class="body-text">NuView Treatment Center offers evidence-based, personalized care for persons facing substance use and mental health challenges. Our licensed clinicians deliver personalized services, grounded in scientific, ethical, and privacy standards to ensure your safety and lasting recovery.</p>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-4">
+              <img src="assets/badge-legitscript.png" alt="LegitScript Certified" class="h-24 w-[89px] object-cover" loading="lazy" />
+              <img src="assets/badge-jointcommission.png" alt="The Joint Commission National Quality Approval" class="size-24 object-cover" loading="lazy" />
+            </div>
+            <img src="assets/badge-recovery.png" alt="Recovery.com" class="h-auto w-full max-w-[298px] object-cover" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-6 whitespace-nowrap">
+          <p class="text-[18px] font-semibold capitalize leading-7">Explore</p>
+          <ul class="flex flex-col gap-5 text-[18px] leading-7">
+            <li><a href="index.html" class="underline hover:text-[#8fd6cf]">Home</a></li>
+            <li><a href="who-we-are.html" class="underline hover:text-[#8fd6cf]">About Us</a></li>
+            <li><a href="our-facility.html" class="underline hover:text-[#8fd6cf]">Our Facility</a></li>
+            <li><a href="https://nuviewtreatment.com/what-we-treat" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">What We Treat</a></li>
+            <li><a href="https://nuviewtreatment.com/php-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">PHP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/iop-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">IOP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/aa-meetings-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">AA Meetings</a></li>
+            <li><a href="https://nuviewtreatment.com/admission-process" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Admission</a></li>
+            <li><a href="contact-us.html" class="underline hover:text-[#8fd6cf]">Contact Us</a></li>
+            <li><a href="https://nuviewtreatment.com/blog" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-5 xl:w-[305px]">
+          <p class="text-[18px] font-semibold capitalize leading-7">Quick Contact</p>
+          <div class="flex flex-col gap-4 text-[18px] leading-8">
+            <div class="flex items-center gap-4"><img src="assets/footer-phone.svg" alt="" class="size-5 shrink-0" /><a href="tel:3233077997" class="underline hover:text-[#8fd6cf]">(323) 307-7997</a></div>
+            <div class="flex items-center gap-4"><img src="assets/footer-mail.svg" alt="" class="size-5 shrink-0" /><a href="mailto:info@nuviewtreatment.com" class="break-all underline hover:text-[#8fd6cf]">info@nuviewtreatment.com</a></div>
+            <div class="flex items-start gap-4">
+              <span class="relative mt-1.5 size-5 shrink-0 overflow-hidden"><span class="absolute" style="inset:8.33% 12.5% 0.78% 12.5%"><img src="assets/footer-location.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span></span>
+              <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">2370 S Robertson Blvd Los Angeles, CA 90034</a>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="block overflow-hidden rounded-xl">
+            <img src="assets/footer-map.jpg" alt="Map showing NuView Treatment Center location" class="h-[193px] w-full object-cover" loading="lazy" />
+          </a>
+        </div>
+
+        <div class="xl:w-[330px]">
+          <div class="flex flex-col items-center gap-5 rounded-2xl bg-mint p-6">
+            <p class="text-center font-serif text-2xl capitalize leading-8 text-[#101111]">Are you covered for behavioral health treatment? Check your insurance.</p>
+            <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Check My Insurance</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-white/10 p-4 text-xs capitalize leading-4">
+        <p class="mb-4">Disclaimer: The information on this website is provided for general informational purposes only and describes services offered by NuView Treatment Center. It is not a substitute for professional medical advice, diagnosis, or treatment, or for a comprehensive psychiatric and physical evaluation by a licensed clinician. Do not disregard or delay seeking professional advice because of something you read on this site. Treatment plans and outcomes vary, and no specific results are guaranteed.</p>
+        <p class="mb-4">If you are experiencing an emergency, call 911 or go to the nearest emergency room. If you or someone you know is in crisis, call or text 988 (U.S. Suicide &amp; Crisis Lifeline).</p>
+        <p>See our <a href="https://nuviewtreatment.com/privacy-policy" target="_blank" rel="noopener" class="underline">Privacy Policy</a> for more information.</p>
+      </div>
+
+      <img src="assets/line-footer.svg" alt="" class="h-px w-full" />
+
+      <p class="text-center text-xs capitalize leading-6">
+        <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="font-bold underline">Certified by the State Department of Health Care Services 190093AP 11/30/2028</a><br />
+        ©2026 NuView Treatment Center. All Rights Reserved |
+        <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> |
+        <a href="#" class="font-bold underline">Editorial Policy</a> |
+        <a href="#" class="font-bold underline">Cookie Settings</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/sliders.js"></script>
+  <script src="js/toc.js"></script>
+</body>
+</html>
