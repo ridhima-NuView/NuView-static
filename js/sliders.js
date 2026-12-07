@@ -5,6 +5,8 @@
 // is moved with a CSS transform. When a move ends on a copy, the row is reset (without
 // animation) to the identical real item, so the loop never shows a seam, rewind or end.
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+// assets/ folder, found from this script's own URL so pages in subfolders (e.g. insurance/) work too
+const ASSETS = (document.currentScript ? document.currentScript.src.replace(/js\/sliders\.js(?:[?#].*)?$/, '') : '') + 'assets/';
 const SPEED = 600, EASE = 'cubic-bezier(0.4, 0, 0.2, 1)';
 const makeCarousel = (viewport, row, onChange) => {
   const items = [...row.children];
@@ -121,7 +123,7 @@ document.querySelectorAll('[data-logo-slider]').forEach(slider => {
       b.type = 'button';
       b.setAttribute('aria-label', `Show logo ${i + 1}`);
       b.className = i === active ? 'h-2 w-[72px] rounded-full bg-[#212321] transition-all duration-300' : 'size-2 transition-all duration-300';
-      if (i !== active) b.innerHTML = '<img src="assets/dot-grey.svg" alt="" class="size-2" />';
+      if (i !== active) b.innerHTML = `<img src="${ASSETS}dot-grey.svg" alt="" class="size-2" />`;
       b.addEventListener('click', () => carousel.to(i));
       dots.appendChild(b);
     }
