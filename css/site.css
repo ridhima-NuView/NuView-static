@@ -56,31 +56,60 @@ details > summary::-webkit-details-marker { display: none; }
 
 /* Find … Near You: show only the city cards whose data-letter matches the checked letter tab;
    if that letter has no cities yet, show the empty note instead. */
-.areas:has(input[name="city-letter"]:checked) [data-letter] { display: none; }
+/* Each .areas block holds its own letter tabs, so a page can have several independent filters. */
+.areas:has(input[type="radio"]:checked) [data-letter] { display: none; }
 .areas:has(input[value="a"]:checked) [data-letter="a"],
+.areas:has(input[value="b"]:checked) [data-letter="b"],
 .areas:has(input[value="c"]:checked) [data-letter="c"],
+.areas:has(input[value="d"]:checked) [data-letter="d"],
+.areas:has(input[value="e"]:checked) [data-letter="e"],
 .areas:has(input[value="f"]:checked) [data-letter="f"],
 .areas:has(input[value="g"]:checked) [data-letter="g"],
+.areas:has(input[value="h"]:checked) [data-letter="h"],
 .areas:has(input[value="i"]:checked) [data-letter="i"],
+.areas:has(input[value="j"]:checked) [data-letter="j"],
+.areas:has(input[value="k"]:checked) [data-letter="k"],
 .areas:has(input[value="l"]:checked) [data-letter="l"],
+.areas:has(input[value="m"]:checked) [data-letter="m"],
+.areas:has(input[value="n"]:checked) [data-letter="n"],
 .areas:has(input[value="o"]:checked) [data-letter="o"],
 .areas:has(input[value="p"]:checked) [data-letter="p"],
+.areas:has(input[value="q"]:checked) [data-letter="q"],
 .areas:has(input[value="r"]:checked) [data-letter="r"],
 .areas:has(input[value="s"]:checked) [data-letter="s"],
+.areas:has(input[value="t"]:checked) [data-letter="t"],
 .areas:has(input[value="u"]:checked) [data-letter="u"],
-.areas:has(input[value="w"]:checked) [data-letter="w"] { display: block; }
+.areas:has(input[value="v"]:checked) [data-letter="v"],
+.areas:has(input[value="w"]:checked) [data-letter="w"],
+.areas:has(input[value="x"]:checked) [data-letter="x"],
+.areas:has(input[value="y"]:checked) [data-letter="y"],
+.areas:has(input[value="z"]:checked) [data-letter="z"] { display: block; }
 .areas:has(input[value="a"]:checked):not(:has([data-letter="a"])) .areas-empty,
+.areas:has(input[value="b"]:checked):not(:has([data-letter="b"])) .areas-empty,
 .areas:has(input[value="c"]:checked):not(:has([data-letter="c"])) .areas-empty,
+.areas:has(input[value="d"]:checked):not(:has([data-letter="d"])) .areas-empty,
+.areas:has(input[value="e"]:checked):not(:has([data-letter="e"])) .areas-empty,
 .areas:has(input[value="f"]:checked):not(:has([data-letter="f"])) .areas-empty,
 .areas:has(input[value="g"]:checked):not(:has([data-letter="g"])) .areas-empty,
+.areas:has(input[value="h"]:checked):not(:has([data-letter="h"])) .areas-empty,
 .areas:has(input[value="i"]:checked):not(:has([data-letter="i"])) .areas-empty,
+.areas:has(input[value="j"]:checked):not(:has([data-letter="j"])) .areas-empty,
+.areas:has(input[value="k"]:checked):not(:has([data-letter="k"])) .areas-empty,
 .areas:has(input[value="l"]:checked):not(:has([data-letter="l"])) .areas-empty,
+.areas:has(input[value="m"]:checked):not(:has([data-letter="m"])) .areas-empty,
+.areas:has(input[value="n"]:checked):not(:has([data-letter="n"])) .areas-empty,
 .areas:has(input[value="o"]:checked):not(:has([data-letter="o"])) .areas-empty,
 .areas:has(input[value="p"]:checked):not(:has([data-letter="p"])) .areas-empty,
+.areas:has(input[value="q"]:checked):not(:has([data-letter="q"])) .areas-empty,
 .areas:has(input[value="r"]:checked):not(:has([data-letter="r"])) .areas-empty,
 .areas:has(input[value="s"]:checked):not(:has([data-letter="s"])) .areas-empty,
+.areas:has(input[value="t"]:checked):not(:has([data-letter="t"])) .areas-empty,
 .areas:has(input[value="u"]:checked):not(:has([data-letter="u"])) .areas-empty,
-.areas:has(input[value="w"]:checked):not(:has([data-letter="w"])) .areas-empty { display: block; }
+.areas:has(input[value="v"]:checked):not(:has([data-letter="v"])) .areas-empty,
+.areas:has(input[value="w"]:checked):not(:has([data-letter="w"])) .areas-empty,
+.areas:has(input[value="x"]:checked):not(:has([data-letter="x"])) .areas-empty,
+.areas:has(input[value="y"]:checked):not(:has([data-letter="y"])) .areas-empty,
+.areas:has(input[value="z"]:checked):not(:has([data-letter="z"])) .areas-empty { display: block; }
 
 /* Vertical endless loop (Group Therapy "Is it effective?" box). The track holds its list twice;
    moving it by half its height lands exactly where it started, so the loop has no seam.
@@ -108,4 +137,13 @@ details > summary::-webkit-details-marker { display: none; }
 .sud:has(input[value="cannabis"]:checked) [data-sud="cannabis"],
 .sud:has(input[value="stimulant"]:checked) [data-sud="stimulant"],
 .sud:has(input[value="benzodiazepine"]:checked) [data-sud="benzodiazepine"],
-.sud:has(input[value="other"]:checked) [data-sud="other"] { display: flex; }
+.sud:has(input[value="other"]:checked) [data-sud="other"],
+.sud:has(input[value="php"]:checked) [data-sud="php"],
+.sud:has(input[value="iop"]:checked) [data-sud="iop"],
+.sud:has(input[value="one-on-one"]:checked) [data-sud="one-on-one"],
+.sud:has(input[value="group"]:checked) [data-sud="group"],
+.sud:has(input[value="family"]:checked) [data-sud="family"],
+.sud:has(input[value="holistic"]:checked) [data-sud="holistic"],
+.sud:has(input[value="skills"]:checked) [data-sud="skills"],
+.sud:has(input[value="aftercare"]:checked) [data-sud="aftercare"],
+.sud:has(input[value="telehealth"]:checked) [data-sud="telehealth"] { display: flex; }

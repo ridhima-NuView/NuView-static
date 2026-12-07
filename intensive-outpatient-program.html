@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intensive Outpatient Program (IOP) in Los Angeles | NuView Treatment Center</title>
+  <meta name="description" content="NuView offers intensive outpatient programs (IOP) in Los Angeles for substance use, mental health and dual diagnosis. Structured care that fits around work, school and family." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#1c837a', dark: '#015049' },
+            ink: '#141515',
+            mint: '#f0fffe',
+            muted: '#7b7d7b',
+            field: '#e7e9ea',
+          },
+          fontFamily: {
+            serif: ['Baskervville', 'Georgia', 'serif'],
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          keyframes: {
+            marquee: { '0%': { transform: 'translateX(0)' }, '100%': { transform: 'translateX(-50%)' } },
+            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(10px)' } },
+          },
+          animation: {
+            marquee: 'marquee 30s linear infinite',
+            float: 'float 2.4s ease-in-out infinite',
+          },
+        },
+      },
+    };
+  </script>
+  <style type="text/tailwindcss">
+    @layer components {
+      .wrap { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-20; }
+      .h2 { @apply font-serif font-normal text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[54px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
+      .body-text { @apply text-base leading-[26px] sm:text-[18px] sm:leading-[28px]; }
+      .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-b-4 px-6 py-5 text-sm font-semibold uppercase leading-4 transition-colors sm:px-10; }
+      .btn-primary { @apply btn border-brand border-b-brand-dark bg-brand text-white hover:bg-[#17736b]; }
+      .btn-outline { @apply btn border-ink text-ink hover:bg-ink/5; }
+      .btn-white { @apply btn border-white border-b-ink bg-white text-ink drop-shadow-[0_4px_8px_rgba(0,0,0,0.1)] hover:bg-mint; }
+      .btn-outline-white { @apply btn border-white text-white hover:bg-white/10; }
+      .btn-pair { @apply grid w-full grid-cols-1 gap-4 sm:flex sm:w-auto sm:flex-wrap sm:gap-5; } /* mobile: equal full-width stack; sm+: Figma widths */
+      .pill { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand/10 py-1.5 pl-3 pr-3.5 text-[13px] font-medium uppercase leading-5 tracking-[1.3px] text-brand; }
+      .arrow-btn { @apply flex size-11 shrink-0 items-center justify-center rounded-full transition disabled:opacity-40 max-sm:[&>img]:size-5 sm:size-14; } /* smaller on mobile */
+      .arrow-prev { @apply arrow-btn border border-brand/35 bg-white hover:bg-mint; }
+      .arrow-next { @apply arrow-btn bg-brand hover:bg-[#17736b]; }
+    }
+  </style>
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+
+<body class="bg-mint font-sans text-ink antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header class="group/header sticky top-0 z-50">
+    <div class="mx-auto max-w-[1440px] px-4 py-3 sm:px-8 sm:py-4 xl:px-12">
+      <div class="flex items-center justify-between gap-4 rounded-[20px] bg-white/70 p-2 backdrop-blur-md">
+        <a href="index.html" class="shrink-0 pl-1">
+          <img src="assets/nuview-logo.svg" alt="NuView Treatment Center" width="192" height="47" class="h-9 w-auto sm:h-[46.75px]" />
+        </a>
+
+        <nav class="hidden items-center gap-4 xl:flex min-[1400px]:gap-6" aria-label="Main">
+          <a href="who-we-are.html" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="tel:3233077997" class="btn-primary !px-5 !py-4 sm:!px-10 sm:!py-5" aria-label="Call (323) 307-7997">
+            <img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />
+          </a>
+          <label class="flex size-12 cursor-pointer items-center justify-center rounded-xl text-ink hover:bg-ink/5 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 xl:hidden">
+          <input id="menu-toggle" type="checkbox" class="sr-only" aria-controls="mobile-menu" aria-label="Menu" />
+            <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </label>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="mt-2 hidden rounded-[20px] bg-white p-3 shadow-[0_0_50px_rgba(0,0,0,0.08)] max-xl:group-has-[#menu-toggle:checked]/header:block" aria-label="Mobile">
+        <a href="who-we-are.html" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative isolate overflow-x-clip bg-mint">
+
+    <!-- ============ PAGE HERO ============ -->
+    <section class="wrap pb-16 pt-4 sm:pt-6 lg:pb-24 xl:pb-[120px] xl:pt-8">
+      <div class="relative overflow-hidden rounded-3xl border border-brand/[0.12] bg-gradient-to-r from-[#e2f6f4] to-[#f6fdfc] px-5 py-12 sm:px-10 sm:py-16 lg:rounded-[32px] xl:pl-16 xl:pr-14">
+        <div class="relative z-10 mx-auto flex flex-col items-center justify-center gap-6 text-center">
+          <h1 class="font-serif text-[36px] font-normal leading-[46px] text-ink sm:text-5xl sm:leading-[60px] xl:text-[60px] xl:leading-[76px]"><span class="italic">Intensive Outpatient Program</span> in Los Angeles</h1>
+          <p class="body-text max-w-[1000px] text-ink">NuView offers premier intensive outpatient programs for substance use, mental health, and dual diagnosis. Reach out to begin healing with our IOP program today - at your own pace.</p>
+          <div class="btn-pair pt-2 sm:justify-center sm:gap-4 sm:pt-5"><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Get Started</a><a href="#verify-insurance" class="btn-outline"><img src="assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a></div>
+        </div>
+        <!-- Decorative brand mark -->
+        <!-- Pinned to the panel's top-right corner in px (measured against the Figma 1440px render),
+             so it no longer shifts/scales when the panel grows taller on narrower screens. -->
+        <div class="pointer-events-none absolute hidden sm:block" style="top:140px;right:81px;width:428px;height:401px;transform:translate(50%,-50%) rotate(21.29deg)" aria-hidden="true">
+          <img src="assets/hero-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ IOP BUILT AROUND YOU (white card: heading + text) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-6 rounded-2xl bg-white p-5 sm:p-10 lg:flex-row lg:items-start lg:gap-12 xl:gap-20 xl:p-16">
+        <h2 class="h2 shrink-0 text-[#212321] lg:w-[40%] xl:w-[520px] xl:tracking-[-0.96px]"><span class="italic">Intensive Outpatient Programs</span> Built Around You</h2>
+        <div class="body-text flex flex-1 flex-col gap-5 text-black">
+          <p>An intensive outpatient program (IOP) is a structured outpatient treatment program for individuals who need more support than weekly therapy, but do not require inpatient or residential care.</p>
+          <p>NuView’s intensive outpatient program (IOP) in Los Angeles is built around your life - facilitating healing while keeping you connected with the real world, offering seamless integration for an engaged, empowering recovery journey. Our intensive outpatient mental health-focused approach reinforces recovery principles in the context of real-world circumstances for meaningful change. We tailor our IOP timeline to your needs and goals to ensure a strong foundation for your healthier tomorrow.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT FORM ============ -->
+    <section id="verify-insurance" class="relative scroll-mt-28 pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="pointer-events-none absolute inset-x-0 top-[-87px] -z-10 h-[1359px] bg-[linear-gradient(0deg,rgba(255,255,255,0)_0%,rgba(255,255,255,0.9)_29.808%,rgba(255,255,255,0.9)_73.077%,rgba(255,255,255,0)_100%)]"></div>
+
+      <div class="wrap">
+        <div class="flex flex-col gap-6 overflow-hidden rounded-[32px] pb-6 sm:px-8 sm:pb-8 lg:rounded-[48px] xl:px-12 xl:pb-12">
+          <div class="flex flex-col items-center gap-5 text-center text-[#212321]">
+            <h2 class="font-serif text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[50px] xl:text-[48px] xl:leading-[54px] xl:tracking-[-0.96px]">Need Someone To <span class="italic">Talk To</span>?</h2>
+            <p class="body-text">A simple, confidential conversation can be the beginning of healing.</p>
+          </div>
+
+          <div class="flex flex-col gap-8 lg:flex-row lg:items-stretch lg:gap-10 xl:gap-14">
+            <!-- Photo + quick contact -->
+            <div class="relative h-[460px] w-full shrink-0 overflow-hidden rounded-2xl sm:h-[600px] lg:h-auto lg:min-h-[640px] lg:w-1/2 min-[1400px]:w-[700px]">
+              <img src="assets/form-photo.jpg" alt="Smiling woman standing in a field of tall grass" class="absolute inset-0 size-full object-cover object-[50%_30%]" loading="lazy" />
+              <!-- Bottom fade: soft blur that eases in (no hard edge) + white gradient, as in Figma -->
+              <div class="pointer-events-none absolute bottom-0 left-0 h-[304px] w-full backdrop-blur-[2px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_60%)] [mask-image:linear-gradient(to_bottom,transparent,#000_60%)]"></div>
+              <div class="pointer-events-none absolute bottom-0 left-0 h-[304px] w-full bg-gradient-to-b from-white/0 from-[15.461%] to-white"></div>
+              <div class="absolute bottom-0 left-0 flex w-full justify-center p-4 sm:p-6"><div class="btn-pair sm:items-end sm:justify-center sm:gap-4">
+                <a href="tel:3233077997" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" /><span class="underline">(323) 307-7997</span></a>
+                <a href="mailto:info@nuviewtreatment.com" class="btn-white">
+                  <span class="relative size-4 -scale-x-100 overflow-hidden"><span class="absolute" style="inset:14.59% 8.33% 14.58% 8.33%"><span class="absolute" style="inset:-4.41% -3.75%"><img src="assets/icon-mail.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+                  info@nuviewtreatment.com
+                </a>
+              </div></div>
+            </div>
+
+            <!-- Form -->
+            <form class="flex flex-1 flex-col justify-center gap-4 lg:py-12" action="#" method="post">
+              <div class="grid gap-4 sm:grid-cols-2">
+                <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">First name*</span><input type="text" name="first_name" required autocomplete="given-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+                <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Last name*</span><input type="text" name="last_name" required autocomplete="family-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              </div>
+              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Email*</span><input type="email" name="email" required autocomplete="email" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Phone number*</span><input type="tel" name="phone" required autocomplete="tel" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+                <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Date of birth:*</span><input type="date" name="dob" required autocomplete="bday" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              </div>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Name of Insurance Provider*</span><input type="text" name="insurance_provider" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+                <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Member ID/Policy Number*</span><input type="text" name="member_id" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              </div>
+              <label class="flex flex-col gap-2">
+                <span class="text-base font-medium leading-6">I am inquiring for*</span>
+                <span class="relative">
+                  <select name="inquiring_for" required class="w-full appearance-none rounded-xl border border-field bg-white py-2.5 pl-4 pr-10 text-sm leading-[21px] text-ink outline-none invalid:text-[rgba(33,35,33,0.45)] focus:border-brand focus:ring-2 focus:ring-brand/20">
+                    <option value="" disabled selected>Select an option</option>
+                    <option>Myself</option>
+                    <option>A loved one</option>
+                    <option>A client / patient</option>
+                  </select>
+                  <img src="assets/icon-select-chevron.svg" alt="" class="pointer-events-none absolute right-4 top-1/2 size-5 -translate-y-1/2" />
+                </span>
+              </label>
+              <label class="flex items-start gap-4">
+                <input type="checkbox" name="sms_consent" class="mt-0.5 size-5 shrink-0 appearance-none rounded border border-field bg-white checked:border-brand checked:bg-brand checked:bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22><path d=%22M5 10.5l3 3 7-7%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>')] focus:ring-2 focus:ring-brand/20" />
+                <span class="text-xs capitalize leading-4 text-muted">I agree to receive recurring automated text messages at the phone number provided. Msg &amp; data rates may apply. Msg frequency varies. Reply HELP for help and STOP to cancel. View our <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> and <a href="https://nuviewtreatment.com/privacy-policy" target="_blank" rel="noopener" class="font-bold underline">Privacy Policy</a>.</span>
+              </label>
+              <div><button type="submit" class="btn-primary">Submit</button></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT CAN YOU EXPECT (numbered tiles) ============ -->
+    <section class="wrap flex flex-col items-center gap-10 pb-16 lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 max-w-[1138px] text-center text-[#212321]">What Can You Expect From NuView’s <span class="italic">Intensive Outpatient Programs?</span></h2>
+      <!-- Phones: looping card slider (js/sliders.js, same as the team slider) -->
+      <div class="flex w-full flex-col items-center gap-8 sm:hidden" data-slider>
+        <div class="no-scrollbar w-full snap-x snap-mandatory overflow-x-auto" data-track>
+          <div class="flex gap-4">
+            <div class="flex w-[85%] shrink-0 snap-start flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7" data-card>
+              <p class="font-serif text-[40px] leading-[44px] text-brand">01</p>
+              <p class="body-text text-[#212321]/90">Individually tailored timeline for substance use and mental health struggles through our outpatient substance use and outpatient mental health programs.</p>
+            </div>
+            <div class="flex w-[85%] shrink-0 snap-start flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7" data-card>
+              <p class="font-serif text-[40px] leading-[44px] text-brand">02</p>
+              <p class="body-text text-[#212321]/90">15 hours of treatment per week.</p>
+            </div>
+            <div class="flex w-[85%] shrink-0 snap-start flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7" data-card>
+              <p class="font-serif text-[40px] leading-[44px] text-brand">03</p>
+              <p class="body-text text-[#212321]/90">One-on-one and group psychotherapy sessions are scheduled as per your convenience.</p>
+            </div>
+            <div class="flex w-[85%] shrink-0 snap-start flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7" data-card>
+              <p class="font-serif text-[40px] leading-[44px] text-brand">04</p>
+              <p class="body-text text-[#212321]/90">Practical skill-building sessions that focus on coping skills, life skills training, and relapse prevention techniques.</p>
+            </div>
+            <div class="flex w-[85%] shrink-0 snap-start flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7" data-card>
+              <p class="font-serif text-[40px] leading-[44px] text-brand">05</p>
+              <p class="body-text text-[#212321]/90">Add-on services for relief and holistic healing.</p>
+            </div>
+            <div class="flex w-[85%] shrink-0 snap-start flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7" data-card>
+              <p class="font-serif text-[40px] leading-[44px] text-brand">06</p>
+              <p class="body-text text-[#212321]/90">Aftercare planning to ensure ongoing therapy/counseling, relapse prevention, medication management, and peer support.</p>
+            </div>
+            <div class="flex w-[85%] shrink-0 snap-start flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7" data-card>
+              <p class="font-serif text-[40px] leading-[44px] text-brand">07</p>
+              <p class="body-text text-[#212321]/90">Lifetime access to your case manager and counselor so that you feel supported in the journey moving forward.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+          <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
+        </div>
+      </div>
+      <!-- Tablet and up: tile grid (4 + 3 on desktop) -->
+      <div class="hidden w-full gap-4 sm:grid sm:grid-cols-2 lg:grid-cols-12 lg:gap-5">
+          <div class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7 sm:px-7 sm:py-8 lg:col-span-3">
+            <p class="font-serif text-[40px] leading-[44px] text-brand sm:text-5xl">01</p>
+            <p class="body-text text-[#212321]/90">Individually tailored timeline for substance use and mental health struggles through our outpatient substance use and outpatient mental health programs.</p>
+          </div>
+          <div class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7 sm:px-7 sm:py-8 lg:col-span-3">
+            <p class="font-serif text-[40px] leading-[44px] text-brand sm:text-5xl">02</p>
+            <p class="body-text text-[#212321]/90">15 hours of treatment per week.</p>
+          </div>
+          <div class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7 sm:px-7 sm:py-8 lg:col-span-3">
+            <p class="font-serif text-[40px] leading-[44px] text-brand sm:text-5xl">03</p>
+            <p class="body-text text-[#212321]/90">One-on-one and group psychotherapy sessions are scheduled as per your convenience.</p>
+          </div>
+          <div class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7 sm:px-7 sm:py-8 lg:col-span-3">
+            <p class="font-serif text-[40px] leading-[44px] text-brand sm:text-5xl">04</p>
+            <p class="body-text text-[#212321]/90">Practical skill-building sessions that focus on coping skills, life skills training, and relapse prevention techniques.</p>
+          </div>
+          <div class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7 sm:px-7 sm:py-8 lg:col-span-4">
+            <p class="font-serif text-[40px] leading-[44px] text-brand sm:text-5xl">05</p>
+            <p class="body-text text-[#212321]/90">Add-on services for relief and holistic healing.</p>
+          </div>
+          <div class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7 sm:px-7 sm:py-8 lg:col-span-4">
+            <p class="font-serif text-[40px] leading-[44px] text-brand sm:text-5xl">06</p>
+            <p class="body-text text-[#212321]/90">Aftercare planning to ensure ongoing therapy/counseling, relapse prevention, medication management, and peer support.</p>
+          </div>
+          <div class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-7 sm:px-7 sm:py-8 lg:col-span-4">
+            <p class="font-serif text-[40px] leading-[44px] text-brand sm:text-5xl">07</p>
+            <p class="body-text text-[#212321]/90">Lifetime access to your case manager and counselor so that you feel supported in the journey moving forward.</p>
+          </div>
+      </div>
+    </section>
+
+    <!-- ============ QUICK CHECK-IN (outlined card) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-8 rounded-[28px] border-[1.5px] border-brand bg-white px-5 py-8 sm:px-10 sm:py-10 lg:flex-row lg:items-center lg:gap-14 xl:px-14 xl:py-12">
+        <div class="flex flex-1 flex-col gap-3.5 text-[#212321]">
+          <h2 class="h2">Is the Intensive Outpatient Program Right for You? <span class="italic">Quick Check-In</span></h2>
+          <p class="body-text font-semibold">Taking a moment to check in with yourself can make a world of difference.</p>
+          <p class="body-text text-[#212321]/85">This quick check-in allows you to reflect on your feelings lately. By answering these questions, you will gain clarity on where you are now and the right level of care you might need moving forward. There is no right or wrong answer, just be honest with yourself.</p>
+        </div>
+        <div class="btn-pair shrink-0"><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-send-white.svg" alt="" class="size-4 -scale-x-100" />Take the Test</a></div>
+      </div>
+    </section>
+
+    <!-- ============ HOW AND WHY IOP WORKS (CSS-only tabs, same component as Dual Diagnosis) ============ -->
+    <!-- Each tab is a radio; css/site.css shows the panel whose data-sud matches the checked one.
+         Below lg each panel opens under its own tab (accordion); on lg+ it fills the right column. -->
+    <section class="sud wrap flex flex-col gap-10 pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-5 text-center">
+        <h2 class="h2 text-[#212321]">How and Why Do Our <span class="italic">Intensive Outpatient Programs</span> Work?</h2>
+        <div class="flex max-w-[1266px] flex-col gap-4 text-base leading-[26px] text-[#212321]/85">
+          <p>IOP provides structured outpatient care while allowing individuals to remain connected to work, school, family, and daily life. While being an outpatient treatment option, they offer the same intensity and care as inpatient treatment; at the same time, they also offer the flexibility of outpatient services, in that you can go back to your daily life after scheduled hours of treatment. At NuView, we even offer <a href="https://nuviewtreatment.com/treatment-programs/evening-iop" target="_blank" rel="noopener" class="underline hover:text-brand">evening IOPs</a> for students and working professionals.</p>
+          <p>In substance use and mental health IOP in Los Angeles, you participate in therapy, skill-building, and strengthening your community through evidence-based intensive outpatient treatment. Beyond their <a href="https://www.ncbi.nlm.nih.gov/books/NBK64102" target="_blank" rel="noopener" class="underline hover:text-brand">clinical efficacy</a>, IOPs are also more cost-effective, as they do not involve hospital stays.</p>
+          <p>The effectiveness of our IOPs puts them in a unique position in our continuum of care, offering the following services:</p>
+        </div>
+      </div>
+      <div class="grid gap-2 lg:grid-cols-[400px_1fr] lg:grid-rows-[repeat(6,auto)_1fr] lg:gap-x-6">
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="iop-service" value="one-on-one" class="sr-only" checked />
+          <span class="flex-1 text-base font-semibold leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">One-on-One Therapy</span>
+          <img src="assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-4 rounded-2xl bg-[#e6f9f7] p-5 sm:gap-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="one-on-one">
+          <span class="relative block size-16 sm:size-20 shrink-0" aria-hidden="true">
+              <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:11.67% 13.33% 13.33% 18.75%"><span class="absolute" style="inset:-2.08% -2.3%"><img src="assets/icon-assessment.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">One-on-One Therapy</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">One-on-one therapy, like <a href="https://nuviewtreatment.com/individual-therapy/cognitive-behavioral-therapy" target="_blank" rel="noopener" class="underline hover:text-brand">cognitive behavioral therapy</a>, <a href="https://nuviewtreatment.com/individual-therapy/dialectical-behavior-therapy" target="_blank" rel="noopener" class="underline hover:text-brand">dialectical behavior therapy</a>, and others, between you and your therapist offers the safe and private setting you need to explore your struggles and heal through effective intensive outpatient therapy.</p>
+        </div>
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="iop-service" value="group" class="sr-only" />
+          <span class="flex-1 text-base font-semibold leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">Group Therapy</span>
+          <img src="assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-4 rounded-2xl bg-[#e6f9f7] p-5 sm:gap-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="group">
+          <span class="relative block size-16 sm:size-20 shrink-0" aria-hidden="true">
+              <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:13.19% 14.58% 20.83% 14.58%"><span class="absolute" style="inset:-2.37% -2.21%"><img src="assets/icon-support.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Group Therapy</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">By bringing people with similar substance use and mental health struggles together in <a href="group-therapy.html" class="underline hover:text-brand">group therapy</a>, we ensure you do not ever feel alone in your recovery journey. It also offers a supportive environment where you can open up, find understanding, and move toward collective growth.</p>
+        </div>
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="iop-service" value="family" class="sr-only" />
+          <span class="flex-1 text-base font-semibold leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">Family Therapy</span>
+          <img src="assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-4 rounded-2xl bg-[#e6f9f7] p-5 sm:gap-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="family">
+          <span class="relative block size-16 sm:size-20 shrink-0" aria-hidden="true">
+              <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:20.83% 10.42%"><span class="absolute" style="inset:-2.68% -1.97%"><img src="assets/ins-who-member.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Family Therapy</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">There is an old proverb that says we begin and end with our family. Your family is crucial to your healing, but they need to feel supported, too. Through family therapy, we seek to strengthen your family dynamics so that your loved ones can be there for you in this journey.</p>
+        </div>
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="iop-service" value="holistic" class="sr-only" />
+          <span class="flex-1 text-base font-semibold leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">Holistic Healing Practices</span>
+          <img src="assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-4 rounded-2xl bg-[#e6f9f7] p-5 sm:gap-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="holistic">
+          <span class="relative block size-16 sm:size-20 shrink-0" aria-hidden="true">
+              <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:14.58% 9.58% 18.75% 25%"><span class="absolute" style="inset:-2.34% -2.39%"><img src="assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Holistic Healing Practices</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">We offer holistic therapies like meditation, <a href="https://nuviewtreatment.com/blog/mindfulness-therapy" target="_blank" rel="noopener" class="underline hover:text-brand">mindfulness</a>, and yoga to complement traditional therapy and lay the foundation for a healthier life ahead.</p>
+        </div>
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="iop-service" value="skills" class="sr-only" />
+          <span class="flex-1 text-base font-semibold leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">Coping Skills/Life Skills</span>
+          <img src="assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-4 rounded-2xl bg-[#e6f9f7] p-5 sm:gap-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="skills">
+          <span class="relative block size-16 sm:size-20 shrink-0" aria-hidden="true">
+              <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:12.08% 15.83% 14.58% 10.42%"><span class="absolute" style="inset:-2.13% -2.12%"><img src="assets/principle-service.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Coping Skills/Life Skills</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">We offer skill-building sessions so that you gain the practical tools you need to cope with life’s ups and downs, as you build a new, healthy life going forward.</p>
+        </div>
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="iop-service" value="aftercare" class="sr-only" />
+          <span class="flex-1 text-base font-semibold leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">Aftercare</span>
+          <img src="assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-4 rounded-2xl bg-[#e6f9f7] p-5 sm:gap-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="aftercare">
+          <span class="relative block size-16 sm:size-20 shrink-0" aria-hidden="true">
+              <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:14.58% 10.42% 12.5% 14.58%"><span class="absolute" style="inset:-2.14% -2.08%"><img src="assets/principle-dedication.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Aftercare</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">We provide aftercare involving ongoing therapy/counseling, <a href="https://nuviewtreatment.com/group-therapy/relapse-prevention" target="_blank" rel="noopener" class="underline hover:text-brand">relapse prevention</a>, medication management, and peer support to ease your transition to daily, independent life after you complete your program.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ADD-ON SERVICES (badge cards) ============ -->
+    <section class="wrap flex flex-col items-center gap-10 pb-16 lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 text-center text-[#212321]"><span class="italic">Add-On</span> Services</h2>
+      <div class="grid w-full gap-16 pt-12 md:grid-cols-2 md:gap-6">
+        <article class="relative flex flex-col items-center gap-4 rounded-[28px] border border-brand/15 bg-white px-5 pb-10 pt-[72px] text-center drop-shadow-[0_16px_20px_rgba(28,131,122,0.08)] sm:px-12 sm:pb-12">
+          <span class="absolute left-1/2 top-0 flex size-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-[6px] border-white bg-[#e6f9f7]"><span class="relative block size-16 shrink-0 overflow-hidden" aria-hidden="true">
+              <span class="absolute" style="inset:37.43% 6.25% 6.25% 37.22%"><img src="assets/svc-php-vector.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+              <span class="absolute" style="inset:0 18.22% 18.52% 0"><img src="assets/svc-php-group.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+            </span></span>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Psychiatry and Medication Management</h3>
+          <p class="body-text text-[#212321]/85">We offer psychiatry and <a href="https://nuviewtreatment.com/group-therapy/medication-management" target="_blank" rel="noopener" class="underline hover:text-brand">medication management</a> services for those enrolled in our IOPs. You can consult with our board-certified physicians and psychiatric practitioners for a personalized medication management plan.</p>
+        </article>
+        <article class="relative flex flex-col items-center gap-4 rounded-[28px] border border-brand/15 bg-white px-5 pb-10 pt-[72px] text-center drop-shadow-[0_16px_20px_rgba(28,131,122,0.08)] sm:px-12 sm:pb-12">
+          <span class="absolute left-1/2 top-0 flex size-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-[6px] border-white bg-[#e6f9f7]"><span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:14.58% 9.58% 18.75% 25%"><span class="absolute" style="inset:-2.34% -2.39%"><img src="assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span></span>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Ketamine-Assisted Therapy</h3>
+          <p class="body-text text-[#212321]/85">We offer ketamine-assisted therapy in safe and effective settings for conditions like depression, self-harm, and more.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ MEET OUR IOP TEAM (slider, same as Who We Are) ============ -->
+    <section class="wrap flex flex-col items-center gap-12 pb-16 lg:pb-24 xl:pb-[120px]" data-slider>
+      <div class="flex max-w-[1184px] flex-col items-center gap-6 text-center text-ink">
+        <h2 class="h2">Meet Our <span class="italic">Intensive Outpatient Program</span> Team</h2>
+        <p class="body-text">We have carefully selected the best of the best for your recovery. Our expert team brings training, experience, and understanding to your recovery. We believe in combining expertise with empathy to create a safe, non-judgmental setting for your healing.</p>
+      </div>
+      <div class="no-scrollbar -my-10 w-full snap-x snap-mandatory overflow-x-auto py-10" data-track>
+        <div class="flex gap-4">
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-justin-cohen.jpg" alt="Justin Cohen" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Justin Cohen</h3>
+              <p class="text-[15px] leading-7 text-white/85">Executive Director</p>
+            </div>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-linda-whiteside.jpg" alt="Linda Whiteside" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Linda Whiteside</h3>
+              <p class="text-[15px] leading-7 text-white/85">Clinical Supervisor</p>
+            </div>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-carolina-najera.jpg" alt="Carolina Najera" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Carolina Najera</h3>
+              <p class="text-[15px] leading-7 text-white/85">Operations Manager</p>
+            </div>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-alena-voss.jpg" alt="Alena Voss" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Alena Voss</h3>
+              <p class="text-[15px] leading-7 text-white/85">Lead Therapist</p>
+            </div>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-daniel-lathrop.jpg" alt="Daniel Lathrop" class="absolute max-w-none object-cover" style="left:-5.56%;top:-11.11%;width:111.11%;height:111.11%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Daniel Lathrop</h3>
+              <p class="text-[15px] leading-7 text-white/85">Director of Business Development and Admissions</p>
+            </div>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-ryan-peterson.jpg" alt="Dr. Ryan Peterson" class="absolute max-w-none object-cover" style="left:0;top:-60px;width:100%;height:calc(100% + 60px)" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Dr. Ryan Peterson</h3>
+              <p class="text-[15px] leading-7 text-white/85">Physician</p>
+            </div>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-joseph-mwangi.jpg" alt="Joseph Mwangi, PMHNP-BC" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Joseph Mwangi, PMHNP-BC</h3>
+              <p class="text-[15px] leading-7 text-white/85">Psychiatric Practitioner</p>
+            </div>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-julia-gache.jpg" alt="Julia Gache" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Julia Gache</h3>
+              <p class="text-[15px] leading-7 text-white/85">Primary Therapist</p>
+            </div>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-ross-williams.jpg" alt="Ross Williams" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Ross Williams</h3>
+              <p class="text-[15px] leading-7 text-white/85">Primary Therapist</p>
+            </div>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-antonio-hill.jpg" alt="Antonio Hill" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Antonio Hill</h3>
+              <p class="text-[15px] leading-7 text-white/85">Intake Coordinator</p>
+            </div>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-dakota-kreger.jpg" alt="Dakota Kreger" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Dakota Kreger</h3>
+              <p class="text-[15px] leading-7 text-white/85">Behavioral Health Technician</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="flex gap-4">
+        <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+        <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
+      </div>
+    </section>
+
+    <!-- ============ DIFFERENT IOPS WE OFFER (numbered columns) ============ -->
+    <section class="wrap flex flex-col items-center gap-10 pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex max-w-[1148px] flex-col items-center gap-6 text-center">
+        <h2 class="h2 max-w-[1056px] text-[#212321]">What are the Different <span class="italic">Intensive Outpatient Programs</span> we Offer?</h2>
+        <p class="body-text text-[#212321]/85">When you enter an IOP, you do not follow a one-size-fits-all path, as different persons have different recovery journeys and unique needs and goals. We curate our IOPs to meet these needs and goals by offering the following:</p>
+      </div>
+      <div class="grid w-full gap-8 md:grid-cols-3 md:gap-0">
+        <div class="flex flex-col gap-4 pt-2 md:px-6 xl:px-8 ">
+          <p class="font-serif text-[56px] leading-[64px] text-brand/35 sm:text-[64px] sm:leading-[70px]">01</p>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">IOP for Substance Use Disorders</h3>
+          <p class="text-base leading-[26px] text-[#212321]/85">We offer IOPs for different <a href="https://nuviewtreatment.com/substance-use-disorder" target="_blank" rel="noopener" class="underline hover:text-brand">substance use disorders</a>, such as <a href="https://nuviewtreatment.com/blog/alcohol-use-disorder" target="_blank" rel="noopener" class="underline hover:text-brand">alcohol use disorder</a>, opioid use disorder, cannabis use disorder, and more. We offer therapy, medication, and peer support, while also exploring the close ties between substance use and trauma with our trauma-focused care options.</p>
+        </div>
+        <div class="flex flex-col gap-4 pt-2 md:px-6 xl:px-8 border-t border-brand/20 pt-8 md:border-l md:border-t-0 md:pt-2">
+          <p class="font-serif text-[56px] leading-[64px] text-brand/35 sm:text-[64px] sm:leading-[70px]">02</p>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">IOP for Mental Health Disorders</h3>
+          <p class="text-base leading-[26px] text-[#212321]/85">Our <a href="https://nuviewtreatment.com/mental-health-disorders" target="_blank" rel="noopener" class="underline hover:text-brand">mental health IOP</a> offers intensive, personalized care for <a href="https://nuviewtreatment.com/blog/anxiety-disorder" target="_blank" rel="noopener" class="underline hover:text-brand">anxiety disorders</a>, <a href="https://nuviewtreatment.com/blog/depression-treatment" target="_blank" rel="noopener" class="underline hover:text-brand">depression</a>, <a href="https://nuviewtreatment.com/blog/bipolar-disorder" target="_blank" rel="noopener" class="underline hover:text-brand">bipolar disorders</a>, personality disorders, <a href="https://nuviewtreatment.com/blog/ptsd-treatment" target="_blank" rel="noopener" class="underline hover:text-brand">post-traumatic stress disorder</a>, psychosis, self-harm, and more. Our IOPs focus on getting to the root of these conditions and equipping you with the coping skills you need for a healthier life ahead of you.</p>
+        </div>
+        <div class="flex flex-col gap-4 pt-2 md:px-6 xl:px-8 border-t border-brand/20 pt-8 md:border-l md:border-t-0 md:pt-2">
+          <p class="font-serif text-[56px] leading-[64px] text-brand/35 sm:text-[64px] sm:leading-[70px]">03</p>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">IOP for Dual Diagnosis</h3>
+          <p class="text-base leading-[26px] text-[#212321]/85"><a href="dual-diagnosis-treatment.html" class="underline hover:text-brand">Dual diagnosis</a> refers to co-occurring substance use and mental health conditions. Oftentimes, these conditions occur together, which is why we offer IOPs to treat both simultaneously. While these may take longer than treating a single condition, they offer a well-rounded path to lasting recovery.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BENEFITS OF IOP (5-step path) ============ -->
+    <section class="wrap flex flex-col items-center gap-10 pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-6 text-center">
+        <h2 class="h2 text-[#212321]">What are the Benefits of Our <span class="italic">Intensive Outpatient Programs?</span></h2>
+        <p class="body-text max-w-[900px] text-[#212321]/85">Studies have shown that substance use and mental health disorders <a href="https://www.sciencedirect.com/science/article/abs/pii/S1077722922001122" target="_blank" rel="noopener" class="underline hover:text-brand">can be effectively treated</a> with IOPs, but they also offer the following benefits:</p>
+      </div>
+      <!-- Vertical below lg (each step draws the line down to the next dot); one line across on desktop -->
+      <ol class="relative flex w-full flex-col lg:grid lg:grid-cols-5 lg:gap-6 lg:before:absolute lg:before:left-[calc((100%-96px)/10)] lg:before:right-[calc((100%-96px)/10)] lg:before:top-[31px] lg:before:h-0.5 lg:before:bg-brand/25 lg:before:content-['']">
+        <li class="relative flex items-start gap-5 pb-8 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">01</span>
+          <p class="body-text pt-4 text-[#212321]/90 lg:pt-0">Reduction in the severity of the symptoms.</p>
+        </li>
+        <li class="relative flex items-start gap-5 pb-8 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">02</span>
+          <p class="body-text pt-4 text-[#212321]/90 lg:pt-0">Reinforcement of practical tools and skills, as you can apply them in real life almost immediately.</p>
+        </li>
+        <li class="relative flex items-start gap-5 pb-8 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">03</span>
+          <p class="body-text pt-4 text-[#212321]/90 lg:pt-0">Greater flexibility, therefore higher engagement.</p>
+        </li>
+        <li class="relative flex items-start gap-5 pb-8 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">04</span>
+          <p class="body-text pt-4 text-[#212321]/90 lg:pt-0">More cost-effective than inpatient and <a href="https://nuviewtreatment.com/treatment-programs/partial-hospitalization-program" target="_blank" rel="noopener" class="underline hover:text-brand">partial hospitalization programs (PHPs)</a>.</p>
+        </li>
+        <li class="relative flex items-start gap-5 pb-8 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">05</span>
+          <p class="body-text pt-4 text-[#212321]/90 lg:pt-0">Covered by insurance under the Affordable Care Act in the U.S.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ INSURANCE PARTNERS (logo marquee) ============ -->
+    <section class="mx-auto flex w-full max-w-[1440px] flex-col items-center gap-6 px-5 pb-16 sm:px-8 lg:px-[120px] lg:pb-24 xl:pb-[120px]">
+      <div class="flex w-full flex-col items-center gap-6 text-center">
+        <h2 class="h2 max-w-[1184px] text-ink">We Proudly Work With <span class="italic">Major Insurance Policies</span> for Quality Care</h2>
+        <img src="assets/line-insurance.svg" alt="" class="h-px w-full" />
+      </div>
+        <div class="insurance-mask h-9 w-full overflow-hidden" aria-label="Accepted insurance providers">
+          <div class="flex w-max animate-marquee hover:[animation-play-state:paused]">
+            <!-- set A -->
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[157px] overflow-hidden"><img src="assets/logo-bluecross.png" alt="BlueCross BlueShield" class="absolute max-w-none" style="height:152.23%;left:-5.71%;top:-31.51%;width:111.01%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[86px] overflow-hidden"><img src="assets/logo-cigna.png" alt="Cigna" class="absolute max-w-none" style="height:147.71%;left:-11.02%;top:-28.84%;width:117.43%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[119px] overflow-hidden"><img src="assets/logo-amerihealth.png" alt="AmeriHealth" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[132px] overflow-hidden"><img src="assets/logo-aetna.png" alt="Aetna" class="absolute max-w-none" style="height:193.55%;left:-12.34%;top:-38.71%;width:118.52%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[189px] overflow-hidden"><img src="assets/logo-anthem.png" alt="Anthem" class="absolute max-w-none" style="height:300%;left:0;top:-100%;width:100%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[120px] overflow-hidden"><img src="assets/logo-tricare.png" alt="TRICARE" class="absolute max-w-none" style="height:333.33%;left:0;top:-116.67%;width:100%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[161px] overflow-hidden"><img src="assets/logo-image18.png" alt="Insurance provider" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
+            <!-- set B (duplicate for seamless loop) -->
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[157px] overflow-hidden"><img src="assets/logo-bluecross.png" alt="" class="absolute max-w-none" style="height:152.23%;left:-5.71%;top:-31.51%;width:111.01%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[86px] overflow-hidden"><img src="assets/logo-cigna.png" alt="" class="absolute max-w-none" style="height:147.71%;left:-11.02%;top:-28.84%;width:117.43%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[119px] overflow-hidden"><img src="assets/logo-amerihealth.png" alt="" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[132px] overflow-hidden"><img src="assets/logo-aetna.png" alt="" class="absolute max-w-none" style="height:193.55%;left:-12.34%;top:-38.71%;width:118.52%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[189px] overflow-hidden"><img src="assets/logo-anthem.png" alt="" class="absolute max-w-none" style="height:300%;left:0;top:-100%;width:100%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[120px] overflow-hidden"><img src="assets/logo-tricare.png" alt="" class="absolute max-w-none" style="height:333.33%;left:0;top:-116.67%;width:100%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[161px] overflow-hidden"><img src="assets/logo-image18.png" alt="" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
+          </div>
+        </div>
+    </section>
+
+    <!-- ============ IOP VS PHP (comparison table) ============ -->
+    <section class="wrap flex flex-col items-center gap-8 pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-6 text-center text-[#212321]">
+        <h2 class="h2 xl:tracking-[-0.96px]">What Is the Difference Between an <span class="italic">Intensive Outpatient Program</span> and a <span class="italic">Partial Hospitalization Program?</span></h2>
+        <p class="body-text"><a href="https://nuviewtreatment.com/blog/php-vs-iop-which-program-is-right" target="_blank" rel="noopener" class="underline hover:text-brand">PHP vs IOP</a> are both intensive outpatient treatment programs, but they vary in intensity and duration. The difference between PHP and IOP is as follows:</p>
+      </div>
+      <div class="w-full overflow-x-auto rounded-3xl border border-brand/15 bg-white">
+        <table class="w-full min-w-[640px] border-collapse text-left">
+          <thead class="bg-brand text-white">
+            <tr>
+              <th scope="col" class="w-[150px] px-5 py-5 text-base font-medium leading-6 sm:w-[200px] lg:w-[260px] lg:px-6">Feature</th>
+              <th scope="col" class="px-5 py-5 text-base font-semibold leading-[25px] sm:text-[18px] lg:px-6">IOP (Intensive Outpatient Program)</th>
+              <th scope="col" class="px-5 py-5 text-base font-semibold leading-[25px] sm:text-[18px] lg:px-6">PHP (Partial Hospitalization Program)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="">
+              <th scope="row" class="px-5 py-[18px] align-middle text-base font-semibold leading-[26px] text-[#212321] lg:px-6">Treatment Schedule</th>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">5 hours per day, 3 days per week</td>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">6 hours per day, 5 days per week</td>
+            </tr>
+            <tr class="bg-[#e6f9f7]">
+              <th scope="row" class="px-5 py-[18px] align-middle text-base font-semibold leading-[26px] text-[#212321] lg:px-6">Flexibility</th>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Offers more flexibility for school, work, and daily responsibilities</td>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">More structured and intensive level of care</td>
+            </tr>
+            <tr class="">
+              <th scope="row" class="px-5 py-[18px] align-middle text-base font-semibold leading-[26px] text-[#212321] lg:px-6">Program Length</th>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Typically lasts around 12 weeks</td>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Typically lasts around 4 to 6 weeks</td>
+            </tr>
+            <tr class="bg-[#e6f9f7]">
+              <th scope="row" class="px-5 py-[18px] align-middle text-base font-semibold leading-[26px] text-[#212321] lg:px-6">Level of Care</th>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Ideal for those needing consistent care while maintaining daily life.</td>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Ideal for those needing more intensive daily care.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="body-text text-center text-[#212321]/85">With that being said, IOPs and PHPs do not have to exist separately in the continuum of substance use and mental health care. IOPs can serve as a step-down care option from PHPs, so you receive ongoing care and structure as you ease back into your daily life.</p>
+    </section>
+
+    <!-- ============ IOP VS WEEKLY THERAPY (comparison table) ============ -->
+    <section class="wrap flex flex-col items-center gap-8 pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-6 text-center text-[#212321]">
+        <h2 class="h2 xl:tracking-[-0.96px]">What Is the Difference Between a <span class="italic">Intensive Outpatient Program</span> and <span class="italic">Weekly Therapy?</span></h2>
+        <p class="body-text">Weekly therapy and an intensive outpatient program are different levels of care for substance use and mental health struggles:</p>
+      </div>
+      <div class="w-full overflow-x-auto rounded-3xl border border-brand/15 bg-white">
+        <table class="w-full min-w-[640px] border-collapse text-left">
+          <thead class="bg-brand text-white">
+            <tr>
+              <th scope="col" class="w-[150px] px-5 py-5 text-base font-medium leading-6 sm:w-[200px] lg:w-[260px] lg:px-6">Feature</th>
+              <th scope="col" class="px-5 py-5 text-base font-semibold leading-[25px] sm:text-[18px] lg:px-6">Weekly Therapy</th>
+              <th scope="col" class="px-5 py-5 text-base font-semibold leading-[25px] sm:text-[18px] lg:px-6">Intensive Outpatient Program (IOP)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="">
+              <th scope="row" class="px-5 py-[18px] align-middle text-base font-semibold leading-[26px] text-[#212321] lg:px-6">Level of Care</th>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Lower level of support for ongoing substance use or mental health concerns</td>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Higher level of structured support and care</td>
+            </tr>
+            <tr class="bg-[#e6f9f7]">
+              <th scope="row" class="px-5 py-[18px] align-middle text-base font-semibold leading-[26px] text-[#212321] lg:px-6">Session Frequency</th>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Typically 1 to 2 sessions per week</td>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Typically 9 to 15 hours of treatment per week</td>
+            </tr>
+            <tr class="">
+              <th scope="row" class="px-5 py-[18px] align-middle text-base font-semibold leading-[26px] text-[#212321] lg:px-6">Time Commitment</th>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Around 1 hour per session</td>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Multiple hours per session, several days a week</td>
+            </tr>
+            <tr class="bg-[#e6f9f7]">
+              <th scope="row" class="px-5 py-[18px] align-middle text-base font-semibold leading-[26px] text-[#212321] lg:px-6">Structure</th>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Primarily focused on therapy</td>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Combines therapy with structured recovery care</td>
+            </tr>
+            <tr class="">
+              <th scope="row" class="px-5 py-[18px] align-middle text-base font-semibold leading-[26px] text-[#212321] lg:px-6">Additional Support</th>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Limited to therapy session</td>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">May involve medication management, skills training, relapse prevention, aftercare planning, and case management services</td>
+            </tr>
+            <tr class="bg-[#e6f9f7]">
+              <th scope="row" class="px-5 py-[18px] align-middle text-base font-semibold leading-[26px] text-[#212321] lg:px-6">Daily Life Flexibility</th>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Minimal disruption to daily routine</td>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Structured around school, work, and personal responsibilities</td>
+            </tr>
+            <tr class="">
+              <th scope="row" class="px-5 py-[18px] align-middle text-base font-semibold leading-[26px] text-[#212321] lg:px-6">Ideal For</th>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Those managing mild to moderate challenges.</td>
+              <td class="px-5 py-[18px] align-middle text-base leading-[26px] text-[#212321]/85 lg:px-6">Those needing more consistent care, especially when therapy is not enough.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="body-text flex flex-col gap-3 text-center text-[#212321]/85">
+        <p>Many typically begin with weekly therapy, but when your needs evolve beyond therapy, then an IOP can be beneficial in providing more consistent structure and care.</p>
+        <p>Some signs you need more support than therapy are when you feel relieved after therapy, but struggle to manage between sessions, and also find yourself falling back into older patterns where you do not feel like you are moving forward. Sometimes, even your therapist will recommend a higher level of care.</p>
+      </div>
+    </section>
+
+    <!-- ============ IS IOP RIGHT FOR YOU (teal checklist) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-8 rounded-3xl bg-brand px-5 py-10 sm:p-12 lg:rounded-[32px] xl:p-16">
+        <h2 class="h2 text-center text-white">Is an <span class="italic">Intensive Outpatient Program</span> Right for You?</h2>
+        <p class="body-text text-center text-white/90">IOP substance use and IOP mental health services <a href="https://nuviewtreatment.com/blog/how-to-choose-the-right-outpatient-program" target="_blank" rel="noopener" class="underline hover:text-white">can be right for you</a> if:</p>
+        <ul class="grid w-full gap-4 md:grid-cols-2">
+          <li class="flex items-start gap-3.5 rounded-2xl bg-white/10 px-5 py-[18px] "><img src="assets/dd-check.svg" alt="" class="mt-0.5 size-6 shrink-0" /><span class="body-text text-white/95">You need more intensive care than weekly therapy or doctor visits, but not hospitalization.</span></li>
+          <li class="flex items-start gap-3.5 rounded-2xl bg-white/10 px-5 py-[18px] "><img src="assets/dd-check.svg" alt="" class="mt-0.5 size-6 shrink-0" /><span class="body-text text-white/95">You have completed an inpatient program or PHP and require step-down options to ease back into daily life.</span></li>
+          <li class="flex items-start gap-3.5 rounded-2xl bg-white/10 px-5 py-[18px] "><img src="assets/dd-check.svg" alt="" class="mt-0.5 size-6 shrink-0" /><span class="body-text text-white/95">You have a history of relapse or are on the verge of relapse.</span></li>
+          <li class="flex items-start gap-3.5 rounded-2xl bg-white/10 px-5 py-[18px] "><img src="assets/dd-check.svg" alt="" class="mt-0.5 size-6 shrink-0" /><span class="body-text text-white/95">You are struggling to maintain daily life and functioning levels, like education, job, family, and friends.</span></li>
+          <li class="flex items-start gap-3.5 rounded-2xl bg-white/10 px-5 py-[18px] md:col-span-2 md:mx-auto md:w-[calc(50%-8px)]"><img src="assets/dd-check.svg" alt="" class="mt-0.5 size-6 shrink-0" /><span class="body-text text-white/95">You need care and structure, along with flexibility.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ WHO IOP IS DESIGNED FOR (lead card + card) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-6 lg:flex-row lg:items-stretch">
+        <div class="flex flex-col justify-center gap-6 rounded-[28px] bg-[#e6f9f7] px-5 py-10 sm:px-12 sm:py-14 lg:w-[43.75%] lg:shrink-0">
+          <h2 class="h2 text-[#212321]">Who <span class="italic">IOP</span> Is Designed For?</h2>
+          <p class="body-text text-[#262323]">IOP in Los Angeles is designed for those who are trying to keep life moving forward, going to school/work, taking care of family, or handling everyday responsibilities - while quietly struggling on the inside.</p>
+        </div>
+        <div class="flex flex-1 flex-col gap-6 rounded-[28px] border border-brand/[0.12] bg-white p-5 sm:flex-row sm:p-9">
+          <span class="relative block size-16 shrink-0 overflow-hidden" aria-hidden="true">
+              <span class="absolute" style="inset:37.43% 6.25% 6.25% 37.22%"><img src="assets/svc-php-vector.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+              <span class="absolute" style="inset:0 18.22% 18.52% 0"><img src="assets/svc-php-group.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+            </span>
+          <div class="body-text flex flex-col gap-4 text-[#212321]/85">
+            <p>IOP in Los Angeles is designed for people who are keeping life moving, going to work or school, caring for family and handling everyday responsibilities, while quietly struggling on the inside.</p>
+            <p>Maybe you feel anxious, overwhelmed or drained more often than not. Maybe weekly therapy used to be enough, but now it no longer feels like enough support to manage what you are going through.</p>
+            <p>IOP provides more structure and clinical oversight without stepping away from your daily life. It gives you a safe setting to understand your challenges, build healthier coping tools and heal while staying connected to your responsibilities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW WE PERSONALIZE (icon features) ============ -->
+    <section class="wrap flex flex-col items-center gap-8 pb-16 lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 max-w-[1000px] text-center text-[#212321]">How Do We Personalize Our <span class="italic">Intensive Outpatient Programs</span> for You?</h2>
+      <p class="body-text max-w-[880px] text-center text-[#212321]/85">When you reach out to us at <a href="tel:3233077997" class="underline hover:text-brand">(323) 307-7997</a>, we listen to your story to understand your needs and goals. Then, we conduct a comprehensive psychiatric evaluation (“psych eval”) to personalize your IOP for you, with you:</p>
+      <ul class="grid w-full grid-cols-2 gap-y-8 rounded-[28px] border border-brand/[0.12] bg-white px-2 py-8 shadow-[0_16px_48px_rgba(28,131,122,0.08)] sm:px-4 lg:grid-cols-5 lg:py-10">
+        <li class="flex flex-col items-center gap-5 px-3 text-center sm:px-5   ">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:11.67% 13.33% 13.33% 18.75%"><span class="absolute" style="inset:-2.08% -2.3%"><img src="assets/icon-assessment.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+          <span class="text-base leading-6 text-[#212321]">Your Diagnosis</span>
+        </li>
+        <li class="flex flex-col items-center gap-5 px-3 text-center sm:px-5 border-l border-brand/15  lg:border-l lg:border-brand/15">
+          <span class="relative block size-16 shrink-0 overflow-hidden" aria-hidden="true">
+              <span class="absolute" style="inset:37.43% 6.25% 6.25% 37.22%"><img src="assets/svc-php-vector.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+              <span class="absolute" style="inset:0 18.22% 18.52% 0"><img src="assets/svc-php-group.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+            </span>
+          <span class="text-base leading-6 text-[#212321]">Your Primary Struggles</span>
+        </li>
+        <li class="flex flex-col items-center gap-5 px-3 text-center sm:px-5   lg:border-l lg:border-brand/15">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:20.83% 10.42%"><span class="absolute" style="inset:-2.68% -1.97%"><img src="assets/ins-who-member.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+          <span class="text-base leading-6 text-[#212321]">Your Age, Gender, and Background</span>
+        </li>
+        <li class="flex flex-col items-center gap-5 px-3 text-center sm:px-5 border-l border-brand/15  lg:border-l lg:border-brand/15">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:13.19% 14.58% 20.83% 14.58%"><span class="absolute" style="inset:-2.37% -2.21%"><img src="assets/icon-support.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+          <span class="text-base leading-6 text-[#212321]">Your Lived Experiences, Triggers, and Personal Preferences</span>
+        </li>
+        <li class="flex flex-col items-center gap-5 px-3 text-center sm:px-5  col-span-2 lg:col-span-1 lg:border-l lg:border-brand/15">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:14.58% 9.58% 18.75% 25%"><span class="absolute" style="inset:-2.34% -2.39%"><img src="assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+          <span class="text-base leading-6 text-[#212321]">The Best Therapeutic Interventions and Medications for Your Diagnosis</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ FITS INTO YOUR DAILY LIFE (text + key points) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col overflow-hidden rounded-[32px] border border-brand/[0.12] bg-white lg:flex-row">
+        <div class="flex flex-1 flex-col gap-5 bg-[#e6f9f7] px-5 py-10 sm:px-12 sm:py-14">
+          <h2 class="h2 text-[#212321]">Why NuView’s <span class="italic">Intensive Outpatient Program</span> Fits Into Your Daily Life?</h2>
+          <div class="body-text flex flex-col gap-3.5 text-[#212321]/85">
+            <p>One of the biggest advantages of NuView’s intensive outpatient program in Los Angeles is that it allows you to receive consistent care while staying connected to your world to live your everyday life. You can stay at home, maintain your routines, and continue responsibilities like school, work, or caring for your family while attending treatment sessions throughout the week.</p>
+            <p>Many IOPs offer flexible daytime and evening schedules, making it easier to fit care into your life instead of putting your life on hold. This seamless fit allows you to practice coping skills and apply what you learn in real-world circumstances while having the structure and oversight alongside you for healing and recovery.</p>
+          </div>
+        </div>
+        <ol class="flex flex-col justify-center px-5 py-6 sm:p-10 lg:w-[37.5%] lg:shrink-0">
+          <li class="flex items-center gap-4 border-b border-brand/[0.12] py-[18px] last:border-b-0"><span class="w-10 shrink-0 font-serif text-[28px] leading-[27px] text-brand">01</span><span class="flex-1 text-base font-medium leading-7 text-[#212321] sm:text-[18px]">Your Diagnosis</span></li>
+          <li class="flex items-center gap-4 border-b border-brand/[0.12] py-[18px] last:border-b-0"><span class="w-10 shrink-0 font-serif text-[28px] leading-[27px] text-brand">02</span><span class="flex-1 text-base font-medium leading-7 text-[#212321] sm:text-[18px]">Your Primary Struggles</span></li>
+          <li class="flex items-center gap-4 border-b border-brand/[0.12] py-[18px] last:border-b-0"><span class="w-10 shrink-0 font-serif text-[28px] leading-[27px] text-brand">03</span><span class="flex-1 text-base font-medium leading-7 text-[#212321] sm:text-[18px]">Your Age, Gender, and Background</span></li>
+          <li class="flex items-center gap-4 border-b border-brand/[0.12] py-[18px] last:border-b-0"><span class="w-10 shrink-0 font-serif text-[28px] leading-[27px] text-brand">04</span><span class="flex-1 text-base font-medium leading-7 text-[#212321] sm:text-[18px]">Your Lived Experiences, Triggers, and Personal Preferences</span></li>
+          <li class="flex items-center gap-4 border-b border-brand/[0.12] py-[18px] last:border-b-0"><span class="w-10 shrink-0 font-serif text-[28px] leading-[27px] text-brand">05</span><span class="flex-1 text-base font-medium leading-7 text-[#212321] sm:text-[18px]">The Best Therapeutic Interventions and Medications for Your Diagnosis</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ ACCREDITATIONS ============ -->
+    <section class="mx-auto w-full max-w-[1440px] px-5 pb-16 sm:px-8 lg:pb-24 xl:px-12 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-12 xl:px-[120px]">
+        <div class="flex w-full flex-col gap-6">
+          <h2 class="h2 text-center">NuView is <span class="italic">Fully Accredited</span> and Trusted By</h2>
+          <img src="assets/line-accr.svg" alt="" class="h-px w-full" />
+        </div>
+        <!-- Accreditation slider: to add a logo, copy one data-slide block -->
+        <div class="w-full" data-logo-slider>
+          <div class="no-scrollbar flex w-full snap-x snap-mandatory overflow-x-auto scroll-smooth" data-track>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[114px] overflow-hidden"><img src="assets/accr-1.png" alt="West Los Angeles Chamber of Commerce" class="absolute max-w-none" style="height:100%;left:-11.4%;top:-1.39%;width:126.32%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[144px] overflow-hidden"><img src="assets/accr-2.png" alt="LegitScript" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[119px] overflow-hidden"><img src="assets/accr-3.png" alt="BBB Accredited Business A+ Rating" class="absolute max-w-none" style="height:129.73%;left:-27.93%;top:-18.25%;width:156.52%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[66px] overflow-hidden"><img src="assets/accr-4.png" alt="National Association of Addiction Treatment Providers" class="absolute max-w-none" style="height:100%;left:-56.97%;top:-1.39%;width:218.18%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[52px] overflow-hidden"><img src="assets/accr-5.png" alt="The Joint Commission Gold Seal" class="absolute max-w-none" style="height:100%;left:-87.31%;top:-1.39%;width:276.92%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[46px] overflow-hidden"><img src="assets/accr-6.png" alt="California Department of Health Care Services" class="absolute max-w-none" style="height:100%;left:-106.52%;top:-1.39%;width:313.04%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><img src="assets/accr-7.webp" alt="SAMHSA - Substance Abuse and Mental Health Services Administration" class="h-12 w-auto max-w-[150px] object-contain" loading="lazy" /></div>
+          </div>
+        </div>
+        <div class="flex items-center justify-center gap-2" data-dots aria-label="Accreditation slides">
+          <img src="assets/dot-grey.svg" alt="" class="size-2" />
+          <span class="h-2 w-[72px] rounded-full bg-[#212321]"></span>
+          <img src="assets/dot-grey.svg" alt="" class="size-2" />
+        </div>
+        <p class="body-text max-w-[959px] text-center">We are a fully accredited treatment center in Los Angeles - which means you are working with a healthcare provider who meets U.S. rigorous standards, and your insurance is more likely to cover intensive outpatient programs with us.</p>
+      </div>
+    </section>
+
+    <!-- ============ NOT SURE WHICH LEVEL OF CARE (teal text block) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-6 rounded-3xl bg-brand px-5 py-12 text-center text-white sm:px-12 lg:rounded-[32px] xl:px-[120px] xl:py-[72px]">
+        <h2 class="h2">Not Sure Which <span class="italic">Level of Care</span> Is Right?</h2>
+        <div class="body-text flex flex-col gap-3.5 text-white/90">
+          <p>Figuring out whether you need weekly therapy, an IOP, or more structured care with PHP can feel confusing, especially when you are trying to keep up with everyday responsibilities while struggling internally.</p>
+          <p>At NuView, our clinical team is here to help you understand your options in a safe and confidential way. We take the time to learn about what you are experiencing and determine whether this level of care may be the right fit for you.</p>
+          <p>During this, we may understand your symptoms, daily functioning, substance use and mental health history, previous treatment experiences, insurance coverage, and the level of care that may best meet your needs.</p>
+          <p>The goal is simple - so that you gain clarity, feel informed, and make the next step toward care with confidence.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW TO GET STARTED (3-step timeline) ============ -->
+    <section class="wrap flex flex-col items-center gap-12 pb-16 lg:pb-24 xl:pb-[120px] lg:gap-16">
+      <div class="flex max-w-[1240px] flex-col items-center gap-6 text-center text-[#262323]">
+        <h2 class="h2 xl:tracking-[-0.96px]">How Can You <span class="italic">Get Started</span> With Our Intensive Outpatient Program?</h2>
+        <p class="body-text font-light">We believe receiving the care you need and deserve must be effortless, which is why we have kept our admission process very simple:</p>
+      </div>
+      <ol class="relative flex w-full flex-col lg:grid lg:grid-cols-3 lg:gap-8 lg:before:absolute lg:before:left-[calc((100%-64px)/6)] lg:before:right-[calc((100%-64px)/6)] lg:before:top-[31px] lg:before:h-0.5 lg:before:bg-brand/25 lg:before:content-['']">
+        <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">01</span>
+          <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
+            <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Reach Out</h3>
+            <p class="text-base leading-[1.6] text-[#212321]/80 sm:text-[18px]">Reach out to us at <a href="tel:3233077997" class="font-semibold underline hover:text-brand">(323) 307-7997</a>. We are available for you 24/7.</p>
+          </div>
+        </li>
+        <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">02</span>
+          <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
+            <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Psychiatric Evaluation</h3>
+            <p class="text-base leading-[1.6] text-[#212321]/80 sm:text-[18px]">We conduct a comprehensive psych eval to understand the diagnosis and your needs/goals and refer you to IOP if you need this level of care.</p>
+          </div>
+        </li>
+        <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">03</span>
+          <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
+            <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Begin Healing</h3>
+            <p class="text-base leading-[1.6] text-[#212321]/80 sm:text-[18px]">Meet with your clinical team and peers as you begin your journey toward recovery.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ OTHER AREAS WE SERVE (three letter filters) ============ -->
+    <!-- Each group is its own .areas block with its own radio name; css/site.css shows only the
+         city cards whose data-letter matches that group's checked letter. -->
+    <section class="wrap flex flex-col items-center gap-10 pb-16 lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 text-center text-[#212321]">What are the <span class="italic">Other Areas</span> We Serve?</h2>
+      <div class="areas flex w-full flex-col items-center gap-6">
+        <h3 class="font-serif text-2xl leading-8 text-[#212321]">Primary LA Support</h3>
+        <div class="no-scrollbar -mx-5 flex w-[calc(100%+40px)] gap-2 overflow-x-auto px-5 sm:mx-0 sm:w-auto sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0 [&>:first-child]:ml-auto [&>:last-child]:mr-auto sm:[&>:first-child]:ml-0 sm:[&>:last-child]:mr-0" role="radiogroup" aria-label="Primary LA Support: filter cities by first letter">
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-la" value="b" class="sr-only" checked />B</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-la" value="g" class="sr-only" />G</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-la" value="l" class="sr-only" />L</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-la" value="p" class="sr-only" />P</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-la" value="s" class="sr-only" />S</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-la" value="t" class="sr-only" />T</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-la" value="w" class="sr-only" />W</label>
+        </div>
+        <ul class="flex w-full flex-wrap justify-center gap-4">
+          <li class="w-full sm:w-[302px]" data-letter="b"><a href="https://nuviewtreatment.com/iop-in-burbank" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Burbank<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="g"><a href="https://nuviewtreatment.com/iop-in-glendale-california" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Glendale<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="l"><a href="https://nuviewtreatment.com/iop-in-long-beach" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Long Beach<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="p"><a href="https://nuviewtreatment.com/iop-in-pasadena-california" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Pasadena<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="s"><a href="https://nuviewtreatment.com/iop-in-santa-monica" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Santa Monica<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="t"><a href="https://nuviewtreatment.com/iop-in-torrance" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Torrance<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="w"><a href="https://nuviewtreatment.com/iop-in-west-hollywood" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">West Hollywood<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+        </ul>
+      </div>
+      <div class="areas flex w-full flex-col items-center gap-6">
+        <h3 class="font-serif text-2xl leading-8 text-[#212321]">Orange County</h3>
+        <div class="no-scrollbar -mx-5 flex w-[calc(100%+40px)] gap-2 overflow-x-auto px-5 sm:mx-0 sm:w-auto sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0 [&>:first-child]:ml-auto [&>:last-child]:mr-auto sm:[&>:first-child]:ml-0 sm:[&>:last-child]:mr-0" role="radiogroup" aria-label="Orange County: filter cities by first letter">
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-oc" value="a" class="sr-only" checked />A</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-oc" value="c" class="sr-only" />C</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-oc" value="f" class="sr-only" />F</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-oc" value="g" class="sr-only" />G</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-oc" value="h" class="sr-only" />H</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-oc" value="i" class="sr-only" />I</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-oc" value="n" class="sr-only" />N</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-oc" value="o" class="sr-only" />O</label>
+        </div>
+        <ul class="flex w-full flex-wrap justify-center gap-4">
+          <li class="w-full sm:w-[302px]" data-letter="a"><a href="https://nuviewtreatment.com/iop-in-anaheim" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Anaheim<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="c"><a href="https://nuviewtreatment.com/iop-in-costa-mesa" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Costa Mesa<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="f"><a href="https://nuviewtreatment.com/iop-in-fullerton" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Fullerton<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="g"><a href="https://nuviewtreatment.com/iop-in-garden-grove" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Garden Grove<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="h"><a href="https://nuviewtreatment.com/iop-in-huntington-beach" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Huntington Beach<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="i"><a href="https://nuviewtreatment.com/iop-in-irvine" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Irvine<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="n"><a href="https://nuviewtreatment.com/iop-in-newport-beach" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Newport Beach<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="o"><a href="https://nuviewtreatment.com/iop-in-orange" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Orange<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+        </ul>
+      </div>
+      <div class="areas flex w-full flex-col items-center gap-6">
+        <h3 class="font-serif text-2xl leading-8 text-[#212321]">Additional Nearby Areas</h3>
+        <div class="no-scrollbar -mx-5 flex w-[calc(100%+40px)] gap-2 overflow-x-auto px-5 sm:mx-0 sm:w-auto sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0 [&>:first-child]:ml-auto [&>:last-child]:mr-auto sm:[&>:first-child]:ml-0 sm:[&>:last-child]:mr-0" role="radiogroup" aria-label="Additional Nearby Areas: filter cities by first letter">
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-near" value="c" class="sr-only" checked />C</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-near" value="d" class="sr-only" />D</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-near" value="l" class="sr-only" />L</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-near" value="n" class="sr-only" />N</label>
+          <label class="flex shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#ededed] bg-white px-5 py-2.5 text-[18px] leading-7 text-ink transition-colors hover:border-brand/50 has-[:checked]:border-brand has-[:checked]:font-semibold has-[:checked]:text-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-6 sm:py-3"><input type="radio" name="city-near" value="s" class="sr-only" />S</label>
+        </div>
+        <ul class="flex w-full flex-wrap justify-center gap-4">
+          <li class="w-full sm:w-[302px]" data-letter="c"><a href="https://nuviewtreatment.com/iop-in-culver-city" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Culver City<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="d"><a href="https://nuviewtreatment.com/iop-in-downey" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Downey<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="l"><a href="https://nuviewtreatment.com/iop-in-lakewood-california" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Lakewood<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="n"><a href="https://nuviewtreatment.com/iop-in-north-hollywood" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">North Hollywood<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+          <li class="w-full sm:w-[302px]" data-letter="s"><a href="https://nuviewtreatment.com/iop-in-sherman-oaks" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl border border-brand/15 bg-white py-6 pl-7 pr-6 text-[18px] font-medium leading-7 text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-colors hover:border-brand">Sherman Oaks<img src="assets/icon-city-arrow.svg" alt="" class="size-8" /></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CTA (teal) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="relative flex flex-col items-center gap-10 overflow-hidden rounded-2xl bg-brand px-6 py-12 sm:p-12 xl:gap-12 xl:px-12 xl:py-20">
+        <div class="relative z-10 flex max-w-[1184px] flex-col items-center gap-6 text-center text-white">
+          <h2 class="h2 italic">No Matter What You Are Going Through, We Are Here For You!</h2>
+          <p class="body-text">Do not delay your recovery any longer; begin your IOP treatment today!</p>
+        </div>
+        <div class="btn-pair relative z-10 sm:justify-center">
+          <a href="tel:3233077997" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" />Speak To Us Today!</a>
+          <a href="#verify-insurance" class="btn-outline-white"><img src="assets/icon-shield-white.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a>
+        </div>
+        <!-- Decorative brand mark + glow -->
+        <div class="pointer-events-none absolute right-[80px] top-[70px] size-[300px] -translate-y-1/2 translate-x-1/2 rotate-[21.29deg] sm:right-[130px] sm:top-[100px] sm:h-[461px] sm:w-[460px]" aria-hidden="true">
+          <img src="assets/cta-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+        <div class="pointer-events-none absolute left-[-152px] top-[274px] size-[497px]" aria-hidden="true">
+          <div class="absolute" style="inset:-50.3%"><img src="assets/cta-glow.svg" alt="" class="block size-full max-w-none" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="wrap flex flex-col gap-10 lg:flex-row lg:items-center lg:gap-12 xl:gap-20">
+        <div class="flex flex-1 flex-col gap-8 self-stretch lg:gap-[120px]">
+          <h2 class="h2 text-[#212321]">Frequently Asked Questions About <span class="italic">Intensive Outpatient Programs (IOPs)</span></h2>
+          <div><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a></div>
+        </div>
+        <div class="flex flex-1 flex-col">
+          <details class="group border-b border-muted" name="faq" open>
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">What is an intensive outpatient program (IOP)?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">An intensive outpatient program (IOP) is a structured outpatient treatment program that provides multiple therapy sessions per week for mental health, substance use, or dual diagnosis conditions while allowing individuals to continue daily responsibilities.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">What is the difference between IOP and PHP?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">IOP provides flexible structured care, while PHP provides more intensive daily treatment and support.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Can you work while in IOP?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">Yes. Many IOP programs offer daytime or evening schedules that allow individuals to continue work, school, or family responsibilities while receiving treatment.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">How many hours per week is IOP?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">Most IOP programs involve approximately 9–15 hours of treatment per week, depending on clinical needs.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">How do I know if I need more than therapy?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">If symptoms are becoming harder to manage, therapy no longer feels sufficient, or daily functioning is being affected, a higher level of support like IOP may help.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Will insurance cover IOP?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">Yes, most health insurance plans cover IOPs. Call NuView at <a href="tel:3233077997" class="underline">(323) 307-7997</a> to verify your insurance today!</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative bg-ink text-white">
+    <div class="mx-auto flex max-w-[1440px] flex-col gap-12 px-5 pb-12 pt-16 sm:px-8 lg:pt-24 xl:px-12 xl:pt-[120px]">
+      <div class="grid gap-12 md:grid-cols-2 xl:flex xl:items-start">
+        <div class="flex flex-col gap-4 xl:flex-1">
+          <img src="assets/nuview-logo-white.svg" alt="NuView Treatment Center" width="131" height="32" class="h-8 w-[131px]" />
+          <p class="body-text">NuView Treatment Center offers evidence-based, personalized care for persons facing substance use and mental health challenges. Our licensed clinicians deliver personalized services, grounded in scientific, ethical, and privacy standards to ensure your safety and lasting recovery.</p>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-4">
+              <img src="assets/badge-legitscript.png" alt="LegitScript Certified" class="h-24 w-[89px] object-cover" loading="lazy" />
+              <img src="assets/badge-jointcommission.png" alt="The Joint Commission National Quality Approval" class="size-24 object-cover" loading="lazy" />
+            </div>
+            <img src="assets/badge-recovery.png" alt="Recovery.com" class="h-auto w-full max-w-[298px] object-cover" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-6 whitespace-nowrap">
+          <p class="text-[18px] font-semibold capitalize leading-7">Explore</p>
+          <ul class="flex flex-col gap-5 text-[18px] leading-7">
+            <li><a href="index.html" class="underline hover:text-[#8fd6cf]">Home</a></li>
+            <li><a href="who-we-are.html" class="underline hover:text-[#8fd6cf]">About Us</a></li>
+            <li><a href="our-facility.html" class="underline hover:text-[#8fd6cf]">Our Facility</a></li>
+            <li><a href="https://nuviewtreatment.com/what-we-treat" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">What We Treat</a></li>
+            <li><a href="https://nuviewtreatment.com/php-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">PHP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/iop-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">IOP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/aa-meetings-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">AA Meetings</a></li>
+            <li><a href="https://nuviewtreatment.com/admission-process" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Admission</a></li>
+            <li><a href="contact-us.html" class="underline hover:text-[#8fd6cf]">Contact Us</a></li>
+            <li><a href="https://nuviewtreatment.com/blog" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-5 xl:w-[305px]">
+          <p class="text-[18px] font-semibold capitalize leading-7">Quick Contact</p>
+          <div class="flex flex-col gap-4 text-[18px] leading-8">
+            <div class="flex items-center gap-4"><img src="assets/footer-phone.svg" alt="" class="size-5 shrink-0" /><a href="tel:3233077997" class="underline hover:text-[#8fd6cf]">(323) 307-7997</a></div>
+            <div class="flex items-center gap-4"><img src="assets/footer-mail.svg" alt="" class="size-5 shrink-0" /><a href="mailto:info@nuviewtreatment.com" class="break-all underline hover:text-[#8fd6cf]">info@nuviewtreatment.com</a></div>
+            <div class="flex items-start gap-4">
+              <span class="relative mt-1.5 size-5 shrink-0 overflow-hidden"><span class="absolute" style="inset:8.33% 12.5% 0.78% 12.5%"><img src="assets/footer-location.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span></span>
+              <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">2370 S Robertson Blvd Los Angeles, CA 90034</a>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="block overflow-hidden rounded-xl">
+            <img src="assets/footer-map.jpg" alt="Map showing NuView Treatment Center location" class="h-[193px] w-full object-cover" loading="lazy" />
+          </a>
+        </div>
+
+        <div class="xl:w-[330px]">
+          <div class="flex flex-col items-center gap-5 rounded-2xl bg-mint p-6">
+            <p class="text-center font-serif text-2xl capitalize leading-8 text-[#101111]">Are you covered for behavioral health treatment? Check your insurance.</p>
+            <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Check My Insurance</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-white/10 p-4 text-xs capitalize leading-4">
+        <p class="mb-4">Disclaimer: The information on this website is provided for general informational purposes only and describes services offered by NuView Treatment Center. It is not a substitute for professional medical advice, diagnosis, or treatment, or for a comprehensive psychiatric and physical evaluation by a licensed clinician. Do not disregard or delay seeking professional advice because of something you read on this site. Treatment plans and outcomes vary, and no specific results are guaranteed.</p>
+        <p class="mb-4">If you are experiencing an emergency, call 911 or go to the nearest emergency room. If you or someone you know is in crisis, call or text 988 (U.S. Suicide &amp; Crisis Lifeline).</p>
+        <p>See our <a href="https://nuviewtreatment.com/privacy-policy" target="_blank" rel="noopener" class="underline">Privacy Policy</a> for more information.</p>
+      </div>
+
+      <img src="assets/line-footer.svg" alt="" class="h-px w-full" />
+
+      <p class="text-center text-xs capitalize leading-6">
+        <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="font-bold underline">Certified by the State Department of Health Care Services 190093AP 11/30/2028</a><br />
+        ©2026 NuView Treatment Center. All Rights Reserved |
+        <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> |
+        <a href="#" class="font-bold underline">Editorial Policy</a> |
+        <a href="#" class="font-bold underline">Cookie Settings</a>
+      </p>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is an intensive outpatient program (IOP)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "An intensive outpatient program (IOP) is a structured outpatient treatment program that provides multiple therapy sessions per week for mental health, substance use, or dual diagnosis conditions while allowing individuals to continue daily responsibilities."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between IOP and PHP?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "IOP provides flexible structured care, while PHP provides more intensive daily treatment and support."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you work while in IOP?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Many IOP programs offer daytime or evening schedules that allow individuals to continue work, school, or family responsibilities while receiving treatment."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many hours per week is IOP?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most IOP programs involve approximately 9–15 hours of treatment per week, depending on clinical needs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I know if I need more than therapy?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If symptoms are becoming harder to manage, therapy no longer feels sufficient, or daily functioning is being affected, a higher level of support like IOP may help."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will insurance cover IOP?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, most health insurance plans cover IOPs. Call NuView at (323) 307-7997 to verify your insurance today!"
+        }
+      }
+    ]
+  }
+  </script>
+  <script src="js/sliders.js"></script>
+</body>
+</html>

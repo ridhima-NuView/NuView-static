@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drug and Alcohol Treatment for Veterans in Los Angeles | NuView Treatment Center</title>
+  <meta name="description" content="Outpatient drug and alcohol treatment for veterans in Los Angeles. NuView is in network with TriWest for the VA Community Care Network, subject to eligibility and VA referral approval." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#1c837a', dark: '#015049' },
+            ink: '#141515',
+            mint: '#f0fffe',
+            muted: '#7b7d7b',
+            field: '#e7e9ea',
+          },
+          fontFamily: {
+            serif: ['Baskervville', 'Georgia', 'serif'],
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          keyframes: {
+            marquee: { '0%': { transform: 'translateX(0)' }, '100%': { transform: 'translateX(-50%)' } },
+            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(10px)' } },
+          },
+          animation: {
+            marquee: 'marquee 30s linear infinite',
+            float: 'float 2.4s ease-in-out infinite',
+          },
+        },
+      },
+    };
+  </script>
+  <style type="text/tailwindcss">
+    @layer components {
+      .wrap { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-20; }
+      .h2 { @apply font-serif font-normal text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[54px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
+      .body-text { @apply text-base leading-[26px] sm:text-[18px] sm:leading-[28px]; }
+      .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-b-4 px-6 py-5 text-sm font-semibold uppercase leading-4 transition-colors sm:px-10; }
+      .btn-primary { @apply btn border-brand border-b-brand-dark bg-brand text-white hover:bg-[#17736b]; }
+      .btn-outline { @apply btn border-ink text-ink hover:bg-ink/5; }
+      .btn-white { @apply btn border-white border-b-ink bg-white text-ink drop-shadow-[0_4px_8px_rgba(0,0,0,0.1)] hover:bg-mint; }
+      .btn-outline-white { @apply btn border-white text-white hover:bg-white/10; }
+      .btn-pair { @apply grid w-full grid-cols-1 gap-4 sm:flex sm:w-auto sm:flex-wrap sm:gap-5; } /* mobile: equal full-width stack; sm+: Figma widths */
+      .pill { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand/10 py-1.5 pl-3 pr-3.5 text-[13px] font-medium uppercase leading-5 tracking-[1.3px] text-brand; }
+      .arrow-btn { @apply flex size-11 shrink-0 items-center justify-center rounded-full transition disabled:opacity-40 max-sm:[&>img]:size-5 sm:size-14; } /* smaller on mobile */
+      .arrow-prev { @apply arrow-btn border border-brand/35 bg-white hover:bg-mint; }
+      .arrow-next { @apply arrow-btn bg-brand hover:bg-[#17736b]; }
+    }
+  </style>
+  <link rel="stylesheet" href="../css/site.css" />
+</head>
+
+<body class="bg-mint font-sans text-ink antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header class="group/header sticky top-0 z-50">
+    <div class="mx-auto max-w-[1440px] px-4 py-3 sm:px-8 sm:py-4 xl:px-12">
+      <div class="flex items-center justify-between gap-4 rounded-[20px] bg-white/70 p-2 backdrop-blur-md">
+        <a href="../index.html" class="shrink-0 pl-1">
+          <img src="../assets/nuview-logo.svg" alt="NuView Treatment Center" width="192" height="47" class="h-9 w-auto sm:h-[46.75px]" />
+        </a>
+
+        <nav class="hidden items-center gap-4 xl:flex min-[1400px]:gap-6" aria-label="Main">
+          <a href="../who-we-are.html" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">About Us <img src="../assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">What We Treat <img src="../assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Programs <img src="../assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Services <img src="../assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Veterans &amp; Military <img src="../assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Insurance <img src="../assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Admissions <img src="../assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="tel:3233077997" class="btn-primary !px-5 !py-4 sm:!px-10 sm:!py-5" aria-label="Call (323) 307-7997">
+            <img src="../assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />
+          </a>
+          <label class="flex size-12 cursor-pointer items-center justify-center rounded-xl text-ink hover:bg-ink/5 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 xl:hidden">
+          <input id="menu-toggle" type="checkbox" class="sr-only" aria-controls="mobile-menu" aria-label="Menu" />
+            <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </label>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="mt-2 hidden rounded-[20px] bg-white p-3 shadow-[0_0_50px_rgba(0,0,0,0.08)] max-xl:group-has-[#menu-toggle:checked]/header:block" aria-label="Mobile">
+        <a href="../who-we-are.html" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">About Us <img src="../assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">What We Treat <img src="../assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Programs <img src="../assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Services <img src="../assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Veterans &amp; Military <img src="../assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Insurance <img src="../assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Admissions <img src="../assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative isolate overflow-x-clip bg-mint">
+
+    <!-- ============ PAGE HERO ============ -->
+    <section class="wrap pb-16 pt-4 sm:pt-6 lg:pb-24 xl:pb-[120px] xl:pt-8">
+      <div class="relative overflow-hidden rounded-3xl border border-brand/[0.12] bg-gradient-to-r from-[#e2f6f4] to-[#f6fdfc] px-5 py-12 sm:px-10 sm:py-16 lg:rounded-[32px] xl:pl-16 xl:pr-14">
+        <div class="relative z-10 mx-auto flex flex-col items-center justify-center gap-6 text-center">
+          <h1 class="font-serif text-[36px] font-normal leading-[46px] text-[#212321] sm:text-5xl sm:leading-[60px] xl:text-[56px] xl:leading-[1.12]">Drug and Alcohol Treatment <span class="italic">for Veterans</span> in Los Angeles</h1>
+          <div class="flex max-w-[1160px] flex-col gap-3 text-base leading-[1.65] text-[#212321]/85">
+            <p>Finding the right support for substance use can be difficult, especially when it overlaps with the challenges of transitioning out of military service, managing chronic pain, or coping with stress. NuView Treatment Center provides outpatient drug and alcohol treatment for veterans in Los Angeles, with care tailored to individual needs.</p>
+            <p>NuView is in network with TriWest for the VA Community Care Network, subject to eligibility and VA referral approval.</p>
+          </div>
+          <div class="btn-pair sm:justify-center">
+            <a href="tel:3233077997" class="btn-primary"><img src="../assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Speak with Admissions</a>
+            <a href="#verify-insurance" class="btn-outline"><img src="../assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a>
+          </div>
+          <p class="rounded-lg bg-ink/[0.06] px-3.5 py-2 text-[13px] leading-5 text-ink/80">Clinically reviewed by <a href="../our-staff.html" class="font-semibold text-brand hover:underline">Linda Whiteside, MA, LPCC</a> | Updated <time datetime="2026-10-28">28 October 2026</time></p>
+          <!-- Accreditation badges (wrap to two rows on small phones) -->
+          <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-4 sm:gap-8" aria-label="Accreditations and networks">
+            <li><a href="https://www.jointcommission.org/en-us/about-us/recognizing-excellence/find-accredited-organizations/677132" target="_blank" rel="noopener" class="block"><img src="../assets/badge-jointcommission.png" alt="The Joint Commission Gold Seal of Approval" class="size-20 object-contain" /></a></li>
+            <li><a href="https://www.legitscript.com/websites/?checker_keywords=nuviewtreatment.com" target="_blank" rel="noopener" class="block"><img src="../assets/badge-legitscript.png" alt="LegitScript Certified" class="h-20 w-[74px] object-contain" /></a></li>
+            <li><a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="relative block h-20 w-[77px] overflow-hidden"><img src="../assets/accr-6.png" alt="California Department of Health Care Services (DHCS)" class="absolute max-w-none" style="height:100%;left:-106.52%;top:-1.39%;width:313.04%" /></a></li>
+            <li class="relative h-20 w-[123px] overflow-hidden"><div class="absolute overflow-hidden" style="inset:27.65% 1.77% 27.35% 0.61%"><img src="../assets/logo-tricare.png" alt="TriWest Healthcare Alliance" class="absolute max-w-none" style="height:333.33%;left:0;top:-116.67%;width:100%" /></div></li>
+          </ul>
+        </div>
+        <!-- Decorative brand mark (same placement as the other page heroes) -->
+        <div class="pointer-events-none absolute hidden sm:block" style="top:146px;right:68px;width:457px;height:390px;transform:translate(50%,-50%) rotate(21.29deg)" aria-hidden="true">
+          <img src="../assets/hero-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEED IMMEDIATE HELP (dark band) ============ -->
+    <section class="bg-[#284244] text-white">
+      <div class="wrap flex flex-col items-start gap-6 py-12 sm:py-16 lg:flex-row lg:items-center lg:gap-10 xl:py-20">
+        <span class="flex size-[72px] shrink-0 items-center justify-center rounded-full bg-white xl:size-[88px]"><img src="../assets/icon-crisis-shield.svg" alt="" class="size-[34px] xl:size-[41px]" /></span>
+        <div class="flex flex-1 flex-col gap-3 text-white/80">
+          <h2 class="font-serif text-[28px] leading-[36px] sm:text-[32px] sm:leading-[40px]">Need <span class="italic">Immediate Help?</span></h2>
+          <p class="text-base leading-[26px] sm:text-[18px] sm:leading-[30px]">Call the Veterans Crisis Line: dial <a href="tel:988" class="font-medium text-white underline">988, then press 1</a>, or text <a href="sms:838255" class="font-medium text-white underline">838255</a>. Free, confidential, 24/7. In an emergency, call <a href="tel:911" class="font-medium text-white underline">911</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SUBSTANCE USE AMONG VETERANS & PTSD (two tinted cards) ============ -->
+    <section class="wrap py-16 lg:py-24 xl:py-[120px]">
+      <div class="grid gap-4 md:grid-cols-2 lg:gap-6">
+        <article class="flex flex-col items-start gap-5 rounded-3xl bg-[#e6f9f7] p-6 sm:p-10 xl:p-12">
+          <h2 class="font-serif text-[28px] leading-[1.25] text-[#212321] sm:text-[32px]">Substance Use <span class="italic">Among Veterans</span></h2>
+          <div class="flex flex-col gap-3.5 text-base leading-[1.6] text-[#212321]/85">
+            <p>Military service and the transition to civilian life can involve physical, emotional, and practical challenges.</p>
+            <p>Some veterans experience chronic pain, trauma-related concerns, or difficulty adjusting to changes in routine and support systems. These factors can overlap with substance use concerns, although every veteran’s experience is different.</p>
+            <p><a href="https://www.va.gov/health-care/health-needs-conditions/substance-use-problems/" target="_blank" rel="noopener" class="font-semibold underline hover:text-brand">The U.S. Department of Veterans Affairs</a> recognizes that substance use disorders can occur alongside other health conditions and challenges affecting daily life. Understanding these overlapping concerns can help inform an appropriate treatment plan.</p>
+          </div>
+        </article>
+        <article class="flex flex-col items-start gap-5 rounded-3xl bg-[#e6f9f7] p-6 sm:p-10 xl:p-12">
+          <h2 class="font-serif text-[28px] leading-[1.25] text-[#212321] sm:text-[32px]">Substance Use <span class="italic">and PTSD</span></h2>
+          <div class="flex flex-col gap-3.5 text-base leading-[1.6] text-[#212321]/85">
+            <p>PTSD and substance use disorders can occur together. Some veterans use alcohol or other substances in an attempt to manage distressing memories, anxiety, or other trauma-related concerns.</p>
+            <p>When both conditions are present, treatment planning should account for each rather than treating substance use in isolation.</p>
+          </div>
+          <a href="https://nuviewtreatment.com/veterans/ptsd-and-trauma-treatment" target="_blank" rel="noopener" class="text-base font-semibold leading-6 text-brand underline hover:text-brand-dark">Learn more about PTSD and Trauma Treatment for Veterans</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ WHAT SUBSTANCE USE CONDITIONS DO WE TREAT (text + photo) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-10 lg:flex-row lg:items-stretch lg:gap-12 xl:gap-[72px]">
+        <div class="flex flex-1 flex-col gap-7">
+          <h2 class="h2 text-[#212321]">What Substance Use Conditions <span class="italic">Do We Treat?</span></h2>
+          <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[17px]">
+            <p>Substance use can affect health, relationships, work, and everyday responsibilities. The type of substance and pattern of use help inform the assessment and treatment recommendations.</p>
+            <p>Treatment needs may involve:</p>
+          </div>
+          <ul class="flex flex-wrap gap-3" aria-label="Substance use conditions">
+            <li class="rounded-lg border border-[#bfe0d9] bg-[#e6f9f7] px-4 py-2.5 text-sm font-semibold text-[#212321]/85">Alcohol Use Disorder</li>
+            <li class="rounded-lg border border-[#bfe0d9] bg-[#e6f9f7] px-4 py-2.5 text-sm font-semibold text-[#212321]/85">Opioid Use Disorder</li>
+            <li class="rounded-lg border border-[#bfe0d9] bg-[#e6f9f7] px-4 py-2.5 text-sm font-semibold text-[#212321]/85">Stimulant Use Disorder</li>
+            <li class="rounded-lg border border-[#bfe0d9] bg-[#e6f9f7] px-4 py-2.5 text-sm font-semibold text-[#212321]/85">Benzodiazepine Use Disorder</li>
+            <li class="rounded-lg border border-[#bfe0d9] bg-[#e6f9f7] px-4 py-2.5 text-sm font-semibold text-[#212321]/85">Cannabis Use Disorder</li>
+            <li class="rounded-lg border border-[#bfe0d9] bg-[#e6f9f7] px-4 py-2.5 text-sm font-semibold text-[#212321]/85">Kratom Use Disorder</li>
+          </ul>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[17px]">When substance use occurs alongside conditions such as PTSD, depression, or anxiety, <a href="../dual-diagnosis-treatment.html" class="underline hover:text-brand">dual diagnosis treatment</a> can address both substance use and co-occurring mental health concerns as part of an individualized treatment plan.</p>
+          <h3 class="font-serif text-[28px] leading-[1.2] text-[#212321] sm:text-[32px]">Medication-Assisted <span class="italic">Treatment</span></h3>
+          <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[17px]">
+            <p>We provide medication-assisted treatment (MAT) for alcohol use and opioid use disorders, and offer medication management services, if needed.</p>
+            <p>Medication decisions depend on individual needs, medical assessment, and the treatment plan.</p>
+            <p>The appropriate approach is determined through clinical assessment and consideration of the services available.</p>
+          </div>
+        </div>
+        <img src="../assets/veteran-recovery.jpg" alt="Smiling woman standing in a field of tall golden grass" class="aspect-[4/5] w-full rounded-2xl object-cover object-[50%_20%] sm:aspect-[4/3] lg:aspect-auto lg:w-[47%] lg:shrink-0" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- ============ OUTPATIENT TREATMENT PROGRAMS (CSS-only tabs) ============ -->
+    <!-- Same pattern as the dual-diagnosis substance tabs: each tab is a radio, css/site.css shows the
+         matching [data-sud] panel. Below lg each panel opens under its own label (accordion). -->
+    <section class="sud bg-white py-16 lg:py-24 xl:py-[120px]">
+      <div class="wrap flex flex-col gap-10 lg:gap-12">
+        <div class="flex flex-col items-center gap-6 text-center text-[#212321]">
+          <h2 class="h2">Outpatient Treatment Programs <span class="italic">for Veterans</span></h2>
+          <p class="body-text max-w-[1160px]">The right type of care depends on the severity of substance use concerns, clinical needs, and the amount of structured support recommended. NuView offers three types of outpatient treatment.</p>
+        </div>
+        <div class="grid gap-2 lg:grid-cols-[400px_1fr] lg:grid-rows-[repeat(3,auto)_1fr] lg:gap-x-6">
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="prog" value="php" class="sr-only" checked />
+          <span class="flex-1 text-base font-semibold leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">Partial Hospitalization Program (PHP)</span>
+          <img src="../assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="../assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-4 rounded-2xl bg-[#e6f9f7] p-5 sm:gap-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="php">
+          <div class="relative size-16 shrink-0 sm:size-20">
+            <img src="../assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:14.58% 9.58% 18.75% 25%"><div class="absolute" style="inset:-2.34% -2.39%"><img src="../assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+          </div>
+          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Partial Hospitalization Program (PHP)</h3>
+          <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">
+            <p>The Partial Hospitalization Program provides a structured, intensive level of outpatient treatment for individuals who need substantial support during the day without 24-hour residential care.</p>
+            <p>For veterans working through substance use concerns, PHP offers a more intensive treatment structure than a less intensive outpatient schedule.</p>
+          </div>
+          <a href="https://nuviewtreatment.com/treatment-programs/partial-hospitalization-program" target="_blank" rel="noopener" class="self-start text-base font-semibold leading-6 text-brand hover:text-brand-dark"><span class="underline">Learn more about Partial Hospitalization Program (PHP)</span>&nbsp; →</a>
+        </div>
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="prog" value="iop" class="sr-only" />
+          <span class="flex-1 text-base font-semibold leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">Intensive Outpatient Program (IOP)</span>
+          <img src="../assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="../assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-4 rounded-2xl bg-[#e6f9f7] p-5 sm:gap-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="iop">
+          <div class="relative size-16 shrink-0 sm:size-20">
+            <img src="../assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="../assets/dd-prog-iop.svg" alt="" class="block size-full max-w-none" /></div>
+          </div>
+          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Intensive Outpatient Program (IOP)</h3>
+          <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">
+            <p>The Intensive Outpatient Program provides structured treatment with fewer scheduled hours than PHP. This may offer greater flexibility for veterans balancing treatment with work, family, or other daily responsibilities.</p>
+          </div>
+          <a href="https://nuviewtreatment.com/treatment-programs/intensive-outpatient-program" target="_blank" rel="noopener" class="self-start text-base font-semibold leading-6 text-brand hover:text-brand-dark"><span class="underline">Learn more about Intensive Outpatient Program (IOP)</span>&nbsp; →</a>
+        </div>
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="prog" value="telehealth" class="sr-only" />
+          <span class="flex-1 text-base font-semibold leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">Telehealth Treatment</span>
+          <img src="../assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="../assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-4 rounded-2xl bg-[#e6f9f7] p-5 sm:gap-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="telehealth">
+          <div class="relative size-16 shrink-0 sm:size-20">
+            <img src="../assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="../assets/dd-prog-tele.svg" alt="" class="block size-full max-w-none" /></div>
+          </div>
+          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Telehealth Treatment</h3>
+          <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">
+            <p>Telehealth may be available to eligible California residents, depending on the service and individual circumstances.</p>
+            <p>A clinical assessment helps determine which program may be appropriate. Not every level of care is suitable for every person.</p>
+          </div>
+          <a href="https://nuviewtreatment.com/treatment-programs/telehealth" target="_blank" rel="noopener" class="self-start text-base font-semibold leading-6 text-brand hover:text-brand-dark"><span class="underline">Learn more about Telehealth Treatment</span>&nbsp; →</a>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE VERIFY + VERIFY FORM ============ -->
+    <section id="verify-insurance" class="wrap flex scroll-mt-28 flex-col gap-10 py-16 lg:flex-row lg:items-start lg:gap-12 lg:py-24 xl:gap-16 xl:py-[120px]">
+      <div class="flex flex-1 flex-col items-start gap-6">
+        <h2 class="h2 text-ink"><span class="italic">What We Verify</span> Before You Begin</h2>
+        <p class="body-text text-ink/85">Before you begin treatment, our admissions team confirms:</p>
+        <ul class="flex w-full flex-col">
+          <li class="flex items-start gap-3.5 border-b border-brand/15 py-3.5 last:border-b-0"><img src="../assets/ins-check-list.svg" alt="" class="mt-0.5 size-[22px] shrink-0" /><p class="flex flex-col gap-1 text-[15px] leading-6 text-ink/75 sm:text-base"><span class="font-semibold text-ink">Eligibility:</span>Whether the VA has approved Community Care eligibility and referral for your treatment</p></li>
+          <li class="flex items-start gap-3.5 border-b border-brand/15 py-3.5 last:border-b-0"><img src="../assets/ins-check-list.svg" alt="" class="mt-0.5 size-[22px] shrink-0" /><p class="flex flex-col gap-1 text-[15px] leading-6 text-ink/75 sm:text-base"><span class="font-semibold text-ink">Network status:</span>That NuView is in network with TriWest for the VA Community Care Network</p></li>
+          <li class="flex items-start gap-3.5 border-b border-brand/15 py-3.5 last:border-b-0"><img src="../assets/ins-check-list.svg" alt="" class="mt-0.5 size-[22px] shrink-0" /><p class="flex flex-col gap-1 text-[15px] leading-6 text-ink/75 sm:text-base"><span class="font-semibold text-ink">Behavioral health benefits:</span>Which substance use treatment services may be covered under your referral</p></li>
+          <li class="flex items-start gap-3.5 border-b border-brand/15 py-3.5 last:border-b-0"><img src="../assets/ins-check-list.svg" alt="" class="mt-0.5 size-[22px] shrink-0" /><p class="flex flex-col gap-1 text-[15px] leading-6 text-ink/75 sm:text-base"><span class="font-semibold text-ink">Level of care:</span>Whether the recommended PHP or IOP program is covered under your benefits.</p></li>
+          <li class="flex items-start gap-3.5 border-b border-brand/15 py-3.5 last:border-b-0"><img src="../assets/ins-check-list.svg" alt="" class="mt-0.5 size-[22px] shrink-0" /><p class="flex flex-col gap-1 text-[15px] leading-6 text-ink/75 sm:text-base"><span class="font-semibold text-ink">Referral or prior authorization:</span>Whether either is required before treatment begins</p></li>
+          <li class="flex items-start gap-3.5 border-b border-brand/15 py-3.5 last:border-b-0"><img src="../assets/ins-check-list.svg" alt="" class="mt-0.5 size-[22px] shrink-0" /><p class="flex flex-col gap-1 text-[15px] leading-6 text-ink/75 sm:text-base"><span class="font-semibold text-ink">Out-of-pocket costs:</span>What you may be responsible for, including applicable deductibles, copays, or coinsurance.</p></li>
+        </ul>
+        <p class="body-text text-ink/85">You’ll have a clearer understanding of your coverage and next steps before committing to treatment.</p>
+      </div>
+      <div class="w-full shrink-0 rounded-3xl border border-brand/15 bg-[#e6f9f7] p-5 sm:p-10 lg:w-[480px] xl:w-[560px]">
+        <form class="flex flex-col gap-4" action="#" method="post">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">First name*</span><input type="text" name="first_name" required autocomplete="given-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Last name*</span><input type="text" name="last_name" required autocomplete="family-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+          </div>
+          <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Email*</span><input type="email" name="email" required autocomplete="email" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Phone number*</span><input type="tel" name="phone" required autocomplete="tel" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Date of birth:*</span><input type="date" name="dob" required autocomplete="bday" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Name of Insurance Provider*</span><input type="text" name="insurance_provider" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Member ID/Policy Number*</span><input type="text" name="member_id" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+          </div>
+          <label class="flex flex-col gap-2">
+            <span class="text-base font-medium leading-6">I am inquiring for*</span>
+            <span class="relative">
+              <select name="inquiring_for" required class="w-full appearance-none rounded-xl border border-field bg-white py-2.5 pl-4 pr-10 text-sm leading-[21px] text-ink outline-none invalid:text-[rgba(33,35,33,0.45)] focus:border-brand focus:ring-2 focus:ring-brand/20">
+                <option value="" disabled selected>Select an option</option>
+                <option>Myself</option>
+                <option>A loved one</option>
+                <option>A client / patient</option>
+              </select>
+              <img src="../assets/icon-select-chevron.svg" alt="" class="pointer-events-none absolute right-4 top-1/2 size-5 -translate-y-1/2" />
+            </span>
+          </label>
+          <label class="flex items-start gap-4">
+            <input type="checkbox" name="sms_consent" class="mt-0.5 size-5 shrink-0 appearance-none rounded border border-field bg-white checked:border-brand checked:bg-brand checked:bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22><path d=%22M5 10.5l3 3 7-7%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>')] focus:ring-2 focus:ring-brand/20" />
+            <span class="text-xs leading-4 text-muted">I agree to receive recurring automated text messages at the phone number provided. Msg &amp; data rates may apply. Msg frequency varies. Reply HELP for help and STOP to cancel. View our <a href="https://nuviewtreatment.com/hipaa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> and <a href="https://nuviewtreatment.com/privacy-policy" target="_blank" rel="noopener" class="font-bold underline">Privacy Policy</a>.</span>
+          </label>
+          <div class="btn-pair"><button type="submit" class="btn-primary">Submit</button></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ HOW ADMISSION WORKS (timeline) ============ -->
+    <section class="wrap flex flex-col items-center gap-12 pb-16 lg:gap-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex max-w-[900px] flex-col items-center gap-6 text-center">
+        <h2 class="h2 text-[#262323]">How <span class="italic">Admission</span> Works</h2>
+        <p class="body-text font-light text-[#212321]">Getting started with drug and alcohol treatment at NuView can be straightforward:</p>
+      </div>
+      <ol class="relative flex w-full flex-col lg:grid lg:grid-cols-4 lg:gap-8 lg:before:absolute lg:before:left-[calc((100%-96px)/8)] lg:before:right-[calc((100%-96px)/8)] lg:before:top-[31px] lg:before:h-0.5 lg:before:bg-brand/25 lg:before:content-['']">
+        <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">01</span>
+          <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
+            <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Contact NuView</h3>
+            <p class="body-text text-[#212321]/80">Speak confidentially with our admissions team.</p>
+          </div>
+        </li>
+        <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">02</span>
+          <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
+            <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Verify your VA benefits</h3>
+            <p class="body-text text-[#212321]/80">We’ll review your Community Care referral, network, and applicable requirements.</p>
+          </div>
+        </li>
+        <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">03</span>
+          <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
+            <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Complete a confidential assessment</h3>
+            <p class="body-text text-[#212321]/80">Our clinical team will learn more about your substance use concerns and treatment needs.</p>
+          </div>
+        </li>
+        <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">04</span>
+          <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
+            <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Begin treatment</h3>
+            <p class="body-text text-[#212321]/80">Once your appropriate level of care and any required authorization are confirmed, you can begin your treatment program.</p>
+          </div>
+        </li>
+      </ol>
+      <p class="text-center text-base leading-[1.65] text-[#212321]">The process depends on individual circumstances, eligibility, and program availability.</p>
+    </section>
+
+    <!-- ============ PAYING FOR TREATMENT THROUGH VA COMMUNITY CARE (tinted card) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-6 rounded-3xl bg-[#e6f9f7] px-5 py-10 text-center sm:px-10 sm:py-14 xl:px-20 xl:py-[72px]">
+        <h2 class="h2 max-w-[900px] text-ink">Paying for Treatment Through <span class="italic">VA Community Care</span></h2>
+        <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85">
+          <p>NuView is in network with TriWest for the VA Community Care Network. However, the VA determines eligibility and approves Community Care referrals.</p>
+          <p>Being in network does not automatically establish eligibility or guarantee that a particular service will be covered.</p>
+          <p>If you’re a veteran considering treatment, start by speaking with your VA healthcare provider about your treatment needs and the referral process. NuView’s admissions team can help clarify the information needed to explore treatment options.</p>
+        </div>
+        <div class="btn-pair mt-6 sm:justify-center"><a href="../military-families.html" class="btn-primary" aria-label="Learn more about treatment for military families">Learn more</a></div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="wrap flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-12 xl:gap-20">
+        <div class="flex flex-1 flex-col gap-8 lg:sticky lg:top-[120px] lg:gap-[120px]">
+          <h2 class="h2 text-[#212321]">Frequently Asked <span class="italic">Questions</span></h2>
+          <div><a href="tel:3233077997" class="btn-primary"><img src="../assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a></div>
+        </div>
+        <div class="flex flex-1 flex-col">
+          <details class="group border-b border-muted" name="faq" open>
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Does the VA pay for drug and alcohol rehab?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="../assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="../assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">Eligible veterans may receive substance use treatment through VA healthcare or the VA Community Care Network when applicable requirements are met. For Community Care, the VA determines eligibility and approves referrals.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Can I use VA Community Care for addiction treatment at NuView?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="../assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="../assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">NuView is in network with TriWest for VA Community Care. The VA must determine eligibility and approve the referral, and treatment remains subject to clinical suitability and applicable requirements. Contact your VA provider to discuss a referral and speak with NuView admissions about the next steps.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Do you treat substance use and PTSD together?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="../assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="../assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">Substance use and PTSD can occur together, and both may need to be considered during treatment planning. Clinical assessment helps clarify individual needs and the appropriate level of outpatient care.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Is medication-assisted treatment available?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="../assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="../assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">Medication-assisted treatment may be available for alcohol and opioid use disorders when clinically appropriate. A clinical assessment helps determine whether medication may be suitable as part of an individual’s treatment plan.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Will the VA be notified about my treatment?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="../assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="../assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">Patient information is handled according to applicable privacy laws and requirements. Ask admissions how these requirements apply to your situation.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Can I keep working while in treatment?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="../assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="../assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">IOP generally involves fewer scheduled treatment hours than PHP, which may offer more flexibility around work and other responsibilities. The actual schedule and suitability depend on the program and individual clinical needs.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA (teal) ============ -->
+    <section class="wrap pb-10 lg:pb-12">
+      <div class="relative flex flex-col items-center gap-10 overflow-hidden rounded-2xl bg-brand px-6 py-12 sm:p-12 xl:gap-12 xl:p-20">
+        <div class="relative z-10 flex max-w-[1184px] flex-col items-center gap-6 text-center text-white">
+          <h2 class="h2">Explore Drug and Alcohol <span class="italic">Treatment Options</span> at NuView</h2>
+          <div class="body-text flex flex-col gap-3">
+            <p>If substance use is affecting your health, relationships, or daily life, you don’t have to work out the next step alone. NuView Treatment Center’s admissions team can explain the outpatient programs available in Los Angeles, discuss the assessment process, and help you understand the requirements for exploring treatment.</p>
+          </div>
+        </div>
+        <div class="btn-pair relative z-10 sm:justify-center">
+          <a href="../refer-a-veteran.html" class="btn-white"><img src="../assets/icon-send-dark.svg" alt="" class="size-4 -scale-x-100" />Submit a Referral</a>
+          <a href="tel:3233077997" class="btn-outline-white"><img src="../assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Call Admissions</a>
+        </div>
+        <!-- Decorative brand mark + glow -->
+        <div class="pointer-events-none absolute right-[80px] top-[70px] size-[300px] -translate-y-1/2 translate-x-1/2 rotate-[21.29deg] sm:right-[130px] sm:top-[100px] sm:h-[461px] sm:w-[460px]" aria-hidden="true">
+          <img src="../assets/cta-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+        <div class="pointer-events-none absolute left-[-152px] top-[274px] size-[497px]" aria-hidden="true">
+          <div class="absolute" style="inset:-50.3%"><img src="../assets/cta-glow.svg" alt="" class="block size-full max-w-none" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDITORIAL NOTE ============ -->
+    <div class="wrap pb-12 xl:px-40 xl:pb-[60px]">
+      <p class="flex items-start justify-center gap-3 rounded-xl border border-brand/20 bg-brand/[0.08] px-5 py-4 text-base leading-6 text-ink sm:items-center sm:px-8 sm:py-5">
+        <img src="../assets/icon-shield-check-24.svg" alt="" class="size-6 shrink-0" />
+        <span>This content has been reviewed and edited in accordance with our editorial policy. <a href="https://nuviewtreatment.com/editorial-policy" target="_blank" rel="noopener" class="underline hover:text-brand">Read our editorial policy</a></span>
+      </p>
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative bg-ink text-white">
+    <div class="mx-auto flex max-w-[1440px] flex-col gap-12 px-5 pb-12 pt-16 sm:px-8 lg:pt-24 xl:px-12 xl:pt-[120px]">
+      <div class="grid gap-12 md:grid-cols-2 xl:flex xl:items-start">
+        <div class="flex flex-col gap-4 xl:flex-1">
+          <img src="../assets/nuview-logo-white.svg" alt="NuView Treatment Center" width="131" height="32" class="h-8 w-[131px]" />
+          <p class="body-text">NuView Treatment Center offers evidence-based, personalized care for persons facing substance use and mental health challenges. Our licensed clinicians deliver personalized services, grounded in scientific, ethical, and privacy standards to ensure your safety and lasting recovery.</p>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-4">
+              <img src="../assets/badge-legitscript.png" alt="LegitScript Certified" class="h-24 w-[89px] object-cover" loading="lazy" />
+              <img src="../assets/badge-jointcommission.png" alt="The Joint Commission National Quality Approval" class="size-24 object-cover" loading="lazy" />
+            </div>
+            <img src="../assets/badge-recovery.png" alt="Recovery.com" class="h-auto w-full max-w-[298px] object-cover" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-6 whitespace-nowrap">
+          <p class="text-[18px] font-semibold capitalize leading-7">Explore</p>
+          <ul class="flex flex-col gap-5 text-[18px] leading-7">
+            <li><a href="../index.html" class="underline hover:text-[#8fd6cf]">Home</a></li>
+            <li><a href="../who-we-are.html" class="underline hover:text-[#8fd6cf]">About Us</a></li>
+            <li><a href="../our-facility.html" class="underline hover:text-[#8fd6cf]">Our Facility</a></li>
+            <li><a href="https://nuviewtreatment.com/what-we-treat" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">What We Treat</a></li>
+            <li><a href="https://nuviewtreatment.com/php-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">PHP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/iop-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">IOP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/aa-meetings-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">AA Meetings</a></li>
+            <li><a href="https://nuviewtreatment.com/admission-process" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Admission</a></li>
+            <li><a href="../contact-us.html" class="underline hover:text-[#8fd6cf]">Contact Us</a></li>
+            <li><a href="https://nuviewtreatment.com/blog" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-5 xl:w-[305px]">
+          <p class="text-[18px] font-semibold capitalize leading-7">Quick Contact</p>
+          <div class="flex flex-col gap-4 text-[18px] leading-8">
+            <div class="flex items-center gap-4"><img src="../assets/footer-phone.svg" alt="" class="size-5 shrink-0" /><a href="tel:3233077997" class="underline hover:text-[#8fd6cf]">(323) 307-7997</a></div>
+            <div class="flex items-center gap-4"><img src="../assets/footer-mail.svg" alt="" class="size-5 shrink-0" /><a href="mailto:info@nuviewtreatment.com" class="break-all underline hover:text-[#8fd6cf]">info@nuviewtreatment.com</a></div>
+            <div class="flex items-start gap-4">
+              <span class="relative mt-1.5 size-5 shrink-0 overflow-hidden"><span class="absolute" style="inset:8.33% 12.5% 0.78% 12.5%"><img src="../assets/footer-location.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span></span>
+              <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">2370 S Robertson Blvd Los Angeles, CA 90034</a>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="block overflow-hidden rounded-xl">
+            <img src="../assets/footer-map.jpg" alt="Map showing NuView Treatment Center location" class="h-[193px] w-full object-cover" loading="lazy" />
+          </a>
+        </div>
+
+        <div class="xl:w-[330px]">
+          <div class="flex flex-col items-center gap-5 rounded-2xl bg-mint p-6">
+            <p class="text-center font-serif text-2xl capitalize leading-8 text-[#101111]">Are you covered for behavioral health treatment? Check your insurance.</p>
+            <a href="tel:3233077997" class="btn-primary"><img src="../assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Check My Insurance</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-white/10 p-4 text-xs capitalize leading-4">
+        <p class="mb-4">Disclaimer: The information on this website is provided for general informational purposes only and describes services offered by NuView Treatment Center. It is not a substitute for professional medical advice, diagnosis, or treatment, or for a comprehensive psychiatric and physical evaluation by a licensed clinician. Do not disregard or delay seeking professional advice because of something you read on this site. Treatment plans and outcomes vary, and no specific results are guaranteed.</p>
+        <p class="mb-4">If you are experiencing an emergency, call 911 or go to the nearest emergency room. If you or someone you know is in crisis, call or text 988 (U.S. Suicide &amp; Crisis Lifeline).</p>
+        <p>See our <a href="https://nuviewtreatment.com/privacy-policy" target="_blank" rel="noopener" class="underline">Privacy Policy</a> for more information.</p>
+      </div>
+
+      <img src="../assets/line-footer.svg" alt="" class="h-px w-full" />
+
+      <p class="text-center text-xs capitalize leading-6">
+        <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="font-bold underline">Certified by the State Department of Health Care Services 190093AP 11/30/2028</a><br />
+        ©2026 NuView Treatment Center. All Rights Reserved |
+        <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> |
+        <a href="#" class="font-bold underline">Editorial Policy</a> |
+        <a href="#" class="font-bold underline">Cookie Settings</a>
+      </p>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does the VA pay for drug and alcohol rehab?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Eligible veterans may receive substance use treatment through VA healthcare or the VA Community Care Network when applicable requirements are met. For Community Care, the VA determines eligibility and approves referrals."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use VA Community Care for addiction treatment at NuView?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "NuView is in network with TriWest for VA Community Care. The VA must determine eligibility and approve the referral, and treatment remains subject to clinical suitability and applicable requirements. Contact your VA provider to discuss a referral and speak with NuView admissions about the next steps."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you treat substance use and PTSD together?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Substance use and PTSD can occur together, and both may need to be considered during treatment planning. Clinical assessment helps clarify individual needs and the appropriate level of outpatient care."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is medication-assisted treatment available?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Medication-assisted treatment may be available for alcohol and opioid use disorders when clinically appropriate. A clinical assessment helps determine whether medication may be suitable as part of an individual’s treatment plan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will the VA be notified about my treatment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Patient information is handled according to applicable privacy laws and requirements. Ask admissions how these requirements apply to your situation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I keep working while in treatment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "IOP generally involves fewer scheduled treatment hours than PHP, which may offer more flexibility around work and other responsibilities. The actual schedule and suitability depend on the program and individual clinical needs."
+        }
+      }
+    ]
+  }
+  </script>
+  <script src="../js/sliders.js"></script>
+</body>
+</html>
