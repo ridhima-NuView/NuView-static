@@ -6,6 +6,12 @@
   background-size: 100% 100%;
 }
 
+/* Insurance page hero: same radial fade as the home page, drawn for its 772px-tall banner */
+.insurance-hero-radial {
+  background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1440 772' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-71.45 -3.7299 -7.4285 107.07 1134 304.9)'><stop stop-color='rgba(240,255,254,0)' offset='0.22596'/><stop stop-color='rgba(240,255,254,1)' offset='0.90048'/></radialGradient></defs></svg>");
+  background-size: 100% 100%;
+}
+
 /* Insurance logo row: same fade as the Figma "Fade Mask" (0 → 4% opaque, 86% → 100% fade) */
 .insurance-mask {
   -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 86%, transparent 100%);
@@ -41,3 +47,53 @@ details > summary::-webkit-details-marker { display: none; }
 .staff:has(input[value="operations"]:checked) [data-team]:not([data-team~="operations"]),
 .staff:has(input[value="clinical"]:checked) [data-team]:not([data-team~="clinical"]),
 .staff:has(input[value="medical"]:checked) [data-team]:not([data-team~="medical"]) { display: none; }
+
+/* FAQ page filter tabs (CSS-only): when a topic tab is checked, hide the other categories */
+.faq-filter:has(#faq-tab-admissions:checked) [data-faq-cat]:not([data-faq-cat="admissions"]),
+.faq-filter:has(#faq-tab-programs:checked) [data-faq-cat]:not([data-faq-cat="programs"]),
+.faq-filter:has(#faq-tab-therapies:checked) [data-faq-cat]:not([data-faq-cat="therapies"]),
+.faq-filter:has(#faq-tab-cost:checked) [data-faq-cat]:not([data-faq-cat="cost"]) { display: none; }
+
+/* Find … Near You: show only the city cards whose data-letter matches the checked letter tab;
+   if that letter has no cities yet, show the empty note instead. */
+.areas:has(input[name="city-letter"]:checked) [data-letter] { display: none; }
+.areas:has(input[value="a"]:checked) [data-letter="a"],
+.areas:has(input[value="c"]:checked) [data-letter="c"],
+.areas:has(input[value="f"]:checked) [data-letter="f"],
+.areas:has(input[value="g"]:checked) [data-letter="g"],
+.areas:has(input[value="l"]:checked) [data-letter="l"],
+.areas:has(input[value="o"]:checked) [data-letter="o"],
+.areas:has(input[value="p"]:checked) [data-letter="p"],
+.areas:has(input[value="r"]:checked) [data-letter="r"],
+.areas:has(input[value="s"]:checked) [data-letter="s"],
+.areas:has(input[value="u"]:checked) [data-letter="u"],
+.areas:has(input[value="w"]:checked) [data-letter="w"] { display: block; }
+.areas:has(input[value="a"]:checked):not(:has([data-letter="a"])) .areas-empty,
+.areas:has(input[value="c"]:checked):not(:has([data-letter="c"])) .areas-empty,
+.areas:has(input[value="f"]:checked):not(:has([data-letter="f"])) .areas-empty,
+.areas:has(input[value="g"]:checked):not(:has([data-letter="g"])) .areas-empty,
+.areas:has(input[value="l"]:checked):not(:has([data-letter="l"])) .areas-empty,
+.areas:has(input[value="o"]:checked):not(:has([data-letter="o"])) .areas-empty,
+.areas:has(input[value="p"]:checked):not(:has([data-letter="p"])) .areas-empty,
+.areas:has(input[value="r"]:checked):not(:has([data-letter="r"])) .areas-empty,
+.areas:has(input[value="s"]:checked):not(:has([data-letter="s"])) .areas-empty,
+.areas:has(input[value="u"]:checked):not(:has([data-letter="u"])) .areas-empty,
+.areas:has(input[value="w"]:checked):not(:has([data-letter="w"])) .areas-empty { display: block; }
+
+/* Vertical endless loop (Group Therapy "Is it effective?" box). The track holds its list twice;
+   moving it by half its height lands exactly where it started, so the loop has no seam.
+   The window fades items out at the top and bottom edges. */
+.roll-window {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0.15) 0%, #000 35%, #000 65%, rgba(0,0,0,0.15) 100%);
+  mask-image: linear-gradient(180deg, rgba(0,0,0,0.15) 0%, #000 35%, #000 65%, rgba(0,0,0,0.15) 100%);
+}
+@keyframes roll-up { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+@keyframes roll-down { from { transform: translateY(-50%); } to { transform: translateY(0); } }
+.roll-up { animation: roll-up 22s linear infinite; }
+.roll-down { animation: roll-down 22s linear infinite; }
+.roll-window:hover .roll-track { animation-play-state: paused; }
+
+@media (prefers-reduced-motion: reduce) {
+  .roll-up, .roll-down { animation: none; }
+}
