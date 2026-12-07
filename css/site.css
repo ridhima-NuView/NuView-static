@@ -1,0 +1,37 @@
+/* Plain CSS shared by every page (Tailwind utilities and the component classes live in each page's <head>). */
+
+/* Home hero: radial fade over the photo */
+.hero-radial {
+  background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1440 1076' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-71.45 -5.1986 -7.4285 149.23 1134 424.96)'><stop stop-color='rgba(240,255,254,0)' offset='0.22596'/><stop stop-color='rgba(240,255,254,1)' offset='0.90048'/></radialGradient></defs></svg>");
+  background-size: 100% 100%;
+}
+
+/* Insurance logo row: same fade as the Figma "Fade Mask" (0 → 4% opaque, 86% → 100% fade) */
+.insurance-mask {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 86%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 86%, transparent 100%);
+}
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Accordions: native <details name="…"> (one open per group). Hide the default marker and,
+   where the browser supports it, animate the panel height open and closed. */
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+
+@supports (interpolate-size: allow-keywords) {
+  :root { interpolate-size: allow-keywords; }
+  details::details-content {
+    height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: height 350ms cubic-bezier(0.4, 0, 0.2, 1), opacity 350ms cubic-bezier(0.4, 0, 0.2, 1), content-visibility 350ms allow-discrete;
+  }
+  details[open]::details-content { height: auto; opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee, .animate-float { animation: none; }
+  details::details-content { transition: none; }
+}
