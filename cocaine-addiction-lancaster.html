@@ -188,7 +188,12 @@
     </section>
 
     <!-- ============ TRUST STATS ============ -->
-    <section class="wrap py-14 sm:py-[88px]">
+    <section class="relative isolate overflow-hidden bg-[#f0fffe] py-14 sm:py-[88px]">
+      <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10">
+        <img src="assets/trust-waves.svg" alt="" class="size-full object-cover" />
+        <div class="absolute inset-0 bg-[linear-gradient(180deg,rgba(240,255,254,0.9)_0%,rgba(240,255,254,0)_35%,rgba(240,255,254,0)_65%,rgba(240,255,254,0.9)_100%),linear-gradient(90deg,#f0fffe_0%,rgba(240,255,254,0)_25%,rgba(240,255,254,0)_75%,#f0fffe_100%)]"></div>
+      </div>
+      <div class="wrap">
       <div class="flex flex-col items-center gap-10 sm:flex-row sm:justify-between lg:px-[120px]">
         <div class="flex flex-col items-center gap-2 text-center">
           <p class="flex items-center gap-1.5 text-[48px] font-light leading-[1.1] tracking-[-1.28px] text-[#1c786b] sm:text-[64px]">7+</p>
@@ -204,6 +209,7 @@
           <p class="flex items-center gap-1.5 text-[48px] font-light leading-[1.1] tracking-[-1.28px] text-[#1c786b] sm:text-[64px]">DHCS</p>
           <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="text-[13px] font-semibold tracking-[1.56px] text-ink/65 underline hover:text-brand">LICENSED BY DHCS</a>
         </div>
+      </div>
       </div>
     </section>
 

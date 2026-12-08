@@ -166,6 +166,20 @@ document.querySelectorAll('[data-blog]').forEach(blog => {
   form.addEventListener('submit', e => { e.preventDefault(); filter(); });
 });
 
+// Load more: a [data-load-more] button reveals the hidden [data-more-item] cards in its
+// [data-more] block, then removes itself. Without JavaScript it is a plain link.
+document.querySelectorAll('[data-more]').forEach(box => {
+  const btn = box.querySelector('[data-load-more]');
+  if (!btn) return;
+  btn.addEventListener('click', e => {
+    e.preventDefault();
+    const items = box.querySelectorAll('[data-more-item]');
+    items.forEach(c => c.classList.remove('hidden'));
+    btn.parentElement.remove();
+    if (items[0]) items[0].focus();
+  });
+});
+
 // Click-to-play video: a [data-video] box shows its thumbnail until its [data-play] button is
 // clicked, then the video plays inside the same frame.
 //   data-video-src="assets/x.mp4" -> the site's own video file (plays anywhere, even offline)
