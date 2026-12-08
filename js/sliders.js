@@ -111,6 +111,17 @@ document.querySelectorAll('[data-slider]').forEach(slider => {
   slider.querySelector('[data-next]').addEventListener('click', carousel.next);
 });
 
+// Mobile-only card sliders: below sm the cards are a native scroll-snap row (swipe works without JS);
+// the arrows scroll one card and wrap around at either end. From sm up the row is a grid and the arrows are hidden.
+document.querySelectorAll('[data-mobile-slider]').forEach(slider => {
+  const track = slider.querySelector('[data-track]');
+  const step = () => { const c = track.children; return c.length > 1 ? c[1].offsetLeft - c[0].offsetLeft : track.clientWidth; };
+  const max = () => track.scrollWidth - track.clientWidth;
+  const to = left => track.scrollTo({ left, behavior: reduceMotion ? 'auto' : 'smooth' });
+  slider.querySelector('[data-prev]').addEventListener('click', () => to(track.scrollLeft <= 2 ? max() : track.scrollLeft - step()));
+  slider.querySelector('[data-next]').addEventListener('click', () => to(track.scrollLeft >= max() - 2 ? 0 : track.scrollLeft + step()));
+});
+
 // Accreditation logo slider: seamless, one dot per logo, auto-advances one logo at a time,
 // pauses on hover/touch/focus.
 document.querySelectorAll('[data-logo-slider]').forEach(slider => {
@@ -133,6 +144,26 @@ document.querySelectorAll('[data-logo-slider]').forEach(slider => {
   ['mouseenter', 'touchstart', 'focusin'].forEach(ev => slider.addEventListener(ev, () => paused = true, { passive: true }));
   ['mouseleave', 'touchend', 'focusout'].forEach(ev => slider.addEventListener(ev, () => paused = false, { passive: true }));
   if (!reduceMotion) setInterval(() => { if (!paused && !document.hidden) carousel.next(); }, 2500);
+});
+
+// Blog search: filters the post cards on the page as you type (or on submit) by title and date.
+// Without JavaScript the form submits to the live blog's search instead.
+document.querySelectorAll('[data-blog]').forEach(blog => {
+  const form = blog.querySelector('[data-blog-search]');
+  const input = form && form.querySelector('input');
+  const posts = [...blog.querySelectorAll('[data-post]')];
+  const empty = blog.querySelector('[data-blog-empty]');
+  const more = blog.querySelector('[data-blog-more]');
+  if (!input) return;
+  const filter = () => {
+    const q = input.value.trim().toLowerCase();
+    let shown = 0;
+    posts.forEach(p => { const hit = !q || p.textContent.toLowerCase().includes(q); p.style.display = hit ? '' : 'none'; if (hit) shown++; });
+    if (empty) empty.classList.toggle('hidden', shown > 0);
+    if (more) more.parentElement.style.display = q ? 'none' : '';
+  };
+  input.addEventListener('input', filter);
+  form.addEventListener('submit', e => { e.preventDefault(); filter(); });
 });
 
 // Click-to-play video: a [data-video] box shows its thumbnail until its [data-play] button is
