@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Outpatient Treatment Programs in Los Angeles | NuView</title>
+  <meta name="description" content="Explore NuView's comprehensive treatment programs for mental health and substance use. Personalized care to support your journey to recovery and well-being." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#1c837a', dark: '#015049' },
+            ink: '#141515',
+            mint: '#f0fffe',
+            muted: '#7b7d7b',
+            field: '#e7e9ea',
+          },
+          fontFamily: {
+            serif: ['Baskervville', 'Georgia', 'serif'],
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          keyframes: {
+            marquee: { '0%': { transform: 'translateX(0)' }, '100%': { transform: 'translateX(-50%)' } },
+            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(10px)' } },
+          },
+          animation: {
+            marquee: 'marquee 30s linear infinite',
+            float: 'float 2.4s ease-in-out infinite',
+          },
+        },
+      },
+    };
+  </script>
+  <style type="text/tailwindcss">
+    @layer components {
+      .wrap { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-20; }
+      .h2 { @apply font-serif font-normal text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[54px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
+      .body-text { @apply text-base leading-[26px] sm:text-[18px] sm:leading-[28px]; }
+      .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-b-4 px-6 py-5 text-sm font-semibold uppercase leading-4 transition-colors sm:px-10; }
+      .btn-primary { @apply btn border-brand border-b-brand-dark bg-brand text-white hover:bg-[#17736b]; }
+      .btn-outline { @apply btn border-ink text-ink hover:bg-ink/5; }
+      .btn-white { @apply btn border-white border-b-ink bg-white text-ink drop-shadow-[0_4px_8px_rgba(0,0,0,0.1)] hover:bg-mint; }
+      .btn-outline-white { @apply btn border-white text-white hover:bg-white/10; }
+      .btn-pair { @apply grid w-full grid-cols-1 gap-4 sm:flex sm:w-auto sm:flex-wrap sm:gap-5; } /* mobile: equal full-width stack; sm+: Figma widths */
+      .pill { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand/10 py-1.5 pl-3 pr-3.5 text-[13px] font-medium uppercase leading-5 tracking-[1.3px] text-brand; }
+      .arrow-btn { @apply flex size-11 shrink-0 items-center justify-center rounded-full transition disabled:opacity-40 max-sm:[&>img]:size-5 sm:size-14; } /* smaller on mobile */
+      .arrow-prev { @apply arrow-btn border border-brand/35 bg-white hover:bg-mint; }
+      .arrow-next { @apply arrow-btn bg-brand hover:bg-[#17736b]; }
+    }
+  </style>
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+
+<body class="bg-mint font-sans text-ink antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header class="group/header sticky top-0 z-50">
+    <div class="mx-auto max-w-[1440px] px-4 py-3 sm:px-8 sm:py-4 xl:px-12">
+      <div class="flex items-center justify-between gap-4 rounded-[20px] bg-white/70 p-2 backdrop-blur-md">
+        <a href="index.html" class="shrink-0 pl-1">
+          <img src="assets/nuview-logo.svg" alt="NuView Treatment Center" width="192" height="47" class="h-9 w-auto sm:h-[46.75px]" />
+        </a>
+
+        <nav class="hidden items-center gap-4 xl:flex min-[1400px]:gap-6" aria-label="Main">
+          <a href="about-us.html" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="tel:3233077997" class="btn-primary !px-5 !py-4 sm:!px-10 sm:!py-5" aria-label="Call (323) 307-7997">
+            <img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />
+          </a>
+          <label class="flex size-12 cursor-pointer items-center justify-center rounded-xl text-ink hover:bg-ink/5 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 xl:hidden">
+          <input id="menu-toggle" type="checkbox" class="sr-only" aria-controls="mobile-menu" aria-label="Menu" />
+            <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </label>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="mt-2 hidden rounded-[20px] bg-white p-3 shadow-[0_0_50px_rgba(0,0,0,0.08)] max-xl:group-has-[#menu-toggle:checked]/header:block" aria-label="Mobile">
+        <a href="about-us.html" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative isolate overflow-x-clip bg-mint">
+    <!-- ============ PAGE HERO ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px] pt-4 sm:pt-6 xl:pt-8">
+      <div class="relative overflow-hidden rounded-3xl border border-brand/[0.12] bg-gradient-to-r from-[#e2f6f4] to-[#f6fdfc] px-5 py-12 sm:px-10 sm:py-16 lg:rounded-[32px] xl:pl-16 xl:pr-14">
+        <div class="relative z-10 mx-auto flex flex-col items-center justify-center gap-6 text-center xl:min-h-[452px]">
+          <h1 class="font-serif text-[36px] font-normal leading-[46px] text-ink sm:text-5xl sm:leading-[60px] xl:text-[60px] xl:leading-[76px]">Treatment <span class="italic">Programs</span></h1>
+          <p class="body-text max-w-[1160px]">NuView offers a diverse range of treatment modalities for your healing and recovery. Each treatment program will be tailored to your specific needs and goals. We believe in creating a unique, empowering healing journey just for you.</p>
+          <div class="btn-pair pt-2 sm:justify-center sm:gap-4 sm:pt-5"><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Get Started</a><a href="insurance.html" class="btn-outline"><img src="assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a></div>
+        </div>
+        <!-- Decorative brand mark -->
+        <!-- Pinned to the panel's top-right corner in px (measured against the Figma 1440px render),
+             so it no longer shifts/scales when the panel grows taller on narrower screens. -->
+        <div class="pointer-events-none absolute hidden sm:block" style="top:146px;right:68px;width:457px;height:390px;transform:translate(50%,-50%) rotate(21.29deg)" aria-hidden="true">
+          <img src="assets/hero-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OUR APPROACH TO TREATMENT (feature cards, 3 + 2) ============ -->
+    <section class="wrap flex flex-col gap-10 pb-16 lg:pb-24 xl:pb-[120px] lg:gap-12">
+      <div class="flex flex-col items-center gap-6 text-center text-[#212321]">
+        <h2 class="h2">Our <span class="italic">Approach</span> to Treatment</h2>
+        <p class="body-text max-w-[860px] text-[#212321]/85">The <a href="index.html" class="underline hover:text-brand">NuView Treatment Center</a> offers comprehensive outpatient services, including assessment, treatment, and ongoing care for behavioral and mental health conditions.</p>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-6 lg:gap-6">
+          <div class="flex flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:px-8 sm:py-9 lg:col-span-2">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:11.67% 13.33% 13.33% 18.75%"><span class="absolute" style="inset:-2.08% -2.3%"><img src="assets/icon-assessment.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Personalized Care</h3>
+            <p class="text-[15px] leading-[1.65] text-[#212321]/85">We believe in creating unique healing journeys. To this end, we conduct a comprehensive biopsychosocial assessment upon admission to develop a personalized treatment plan tailored to your specific needs and goals.</p>
+          </div>
+          <div class="flex flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:px-8 sm:py-9 lg:col-span-2">
+            <span class="relative block size-16 shrink-0 overflow-hidden" aria-hidden="true">
+              <span class="absolute" style="inset:37.43% 6.25% 6.25% 37.22%"><img src="assets/svc-php-vector.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+              <span class="absolute" style="inset:0 18.22% 18.52% 0"><img src="assets/svc-php-group.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+            </span>
+            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Holistic Care</h3>
+            <p class="text-[15px] leading-[1.65] text-[#212321]/85">We take a holistic approach to healing the mind, body, and spirit. At NuView, we combine evidence-based practices with holistic healing methods to ensure your well-rounded recovery.</p>
+          </div>
+          <div class="flex flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:px-8 sm:py-9 lg:col-span-2">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:12.5% 25%"><span class="absolute" style="inset:-2.08% -3.13%"><img src="assets/icon-life-skills.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Evidence-Based Practices</h3>
+            <p class="text-[15px] leading-[1.65] text-[#212321]/85">We utilize evidence-based practices like motivational interviewing (MI), cognitive behavioral therapy (CBT), and medication-assisted treatment (MAT) to provide scientifically backed care.</p>
+          </div>
+          <div class="flex flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:px-8 sm:py-9 lg:col-span-3">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:13.19% 14.58% 20.83% 14.58%"><span class="absolute" style="inset:-2.37% -2.21%"><img src="assets/icon-support.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Supportive Environment</h3>
+            <p class="text-[15px] leading-[1.65] text-[#212321]/85">NuView consists of a team of licensed psychotherapists, board-certified psychiatrists, and compassionate counselors. Our team is dedicated to creating a safe, conducive environment for your recovery.</p>
+          </div>
+          <div class="flex flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:px-8 sm:py-9 lg:col-span-3">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:0"><span class="absolute" style="inset:0"><img src="assets/tp-networking.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Long-Term Support</h3>
+            <p class="text-[15px] leading-[1.65] text-[#212321]/85">At NuView, our commitment to you extends beyond treatment. We provide continuous support to ensure you maintain your recovery. NuView is with you every step of this journey.</p>
+          </div>
+      </div>
+    </section>
+
+    <!-- ============ PERSONALIZED TREATMENT PLANS (white card: heading + text) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-6 rounded-2xl bg-white p-5 sm:p-10 lg:flex-row lg:items-start lg:gap-12 xl:gap-20 xl:p-16">
+        <h2 class="h2 shrink-0 text-[#212321] lg:w-[40%] xl:w-[520px] xl:tracking-[-0.96px]"><span class="italic">Personalized</span> Treatment Plans</h2>
+        <div class="flex flex-1 flex-col gap-6">
+          <div class="body-text flex flex-col gap-5 text-black">
+            <p>Personalization is at the core of everything we do at NuView. When no two persons are alike, how can their recovery journeys be? Hence, we believe in crafting uniquely empowering journeys.</p>
+            <p>Upon <a href="admission-process.html" class="underline hover:text-brand">admission</a>, you will undergo a comprehensive assessment. The assessment will involve your personal history, medical history, substance use evaluation, and mental health screening. This will allow us to develop a personalized care plan tailored to your specific needs and goals. If your needs or goals change during treatment, we adapt your care plan to ensure it remains effective and aligned with your recovery journey.</p>
+          </div>
+          <div><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OUTPATIENT TREATMENT PROGRAMS (CSS-only pill tabs) ============ -->
+    <!-- Each pill is a radio; css/site.css shows the [data-sud] panel that matches the checked one. -->
+    <section class="sud wrap flex flex-col items-center gap-10 pb-16 lg:pb-24 xl:pb-[120px] lg:gap-12">
+      <div class="flex flex-col items-center gap-6 text-center text-[#212321]">
+        <h2 class="h2"><span class="italic">Outpatient</span> Treatment Programs</h2>
+        <p class="body-text max-w-[900px] text-[#212321]/85">Our outpatient treatment programs allow the flexibility to live one's day-to-day life while obtaining the care they need. These programs are tailor-made to offer intensive care to the patient without disrupting everyday life.</p>
+      </div>
+      <div class="no-scrollbar -mx-5 flex max-w-[calc(100%+40px)] overflow-x-auto px-5 sm:mx-0 sm:max-w-full sm:px-0">
+        <div class="flex shrink-0 gap-1 rounded-full bg-[#e6f9f7] p-1.5 sm:gap-2" role="radiogroup" aria-label="Outpatient programs">
+          <label class="shrink-0 cursor-pointer rounded-full px-4 py-2.5 text-sm font-medium leading-[1.5] text-[#212321]/75 transition-colors hover:text-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-[22px] sm:py-3 sm:text-[15px]">
+            <input type="radio" name="outpatient" value="iop" class="sr-only" checked />Intensive Outpatient Program (IOP)
+          </label>
+          <label class="shrink-0 cursor-pointer rounded-full px-4 py-2.5 text-sm font-medium leading-[1.5] text-[#212321]/75 transition-colors hover:text-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-[22px] sm:py-3 sm:text-[15px]">
+            <input type="radio" name="outpatient" value="php" class="sr-only" />Partial Hospitalization Program (PHP)
+          </label>
+          <label class="shrink-0 cursor-pointer rounded-full px-4 py-2.5 text-sm font-medium leading-[1.5] text-[#212321]/75 transition-colors hover:text-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-[22px] sm:py-3 sm:text-[15px]">
+            <input type="radio" name="outpatient" value="evening" class="sr-only" />Evening Track
+          </label>
+          <label class="shrink-0 cursor-pointer rounded-full px-4 py-2.5 text-sm font-medium leading-[1.5] text-[#212321]/75 transition-colors hover:text-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-[22px] sm:py-3 sm:text-[15px]">
+            <input type="radio" name="outpatient" value="telehealth" class="sr-only" />Telehealth
+          </label>
+        </div>
+      </div>
+        <div class="sud-panel w-full flex-col overflow-hidden rounded-[32px] border border-brand/[0.12] bg-white lg:flex-row" data-sud="iop">
+          <div class="flex flex-1 flex-col justify-center gap-5 p-5 sm:p-10 xl:p-14">
+            <h3 class="font-serif text-[26px] font-medium leading-[1.2] text-[#212321] sm:text-[29px]">Intensive Outpatient Program (IOP)</h3>
+            <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[17px]">
+              <p>If you need intensive outpatient care but not a full day of treatment, then the <a href="treatment-programs/intensive-outpatient-program.html" class="underline hover:text-brand">Intensive Outpatient Program (IOP)</a> offers comprehensive care with a bit more flexibility. IOP treats substance use and mental health as you manage symptoms, reduce substance use, and engage in relapse prevention. IOP runs for 3-5 hours per day, 3 days per week. IOP allows you to maintain your responsibilities and commitments without compromising your recovery.</p>
+            </div>
+          </div>
+          <div class="relative h-64 shrink-0 sm:h-80 lg:h-auto lg:min-h-[363px] lg:w-[42%] xl:w-[540px]"><img src="assets/offer-photo.jpg" alt="" class="absolute inset-0 size-full object-cover" loading="lazy" /></div>
+        </div>
+        <div class="sud-panel w-full flex-col overflow-hidden rounded-[32px] border border-brand/[0.12] bg-white lg:flex-row" data-sud="php">
+          <div class="flex flex-1 flex-col justify-center gap-5 p-5 sm:p-10 xl:p-14">
+            <h3 class="font-serif text-[26px] font-medium leading-[1.2] text-[#212321] sm:text-[29px]">Partial Hospitalization Program (PHP)</h3>
+            <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[17px]">
+              <p>A <a href="treatment-programs/partial-hospitalization-program.html" class="underline hover:text-brand">partial hospitalization program (PHP)</a> is a structured outpatient treatment program for individuals who need more support than weekly therapy or intensive outpatient care, but do not require 24/7 inpatient hospitalization.</p>
+              <p>NuView’s PHP in Los Angeles provides daytime treatment for mental health, substance use, and dual diagnosis conditions while allowing clients to return home in the evenings. Our PHP runs for 6 hours per day, 5 days per week (Monday to Friday).</p>
+            </div>
+          </div>
+          <div class="relative h-64 shrink-0 sm:h-80 lg:h-auto lg:min-h-[363px] lg:w-[42%] xl:w-[540px]"><img src="assets/php-intro-man.jpg" alt="" class="absolute inset-0 size-full object-cover" loading="lazy" /></div>
+        </div>
+        <div class="sud-panel w-full flex-col overflow-hidden rounded-[32px] border border-brand/[0.12] bg-white lg:flex-row" data-sud="evening">
+          <div class="flex flex-1 flex-col justify-center gap-5 p-5 sm:p-10 xl:p-14">
+            <h3 class="font-serif text-[26px] font-medium leading-[1.2] text-[#212321] sm:text-[29px]">Evening Track</h3>
+            <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[17px]">
+              <p>NuView’s <a href="treatment-programs/evening-iop.html" class="underline hover:text-brand">evening intensive outpatient programs (IOPs)</a> are advanced recovery programs for those battling substance use and co-occurring mental health conditions. They provide a treatment structure that still allows you to live at home and maintain your education, job, or other responsibilities.</p>
+              <p>Our evening IOPs give you the right level of care you need and deserve, with the flexibility to maintain your responsibilities, so that you never have to choose between your recovery and daily life.</p>
+            </div>
+          </div>
+          <div class="relative h-64 shrink-0 sm:h-80 lg:h-auto lg:min-h-[363px] lg:w-[42%] xl:w-[540px]"><img src="assets/feature-photo.jpg" alt="" class="absolute inset-0 size-full object-cover" loading="lazy" /></div>
+        </div>
+        <div class="sud-panel w-full flex-col overflow-hidden rounded-[32px] border border-brand/[0.12] bg-white lg:flex-row" data-sud="telehealth">
+          <div class="flex flex-1 flex-col justify-center gap-5 p-5 sm:p-10 xl:p-14">
+            <h3 class="font-serif text-[26px] font-medium leading-[1.2] text-[#212321] sm:text-[29px]">Telehealth</h3>
+            <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[17px]">
+              <p><a href="treatment-programs/telehealth.html" class="underline hover:text-brand">Telehealth services</a> offer substance use and mental health treatment through secure video, phone, and other online platforms.</p>
+              <p>At NuView, our telehealth program lets you receive the care you need and deserve securely from home, office, or wherever you are in the U.S., bypassing commute, waiting lists, and other logistics.</p>
+            </div>
+          </div>
+          <div class="relative h-64 shrink-0 sm:h-80 lg:h-auto lg:min-h-[363px] lg:w-[42%] xl:w-[540px]"><img src="assets/medical-intro.jpg" alt="" class="absolute inset-0 size-full object-cover" loading="lazy" /></div>
+        </div>
+    </section>
+
+    <!-- ============ DUAL DIAGNOSIS TREATMENT (teal block + checklist card) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-8 rounded-3xl bg-brand px-5 py-10 sm:p-12 lg:flex-row lg:items-center lg:gap-14 lg:rounded-[32px] xl:px-14 xl:py-16">
+        <div class="flex flex-1 flex-col gap-5 text-white">
+          <h2 class="h2"><span class="italic">Dual Diagnosis</span> Treatment</h2>
+          <div class="flex flex-col gap-3.5 text-base leading-[1.65] text-white/90">
+            <p>Co-occurring substance use and mental health disorders can complicate your recovery journey. This is why NuView offers <a href="dual-diagnosis-treatment.html" class="underline hover:text-white/70">dual diagnosis treatment</a> - an integrated pathway when you are struggling with substance use and mental health conditions. We seek to address all aspects of your health, both physical and mental, for effective healing.</p>
+            <p>Mental health challenges like anxiety, depression, and trauma can often underlie or be linked with substance use. Even certain medical conditions can contribute to substance use. Hence, we seek to address both conditions for a well-rounded recovery.</p>
+          </div>
+        </div>
+        <div class="flex w-full flex-col gap-4 rounded-3xl bg-white px-5 py-8 sm:px-9 sm:py-10 lg:w-[480px] lg:shrink-0 xl:w-[540px]">
+          <p class="text-base leading-[1.3] text-[#212321] sm:text-[18px]">In dual diagnosis treatment, you can expect the following treatment approach:</p>
+          <ul class="flex flex-col gap-4">
+            <li class="flex items-start gap-3"><img src="assets/tp-check.svg" alt="" class="size-[22px] shrink-0" /><span class="text-[15px] leading-[1.45] text-black">A personalized plan for your recovery and managing ongoing medical and mental health needs.</span></li>
+            <li class="flex items-start gap-3"><img src="assets/tp-check.svg" alt="" class="size-[22px] shrink-0" /><span class="text-[15px] leading-[1.45] text-black">Collaborate with a therapist who specializes in treating co-occurring substance use and mental health conditions.</span></li>
+            <li class="flex items-start gap-3"><img src="assets/tp-check.svg" alt="" class="size-[22px] shrink-0" /><span class="text-[15px] leading-[1.45] text-black">Collaborate with a psychiatrist for a medication management plan based on your symptoms, history, lifestyle, and other personal factors.</span></li>
+            <li class="flex items-start gap-3"><img src="assets/tp-check.svg" alt="" class="size-[22px] shrink-0" /><span class="text-[15px] leading-[1.45] text-black">Participate in special group therapy sessions to address both substance use and mental health disorders.</span></li>
+            <li class="flex items-start gap-3"><img src="assets/tp-check.svg" alt="" class="size-[22px] shrink-0" /><span class="text-[15px] leading-[1.45] text-black">Engage in holistic therapies like meditation, mindfulness, and yoga to promote physical and mental wellness.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SPECIALTY TREATMENT PROGRAMS (CSS-only vertical tabs) ============ -->
+    <!-- Same component as the veterans page program tabs. Below lg each panel opens under its own label. -->
+    <section class="sud wrap flex flex-col gap-10 pb-16 lg:pb-24 xl:pb-[120px] lg:gap-12">
+      <h2 class="h2 text-center text-[#212321] xl:tracking-[-0.96px]"><span class="italic">Specialty</span> Treatment Programs</h2>
+      <div class="grid gap-2 lg:grid-cols-[400px_1fr] lg:grid-rows-[repeat(3,auto)_1fr] lg:gap-x-6 lg:gap-y-4">
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="specialty" value="family" class="sr-only" checked />
+          <span class="flex-1 text-base font-semibold leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">Family Therapy</span>
+          <img src="assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-4 rounded-2xl bg-[#e6f9f7] p-5 sm:gap-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="family">
+          <span class="relative block size-16 sm:size-20 shrink-0" aria-hidden="true">
+              <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:12.08% 15.83% 14.58% 10.42%"><span class="absolute" style="inset:-2.66% -2.65%"><img src="assets/tp-family.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Family Therapy:</h3>
+          <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">
+            <p>NuView recognizes that substance use disorders or mental health disorders do not just impact a person; they impact the entire family. Hence, family engagement is crucial to us. Our family therapy is specifically designed to help families stay connected, supported, and involved in their loved ones’ healing.</p>
+            <p>From providing family therapy to other family services, we are dedicated to enabling families to connect, heal, and grow together.</p>
+          </div>
+        </div>
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="specialty" value="trauma" class="sr-only" />
+          <span class="flex-1 text-base font-semibold leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">Trauma-Informed Care</span>
+          <img src="assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-4 rounded-2xl bg-[#e6f9f7] p-5 sm:gap-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="trauma">
+          <span class="relative block size-16 sm:size-20 shrink-0" aria-hidden="true"><img src="assets/tp-trauma.svg" alt="" class="block size-full" /></span>
+          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Trauma-Informed Care:</h3>
+          <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">
+            <p>The majority struggling with substance use or mental health challenges have faced some kind of trauma in their lives. Hence, NuView’s experts believe that those who have experienced trauma need specialized treatment that addresses trauma and other challenges.</p>
+            <p>To this end, our staff is trauma-informed and trained in how to respond to the symptoms of a person who has experienced trauma. We also offer specific trauma-focused therapies like Eye Movement Desensitization and Reprocessing (EMDR) and Trauma-Focused Cognitive Behavioral Therapy (TF-CBT) that are effective in addressing trauma and supporting lasting recovery.</p>
+          </div>
+        </div>
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="specialty" value="gender" class="sr-only" />
+          <span class="flex-1 text-base font-semibold leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">Gender-Specific Programs</span>
+          <img src="assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-4 rounded-2xl bg-[#e6f9f7] p-5 sm:gap-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="gender">
+          <span class="relative block size-16 sm:size-20 shrink-0" aria-hidden="true">
+              <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:20.83% 10.42%"><span class="absolute" style="inset:-2.68% -1.97%"><img src="assets/ins-who-member.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Gender-Specific Programs:</h3>
+          <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">
+            <p>Men and women experience substance use and mental health challenges differently. NuView’s gender-specific programs recognize these differences and separately cater to different needs. Moreover, our gender-specific programs also provide a safe environment for open communication on gender-specific concerns and receive specialized support.</p>
+            <p>Our gender-specific programs also factor in the unique societal pressures faced by men and women to ensure relevance and efficacy across all levels of care.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOLISTIC APPROACHES TO RECOVERY ============ -->
+    <section class="wrap flex flex-col items-center gap-10 pb-16 lg:pb-24 xl:pb-[120px] lg:gap-12">
+      <div class="flex flex-col items-center gap-6 text-center text-[#212321]">
+        <h2 class="h2"><span class="italic">Holistic</span> Approaches to Recovery</h2>
+        <p class="body-text max-w-[860px] text-[#212321]/85">NuView focuses on providing holistic care for your recovery. We combine evidence-based and complementary therapies to ensure a best-of-both-worlds approach to effective healing.</p>
+      </div>
+      <div class="grid w-full gap-4 md:grid-cols-3 lg:gap-6">
+          <div class="flex flex-col gap-[18px] rounded-[28px] bg-[#e6f9f7] px-5 py-8 sm:px-8 sm:py-10">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:12.5% 25%"><span class="absolute" style="inset:-2.08% -3.13%"><img src="assets/icon-life-skills.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="font-serif text-[24px] font-medium leading-[1.25] text-[#212321] sm:text-[26px]">Meditation and Mindfulness:</h3>
+            <div class="flex flex-col gap-2.5 text-[15px] leading-[1.65] text-[#212321]/85">
+              <p>Meditation and <a href="https://nuviewtreatment.com/blog/mindfulness-therapy" target="_blank" rel="noopener" class="underline hover:text-brand">mindfulness</a> practices have their roots in ancient traditions of the world. Experts suggest that meditation and mindfulness can aid in reducing stress, anxiety, depression, pain, and even withdrawal symptoms from substance use. In addition, meditation and mindfulness can also improve your health, sleep quality, and weight control.</p>
+              <p>We incorporate both of these practices in our treatment programs to help you feel relaxed, centered, and manage the challenges in your recovery. They also provide a number of other benefits and improve your quality of life.</p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-[18px] rounded-[28px] bg-[#e6f9f7] px-5 py-8 sm:px-8 sm:py-10">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:14.58% 10.42% 12.5% 14.58%"><span class="absolute" style="inset:-2.14% -2.08%"><img src="assets/dd-self-confidence.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="font-serif text-[24px] font-medium leading-[1.25] text-[#212321] sm:text-[26px]">Yoga and Physical Wellness:</h3>
+            <div class="flex flex-col gap-2.5 text-[15px] leading-[1.65] text-[#212321]/85">
+              <p>Yoga is an ancient practice that combines stretching, breathing, and meditation. It can enhance your strength and flexibility while also reducing your stress and anxiety. When yoga is combined with other physical wellness activities, like qigong and tai chi, it can help you feel more centered and relaxed.</p>
+              <p>We offer tailored physical wellness sessions to your skill levels so that you can experience their benefits regardless of your fitness level.</p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-[18px] rounded-[28px] bg-[#e6f9f7] px-5 py-8 sm:px-8 sm:py-10">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:13.19% 14.58% 20.83% 14.58%"><span class="absolute" style="inset:-2.37% -2.21%"><img src="assets/icon-support.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="font-serif text-[24px] font-medium leading-[1.25] text-[#212321] sm:text-[26px]">Art and Music Therapy:</h3>
+            <div class="flex flex-col gap-2.5 text-[15px] leading-[1.65] text-[#212321]/85">
+              <p>Sometimes, your emotions and experiences need more than words. This is where art therapy and music therapy become extremely useful. By creating pieces of art, writing songs, or even simply playing music, you can explore your inner mind and heal while also enjoying yourself.</p>
+              <p>We use creative therapies when we have to explore and overcome difficult emotions like anger, guilt, shame, or grief. These emotions often surface during recovery.</p>
+            </div>
+          </div>
+      </div>
+      <div class="btn-pair sm:justify-center"><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a></div>
+    </section>
+
+    <!-- ============ AFTERCARE AND CONTINUING SUPPORT (teal + white split card) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col overflow-hidden rounded-3xl shadow-[0_16px_24px_rgba(28,131,122,0.1)] lg:flex-row">
+        <div class="flex flex-col justify-center gap-6 bg-brand px-5 py-10 text-white sm:px-12 sm:py-14 lg:w-[44%] xl:w-[560px] xl:px-14 xl:py-16">
+          <h2 class="h2">Aftercare and <span class="italic">Continuing Support</span></h2>
+          <p class="text-base leading-[1.65] text-white/90">Maintaining recovery requires ongoing care, which is why aftercare becomes integral to your healing. Our services do not end with treatment. We provide comprehensive aftercare programs to maintain recovery, prevent relapse, and build relationships. With aftercare, we seek to ease your transition back to everyday life. We are committed to you every step of your journey, even beyond our treatment center.</p>
+        </div>
+        <div class="flex flex-1 flex-col justify-center gap-5 bg-white px-5 py-10 sm:px-12 sm:py-14 xl:px-14 xl:py-16">
+          <h3 class="font-serif text-[26px] font-medium leading-[1.2] text-[#212321] sm:text-[30px]">Sober Living Arrangements</h3>
+          <div class="flex flex-col gap-3 text-base leading-[1.65] text-[#212321]/85">
+            <p>Sober living homes or apartments are structured settings where people who have completed initial treatment programs live until they are ready to go back to independent lives.</p>
+            <p>NuView collaborates with reputable sober living facilities where residents receive a substance-free environment, ongoing care, and access to resources for maintaining sobriety while learning how to apply principles of recovery daily in real life.</p>
+          </div>
+          <div class="btn-pair"><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA (teal) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="relative flex flex-col items-center gap-10 overflow-hidden rounded-2xl bg-brand px-6 py-12 sm:p-12 xl:gap-12 xl:p-20">
+        <div class="flex max-w-[1184px] flex-col items-center gap-6 text-center text-white">
+          <h2 class="h2">Don't Give Up on <span class="italic">the Person You are Becoming</span>. Reach Out to Us for Help.</h2>
+          <p class="body-text">It's never too late to find happiness. Now is the time to reach out and seek help to overcome substance use challenges and reclaim your life. You are here and that's a big step in the right direction. If you or a loved one are struggling with behavioral health concerns and seeking treatment in Los Angeles, or just want someone to talk to and find some clarity, contact us today to continue your path to recovery.</p>
+        </div>
+        <div class="btn-pair relative z-10 sm:justify-center"><a href="tel:3233077997" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a></div>
+        <!-- Decorative brand mark + glow -->
+        <div class="pointer-events-none absolute right-[80px] top-[70px] size-[300px] -translate-y-1/2 translate-x-1/2 rotate-[21.29deg] sm:right-[130px] sm:top-[100px] sm:h-[461px] sm:w-[460px]" aria-hidden="true">
+          <img src="assets/cta-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+        <div class="pointer-events-none absolute left-[-152px] top-[274px] size-[497px]" aria-hidden="true">
+          <div class="absolute" style="inset:-50.3%"><img src="assets/cta-glow.svg" alt="" class="block size-full max-w-none" /></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative bg-ink text-white">
+    <div class="mx-auto flex max-w-[1440px] flex-col gap-12 px-5 pb-12 pt-16 sm:px-8 lg:pt-24 xl:px-12 xl:pt-[120px]">
+      <div class="grid gap-12 md:grid-cols-2 xl:flex xl:items-start">
+        <div class="flex flex-col gap-4 xl:flex-1">
+          <img src="assets/nuview-logo-white.svg" alt="NuView Treatment Center" width="131" height="32" class="h-8 w-[131px]" />
+          <p class="body-text">NuView Treatment Center offers evidence-based, personalized care for persons facing substance use and mental health challenges. Our licensed clinicians deliver personalized services, grounded in scientific, ethical, and privacy standards to ensure your safety and lasting recovery.</p>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-4">
+              <img src="assets/badge-legitscript.png" alt="LegitScript Certified" class="h-24 w-[89px] object-cover" loading="lazy" />
+              <img src="assets/badge-jointcommission.png" alt="The Joint Commission National Quality Approval" class="size-24 object-cover" loading="lazy" />
+            </div>
+            <img src="assets/badge-recovery.png" alt="Recovery.com" class="h-auto w-full max-w-[298px] object-cover" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-6 whitespace-nowrap">
+          <p class="text-[18px] font-semibold capitalize leading-7">Explore</p>
+          <ul class="flex flex-col gap-5 text-[18px] leading-7">
+            <li><a href="index.html" class="underline hover:text-[#8fd6cf]">Home</a></li>
+            <li><a href="about-us.html" class="underline hover:text-[#8fd6cf]">About Us</a></li>
+            <li><a href="our-facility.html" class="underline hover:text-[#8fd6cf]">Our Facility</a></li>
+            <li><a href="https://nuviewtreatment.com/what-we-treat" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">What We Treat</a></li>
+            <li><a href="https://nuviewtreatment.com/php-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">PHP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/iop-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">IOP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/aa-meetings-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">AA Meetings</a></li>
+            <li><a href="https://nuviewtreatment.com/admission-process" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Admission</a></li>
+            <li><a href="contact-us.html" class="underline hover:text-[#8fd6cf]">Contact Us</a></li>
+            <li><a href="https://nuviewtreatment.com/blog" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-5 xl:w-[305px]">
+          <p class="text-[18px] font-semibold capitalize leading-7">Quick Contact</p>
+          <div class="flex flex-col gap-4 text-[18px] leading-8">
+            <div class="flex items-center gap-4"><img src="assets/footer-phone.svg" alt="" class="size-5 shrink-0" /><a href="tel:3233077997" class="underline hover:text-[#8fd6cf]">(323) 307-7997</a></div>
+            <div class="flex items-center gap-4"><img src="assets/footer-mail.svg" alt="" class="size-5 shrink-0" /><a href="mailto:info@nuviewtreatment.com" class="break-all underline hover:text-[#8fd6cf]">info@nuviewtreatment.com</a></div>
+            <div class="flex items-start gap-4">
+              <span class="relative mt-1.5 size-5 shrink-0 overflow-hidden"><span class="absolute" style="inset:8.33% 12.5% 0.78% 12.5%"><img src="assets/footer-location.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span></span>
+              <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">2370 S Robertson Blvd Los Angeles, CA 90034</a>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="block overflow-hidden rounded-xl">
+            <img src="assets/footer-map.jpg" alt="Map showing NuView Treatment Center location" class="h-[193px] w-full object-cover" loading="lazy" />
+          </a>
+        </div>
+
+        <div class="xl:w-[330px]">
+          <div class="flex flex-col items-center gap-5 rounded-2xl bg-mint p-6">
+            <p class="text-center font-serif text-2xl capitalize leading-8 text-[#101111]">Are you covered for behavioral health treatment? Check your insurance.</p>
+            <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Check My Insurance</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-white/10 p-4 text-xs capitalize leading-4">
+        <p class="mb-4">Disclaimer: The information on this website is provided for general informational purposes only and describes services offered by NuView Treatment Center. It is not a substitute for professional medical advice, diagnosis, or treatment, or for a comprehensive psychiatric and physical evaluation by a licensed clinician. Do not disregard or delay seeking professional advice because of something you read on this site. Treatment plans and outcomes vary, and no specific results are guaranteed.</p>
+        <p class="mb-4">If you are experiencing an emergency, call 911 or go to the nearest emergency room. If you or someone you know is in crisis, call or text 988 (U.S. Suicide &amp; Crisis Lifeline).</p>
+        <p>See our <a href="https://nuviewtreatment.com/privacy-policy" target="_blank" rel="noopener" class="underline">Privacy Policy</a> for more information.</p>
+      </div>
+
+      <img src="assets/line-footer.svg" alt="" class="h-px w-full" />
+
+      <p class="text-center text-xs capitalize leading-6">
+        <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="font-bold underline">Certified by the State Department of Health Care Services 190093AP 11/30/2028</a><br />
+        ©2026 NuView Treatment Center. All Rights Reserved |
+        <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> |
+        <a href="#" class="font-bold underline">Editorial Policy</a> |
+        <a href="#" class="font-bold underline">Cookie Settings</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/sliders.js"></script>
+</body>
+</html>

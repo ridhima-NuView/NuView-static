@@ -146,4 +146,7 @@ details > summary::-webkit-details-marker { display: none; }
 .sud:has(input[value="holistic"]:checked) [data-sud="holistic"],
 .sud:has(input[value="skills"]:checked) [data-sud="skills"],
 .sud:has(input[value="aftercare"]:checked) [data-sud="aftercare"],
+.sud:has(input[value="evening"]:checked) [data-sud="evening"],
+.sud:has(input[value="trauma"]:checked) [data-sud="trauma"],
+.sud:has(input[value="gender"]:checked) [data-sud="gender"],
 .sud:has(input[value="telehealth"]:checked) [data-sud="telehealth"] { display: flex; }
