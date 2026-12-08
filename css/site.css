@@ -138,6 +138,7 @@ details > summary::-webkit-details-marker { display: none; }
 .sud:has(input[value="stimulant"]:checked) [data-sud="stimulant"],
 .sud:has(input[value="benzodiazepine"]:checked) [data-sud="benzodiazepine"],
 .sud:has(input[value="other"]:checked) [data-sud="other"],
+.sud:has(input[value="kratom"]:checked) [data-sud="kratom"],
 .sud:has(input[value="php"]:checked) [data-sud="php"],
 .sud:has(input[value="iop"]:checked) [data-sud="iop"],
 .sud:has(input[value="one-on-one"]:checked) [data-sud="one-on-one"],
@@ -149,4 +150,8 @@ details > summary::-webkit-details-marker { display: none; }
 .sud:has(input[value="evening"]:checked) [data-sud="evening"],
 .sud:has(input[value="trauma"]:checked) [data-sud="trauma"],
 .sud:has(input[value="gender"]:checked) [data-sud="gender"],
-.sud:has(input[value="telehealth"]:checked) [data-sud="telehealth"] { display: flex; }
+.sud:has(input[value="telehealth"]:checked) [data-sud="telehealth"],
+.sud:has(input[value="personalized"]:checked) [data-sud="personalized"],
+.sud:has(input[value="team"]:checked) [data-sud="team"],
+.sud:has(input[value="environment"]:checked) [data-sud="environment"],
+.sud:has(input[value="community"]:checked) [data-sud="community"] { display: flex; }

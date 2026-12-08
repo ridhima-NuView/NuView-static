@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medication Management in Cypress - Expert Psychiatric Care | NuView Treatment Center</title>
+  <meta name="description" content="Discover personalized medication management in Cypress. Work with licensed professionals to optimize your mental health treatment plan effectively." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#1c837a', dark: '#015049' },
+            ink: '#141515',
+            mint: '#f0fffe',
+            muted: '#7b7d7b',
+            field: '#e7e9ea',
+          },
+          fontFamily: {
+            serif: ['Baskervville', 'Georgia', 'serif'],
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          keyframes: {
+            marquee: { '0%': { transform: 'translateX(0)' }, '100%': { transform: 'translateX(-50%)' } },
+            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(10px)' } },
+          },
+          animation: {
+            marquee: 'marquee 30s linear infinite',
+            float: 'float 2.4s ease-in-out infinite',
+          },
+        },
+      },
+    };
+  </script>
+  <style type="text/tailwindcss">
+    @layer components {
+      .wrap { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-20; }
+      .h2 { @apply font-serif font-normal text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[54px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
+      .body-text { @apply text-base leading-[26px] sm:text-[18px] sm:leading-[28px]; }
+      .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-b-4 px-6 py-5 text-sm font-semibold uppercase leading-4 transition-colors sm:px-10; }
+      .btn-primary { @apply btn border-brand border-b-brand-dark bg-brand text-white hover:bg-[#17736b]; }
+      .btn-outline { @apply btn border-ink text-ink hover:bg-ink/5; }
+      .btn-white { @apply btn border-white border-b-ink bg-white text-ink drop-shadow-[0_4px_8px_rgba(0,0,0,0.1)] hover:bg-mint; }
+      .btn-outline-white { @apply btn border-white text-white hover:bg-white/10; }
+      .btn-pair { @apply grid w-full grid-cols-1 gap-4 sm:flex sm:w-auto sm:flex-wrap sm:gap-5; } /* mobile: equal full-width stack; sm+: Figma widths */
+      .pill { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand/10 py-1.5 pl-3 pr-3.5 text-[13px] font-medium uppercase leading-5 tracking-[1.3px] text-brand; }
+      .arrow-btn { @apply flex size-11 shrink-0 items-center justify-center rounded-full transition disabled:opacity-40 max-sm:[&>img]:size-5 sm:size-14; } /* smaller on mobile */
+      .arrow-prev { @apply arrow-btn border border-brand/35 bg-white hover:bg-mint; }
+      .arrow-next { @apply arrow-btn bg-brand hover:bg-[#17736b]; }
+    }
+  </style>
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+
+<body class="bg-mint font-sans text-ink antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header class="group/header sticky top-0 z-50">
+    <div class="mx-auto max-w-[1440px] px-4 py-3 sm:px-8 sm:py-4 xl:px-12">
+      <div class="flex items-center justify-between gap-4 rounded-[20px] bg-white/70 p-2 backdrop-blur-md">
+        <a href="index.html" class="shrink-0 pl-1">
+          <img src="assets/nuview-logo.svg" alt="NuView Treatment Center" width="192" height="47" class="h-9 w-auto sm:h-[46.75px]" />
+        </a>
+
+        <nav class="hidden items-center gap-4 xl:flex min-[1400px]:gap-6" aria-label="Main">
+          <a href="about-us.html" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="tel:3233077997" class="btn-primary !px-5 !py-4 sm:!px-10 sm:!py-5" aria-label="Call (323) 307-7997">
+            <img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />
+          </a>
+          <label class="flex size-12 cursor-pointer items-center justify-center rounded-xl text-ink hover:bg-ink/5 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 xl:hidden">
+          <input id="menu-toggle" type="checkbox" class="sr-only" aria-controls="mobile-menu" aria-label="Menu" />
+            <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </label>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="mt-2 hidden rounded-[20px] bg-white p-3 shadow-[0_0_50px_rgba(0,0,0,0.08)] max-xl:group-has-[#menu-toggle:checked]/header:block" aria-label="Mobile">
+        <a href="about-us.html" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative isolate overflow-x-clip bg-mint">
+
+    <!-- ============ HERO (split: text left, photo right) ============ -->
+    <section class="relative overflow-hidden">
+      <!-- Photo + overlays, placed as in Figma (1440 frame: photo from x 308.5 to 1559.5, mirrored).
+           Hidden on mobile; from sm to lg a mint wash keeps the text readable, like the homepage hero. -->
+      <div class="pointer-events-none absolute inset-0 hidden sm:block" aria-hidden="true">
+        <img src="assets/group-therapy-hero.jpg" alt="" class="absolute left-[21.42%] top-[-6px] h-[calc(100%+6px)] w-[86.88%] max-w-none -scale-x-100 object-cover object-bottom" fetchpriority="high" />
+        <!-- Overlay – Left Edge -->
+        <div class="absolute inset-y-0 right-[52.43%] hidden w-[22.22%] bg-gradient-to-r from-mint to-mint/0 lg:block"></div>
+        <!-- Overlay – Radial (same as homepage) -->
+        <div class="hero-radial absolute inset-x-0 bottom-0 top-[-15px] hidden lg:block"></div>
+        <div class="absolute inset-0 bg-mint/80 lg:hidden"></div>
+        <!-- Overlay – Bottom Fade (same as homepage) -->
+        <div class="absolute inset-x-0 bottom-0 h-[261px] bg-[linear-gradient(180deg,rgba(240,255,254,0)_0%,rgba(240,255,254,0.25)_30%,rgba(240,255,254,0.7)_60%,#f0fffe_100%)]"></div>
+      </div>
+
+      <div class="wrap relative flex flex-col items-start gap-6 py-[60px] sm:py-20 lg:min-h-[786px] lg:pb-20 lg:pt-[112px]">
+        <h1 class="max-w-[813px] font-serif text-[40px] font-normal leading-[52px] text-ink sm:text-[52px] sm:leading-[66px] lg:max-w-[560px] xl:max-w-[813px] xl:text-[60px] xl:leading-[76px]"><span class="italic">Medication Management in Cypress</span> for Substance Use and Mental Health Disorder Treatment</h1>
+        <p class="body-text max-w-[682px] text-ink/85 lg:max-w-[540px] xl:max-w-[682px]">Safe medication management services are provided in Cypress for substance use and co-occurring mental health conditions to prevent relapse and pave the way for a lasting recovery.</p>
+        <div class="btn-pair sm:items-center sm:gap-4">
+          <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a>
+          <a href="#verify-insurance" class="btn-outline"><img src="assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a>
+        </div>
+        <p class="rounded-lg bg-ink/[0.06] px-3.5 py-2 text-[13px] leading-5 text-ink/80">Clinically reviewed by <a href="https://nuviewtreatment.com/our-staff/linda-whiteside" target="_blank" rel="noopener" class="font-semibold text-brand hover:underline">Linda Whiteside, MA, LPCC</a> | Updated <time datetime="2026-05-28">May 28, 2026</time></p>
+        <!-- Trust badges: auto-scrolling strip (two identical sets for a seamless loop) -->
+        <div class="h-12 w-full max-w-[640px] [-webkit-mask-image:linear-gradient(90deg,#000_80%,transparent)] [mask-image:linear-gradient(90deg,#000_80%,transparent)] overflow-hidden rounded-lg bg-gradient-to-r from-white/55 via-white/55 via-[62%] to-white/0">
+          <ul class="flex h-full w-max animate-marquee items-center pl-[18px] text-[15px] leading-[22px] hover:[animation-play-state:paused]" aria-label="Accreditations">
+                <li class="flex shrink-0 items-center gap-3.5 pr-3.5">
+                  <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="font-semibold text-ink/85 hover:text-brand">DHCS-Certified</a>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                  <span class="flex items-center gap-2"><img src="assets/badge-jc-icon.png" alt="" class="size-7 rounded-full object-contain" /><a href="https://www.jointcommission.org/en-us/about-us/recognizing-excellence/find-accredited-organizations/677132" target="_blank" rel="noopener" class="font-semibold text-ink/85 hover:text-brand">Joint Commission accredited</a></span>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                  <span class="flex items-center gap-2"><img src="assets/badge-ls-icon.png" alt="" class="size-7 rounded-full object-contain" /><a href="https://www.legitscript.com/websites/?checker_keywords=nuviewtreatment.com" target="_blank" rel="noopener" class="font-semibold text-ink/85 hover:text-brand">LegitScript approved</a></span>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                </li>
+                <li class="flex shrink-0 items-center gap-3.5 pr-3.5" aria-hidden="true">
+                  <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" tabindex="-1" class="font-semibold text-ink/85 hover:text-brand">DHCS-Certified</a>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                  <span class="flex items-center gap-2"><img src="assets/badge-jc-icon.png" alt="" class="size-7 rounded-full object-contain" /><a href="https://www.jointcommission.org/en-us/about-us/recognizing-excellence/find-accredited-organizations/677132" target="_blank" rel="noopener" tabindex="-1" class="font-semibold text-ink/85 hover:text-brand">Joint Commission accredited</a></span>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                  <span class="flex items-center gap-2"><img src="assets/badge-ls-icon.png" alt="" class="size-7 rounded-full object-contain" /><a href="https://www.legitscript.com/websites/?checker_keywords=nuviewtreatment.com" target="_blank" rel="noopener" tabindex="-1" class="font-semibold text-ink/85 hover:text-brand">LegitScript approved</a></span>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ WHAT IS MEDICATION MANAGEMENT (text + image) ============ -->
+    <section class="wrap flex flex-col gap-10 pb-16 lg:pb-24 xl:pb-[120px] lg:flex-row lg:items-center lg:gap-14 xl:gap-[72px]">
+      <div class="flex flex-1 flex-col gap-7">
+        <h2 class="font-serif text-[32px] leading-[1.2] text-[#212321] sm:text-[40px] xl:text-[48px]">What Is <span class="italic">Medication Management?</span></h2>
+        <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[17px]">
+          <p>Medication management refers to the process of prescribing, monitoring, and adjusting medications used to treat mental health conditions or support addiction recovery. At the <a href="index.html" class="text-brand underline hover:text-brand-dark">NuView Treatment Center</a>, based in Los Angeles, board-certified physicians and psychiatric practitioners conduct comprehensive psychiatric and physical evaluations to understand symptoms, medical history, and treatment needs before recommending any medication.</p>
+          <p>Once medication is prescribed, providers continue to monitor how you respond over time. This means evaluating effectiveness, identifying side effects, and making dosage adjustments when needed. Medication management is not a one-and-done visit but ongoing clinical planning designed to foster stability, safety, and a lasting recovery.</p>
+          <p>For those receiving treatment for substance use disorders and/or mental health conditions, medication management is often part of a broader treatment plan that also involves psychotherapy, peer support, holistic healing, and structured outpatient care.</p>
+        </div>
+      </div>
+      <div class="relative h-64 w-full shrink-0 overflow-hidden rounded-3xl sm:h-[400px] lg:h-[460px] lg:w-[44%] xl:w-[560px]">
+        <img src="assets/feature-photo.jpg" alt="Woman resting by a sunlit window" class="absolute inset-0 size-full object-cover" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- ============ GET IN TOUCH WITH US (contact form) ============ -->
+    <section id="verify-insurance" class="relative scroll-mt-28 pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="pointer-events-none absolute inset-x-0 top-[-87px] -z-10 h-[1359px] bg-[linear-gradient(0deg,rgba(255,255,255,0)_0%,rgba(255,255,255,0.9)_29.808%,rgba(255,255,255,0.9)_73.077%,rgba(255,255,255,0)_100%)]"></div>
+
+      <div class="wrap">
+        <div class="flex flex-col gap-6 sm:overflow-hidden sm:rounded-[32px] sm:px-8 lg:rounded-[48px] xl:px-12">
+          <div class="flex flex-col items-center gap-5 text-center text-[#212321]">
+            <h2 class="font-serif text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[50px] xl:text-[48px] xl:leading-[54px] xl:tracking-[-0.96px]">Get In Touch <span class="italic">With Us</span></h2>
+          </div>
+
+          <div class="flex flex-col gap-8 lg:flex-row lg:items-stretch lg:gap-10 xl:gap-14">
+            <!-- Photo + quick contact -->
+            <div class="relative h-[460px] w-full shrink-0 overflow-hidden rounded-2xl sm:h-[600px] lg:h-auto lg:min-h-[640px] lg:w-1/2 min-[1400px]:w-[700px]">
+              <img src="assets/form-photo.jpg" alt="Smiling woman standing in a field of tall grass" class="absolute inset-0 size-full object-cover object-[50%_30%]" loading="lazy" />
+              <!-- Bottom fade: soft blur that eases in (no hard edge) + white gradient, as in Figma -->
+              <div class="pointer-events-none absolute bottom-0 left-0 h-[304px] w-full backdrop-blur-[2px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_60%)] [mask-image:linear-gradient(to_bottom,transparent,#000_60%)]"></div>
+              <div class="pointer-events-none absolute bottom-0 left-0 h-[304px] w-full bg-gradient-to-b from-white/0 from-[15.461%] to-white"></div>
+              <div class="absolute bottom-0 left-0 flex w-full justify-center p-4 sm:p-6"><div class="btn-pair sm:items-end sm:justify-center sm:gap-4">
+                <a href="tel:3233077997" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" /><span class="underline">(323) 307-7997</span></a>
+                <a href="mailto:info@nuviewtreatment.com" class="btn-white">
+                  <span class="relative size-4 -scale-x-100 overflow-hidden"><span class="absolute" style="inset:14.59% 8.33% 14.58% 8.33%"><span class="absolute" style="inset:-4.41% -3.75%"><img src="assets/icon-mail.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+                  info@nuviewtreatment.com
+                </a>
+              </div></div>
+            </div>
+
+            <!-- Form -->
+            <form class="flex flex-1 flex-col justify-center gap-4 lg:py-12" action="#" method="post">
+              <div class="grid gap-4 sm:grid-cols-2">
+                <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">First name*</span><input type="text" name="first_name" required autocomplete="given-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+                <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Last name*</span><input type="text" name="last_name" required autocomplete="family-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              </div>
+              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Email*</span><input type="email" name="email" required autocomplete="email" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Phone number*</span><input type="tel" name="phone" required autocomplete="tel" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+                <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Date of birth:*</span><input type="date" name="dob" required autocomplete="bday" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              </div>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Name of Insurance Provider*</span><input type="text" name="insurance_provider" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+                <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Member ID/Policy Number*</span><input type="text" name="member_id" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              </div>
+              <label class="flex flex-col gap-2">
+                <span class="text-base font-medium leading-6">I am inquiring for*</span>
+                <span class="relative">
+                  <select name="inquiring_for" required class="w-full appearance-none rounded-xl border border-field bg-white py-2.5 pl-4 pr-10 text-sm leading-[21px] text-ink outline-none invalid:text-[rgba(33,35,33,0.45)] focus:border-brand focus:ring-2 focus:ring-brand/20">
+                    <option value="" disabled selected>Select an option</option>
+                    <option>Myself</option>
+                    <option>A loved one</option>
+                    <option>A client / patient</option>
+                  </select>
+                  <img src="assets/icon-select-chevron.svg" alt="" class="pointer-events-none absolute right-4 top-1/2 size-5 -translate-y-1/2" />
+                </span>
+              </label>
+              <label class="flex items-start gap-4">
+                <input type="checkbox" name="sms_consent" class="mt-0.5 size-5 shrink-0 appearance-none rounded border border-field bg-white checked:border-brand checked:bg-brand checked:bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22><path d=%22M5 10.5l3 3 7-7%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>')] focus:ring-2 focus:ring-brand/20" />
+                <span class="text-xs capitalize leading-4 text-muted">I agree to receive recurring automated text messages at the phone number provided. Msg &amp; data rates may apply. Msg frequency varies. Reply HELP for help and STOP to cancel. View our <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> and <a href="privacy-policy.html" class="font-bold underline">Privacy Policy</a>.</span>
+              </label>
+              <div><button type="submit" class="btn-primary">Submit</button></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHEN MEDICATION IS USED (mint card, split) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-8 rounded-3xl bg-[#e6f9f7] px-6 py-10 sm:p-12 lg:flex-row lg:items-start lg:gap-14 xl:gap-[72px] xl:p-16">
+        <h2 class="h2 text-[#212321] lg:w-[360px] lg:shrink-0 xl:w-[420px]">When Medication Is Used in <span class="italic">Substance Use and Mental Health Treatment?</span></h2>
+        <div class="flex flex-1 flex-col gap-4 text-base leading-7 text-[#212321]/85 sm:text-[18px]">
+          <p>Medication management may be recommended when symptoms interfere with daily functioning, emotional stability, or recovery. Physicians and psychiatric providers may consider medication as part of treatment for conditions such as substance use, anxiety disorders, major depressive disorder, bipolar disorder, trauma-related disorders, and schizophrenia, among others.</p>
+          <p>For those experiencing withdrawal symptoms or strong cravings during recovery, certain medications may also help stabilize the body and reduce the risk of relapse. In these cases, medication is used alongside behavioral therapies and clinical care rather than as a standalone solution.</p>
+          <p>Many of those who enter behavioral health treatment often tend to have both substance use and mental health concerns at the same time. This is known as a dual diagnosis or co-occurring disorder, and it often requires a coordinated treatment plan that involves both therapeutic and medical care.</p>
+          <p>Medication decisions are always personalized. Healthcare providers evaluate symptoms, past treatment history, and overall health before recommending any prescription, and medications are adjusted as treatment progresses.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW MEDICATION SUPPORT FITS INTO TREATMENT (split text) ============ -->
+    <section class="wrap flex flex-col gap-8 pb-16 lg:pb-24 xl:pb-[120px] lg:flex-row lg:items-start lg:gap-14 xl:gap-[72px]">
+      <h2 class="h2 text-[#212321] lg:w-[380px] lg:shrink-0 xl:w-[440px]">How Medication Support <span class="italic">Fits Into Treatment?</span></h2>
+      <div class="body-text flex flex-1 flex-col gap-4 text-[#212321]/85">
+          <p>Medication management is typically integrated into structured treatment programs where physicians and psychiatric providers coordinate with psychotherapists and clinical teams.</p>
+          <p>For a person experiencing both mental health symptoms and substance use challenges, medication may be one part of a broader plan designed to stabilize symptoms while fostering a lasting recovery.</p>
+          <p>This type of integrated care is commonly provided within <a href="dual-diagnosis-treatment.html" class="text-brand underline hover:text-brand-dark">dual diagnosis treatment</a>, as well as structured outpatient programs such as the <a href="treatment-programs/partial-hospitalization-program.html" class="text-brand underline hover:text-brand-dark">partial hospitalization program (PHP)</a> and <a href="treatment-programs/intensive-outpatient-program.html" class="text-brand underline hover:text-brand-dark">intensive outpatient program (IOP)</a>. Medication management may also be part of aftercare (after you have completed the programs) to sustain your recovery, which means regular follow-ups will also be required.</p>
+          <p>Regular follow-ups also ensure that you do not become dependent on these medications, or where slow tapers can be required to prevent cravings and withdrawal symptoms.</p>
+      </div>
+    </section>
+
+    <!-- ============ CTA: HOW MEDICATION MANAGEMENT WORKS AT NUVIEW (white band, mint card) ============ -->
+    <section class="bg-white py-16 lg:py-24 xl:py-[120px]">
+      <div class="wrap">
+        <div class="flex flex-col items-center gap-10 rounded-2xl border border-brand bg-mint px-6 py-10 text-center shadow-[0_0_25px_rgba(0,0,0,0.05)] sm:p-12 xl:gap-12">
+          <div class="flex max-w-[1184px] flex-col items-center gap-6 text-[#212321]">
+            <h2 class="font-serif text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[48px] xl:text-[48px] xl:leading-[54px] xl:tracking-[-0.96px]">How <span class="italic">Medication Management</span> Works at NuView?</h2>
+            <div class="body-text flex flex-col gap-2.5">
+              <p>Medication management at NuView is provided as part of your coordinated clinical treatment journey.</p>
+              <p>Our board-certified and experienced physicians, psychiatric practitioners, and medical staff oversee medication planning, monitoring, and adjustments throughout your treatment to ensure medications are tailored to your stability and recovery goals.</p>
+              <p>Medication management planning typically begins with a psychiatric evaluation, where symptoms, medical history, and present challenges are reviewed. Based on this, your healthcare provider may recommend medication as part of the treatment plan.</p>
+              <p>After medication is prescribed, ongoing monitoring is essential. Providers meet with you regularly to evaluate how the medication is working, identify any side effects, and make adjustments if needed. Changes in dosage or medication type may happen as treatment progresses and symptoms improve.</p>
+              <p>Medication management is always coordinated with therapy and clinical care. This helps ensure that medications are not used in isolation but instead support overall recovery, emotional regulation, and long-term wellness.</p>
+            </div>
+          </div>
+          <div class="btn-pair sm:justify-center">
+            <!-- Self-test link: the live site opens its questionnaire here; point href at it when it exists in this build -->
+            <a href="#start-quiz" class="btn-primary">Take the test</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MEDICATION MANAGEMENT WITHIN PHP AND IOP (teal split card) ============ -->
+    <section class="wrap py-16 lg:py-24 xl:py-[120px]">
+      <div class="flex flex-col gap-8 rounded-3xl bg-brand px-6 py-10 sm:p-12 lg:flex-row lg:items-start lg:gap-16 xl:p-14">
+        <h2 class="font-serif text-[32px] leading-[1.2] text-white sm:text-[40px] lg:w-[360px] lg:shrink-0 xl:w-[440px] xl:text-[48px]">Medication Management Within <span class="italic">PHP and IOP</span> Treatment</h2>
+        <div class="flex flex-1 flex-col gap-3.5 text-base leading-[1.65] text-white/90 sm:text-[17px]">
+          <p>Medication support is often integrated within structured outpatient programs such as the partial hospitalization program, intensive outpatient program, and dual diagnosis treatment. In these programs, physicians and psychiatric providers collaborate closely with therapists, case managers, and clinical staff to ensure medications align with therapeutic progress.</p>
+          <p>Within PHP, you receive daily clinical care with psychiatric oversight, making it possible to monitor medications closely during the early stages of recovery. In IOP, medication management continues while you gradually return to your studies, job, or family responsibilities.</p>
+          <p>This coordinated approach allows treatment teams to adjust medications based on real-time feedback from therapy sessions, progress, and overall stability. The goal is not only symptom relief but also long-term recovery and improved quality of life.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONDITIONS THAT MAY BENEFIT (icon card) ============ -->
+    <section class="wrap flex flex-col items-center gap-8 pb-16 text-center lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 max-w-[1208px] text-[#212321]">Conditions That May Benefit From <span class="italic">Medication Support</span></h2>
+      <p class="max-w-[1248px] text-base leading-7 text-[#212321]/85 sm:text-[18px]">Medication management may be helpful for those experiencing a range of substance use disorders and mental health conditions, alongside therapies such as <a href="https://nuviewtreatment.com/individual-therapy/cognitive-behavioral-therapy" target="_blank" rel="noopener" class="text-brand underline hover:text-brand-dark">cognitive behavioral therapy</a>, <a href="https://nuviewtreatment.com/individual-therapy/dialectical-behavior-therapy" target="_blank" rel="noopener" class="text-brand underline hover:text-brand-dark">dialectical behavior therapy</a>, and <a href="https://nuviewtreatment.com/individual-therapy/trauma-focused-therapy" target="_blank" rel="noopener" class="text-brand underline hover:text-brand-dark">trauma-focused therapies</a>, among others. Medication-assisted treatment, or <a href="https://nuviewtreatment.com/blog/medication-assisted-treatment-pros-and-cons" target="_blank" rel="noopener" class="text-brand underline hover:text-brand-dark">MAT</a>, is commonly used for <a href="https://nuviewtreatment.com/blog/alcohol-use-disorder" target="_blank" rel="noopener" class="text-brand underline hover:text-brand-dark">alcohol use disorder</a> and <a href="https://nuviewtreatment.com/blog/opioid-use-disorder" target="_blank" rel="noopener" class="text-brand underline hover:text-brand-dark">opioid use disorder</a>. Common mental health conditions that may be treated with medication as part of treatment are:</p>
+      <ul class="grid w-full grid-cols-2 gap-y-8 rounded-[28px] border border-brand/[0.12] bg-white px-4 py-10 shadow-[0_16px_48px_rgba(28,131,122,0.08)] sm:grid-cols-3 lg:grid-cols-6 lg:gap-y-0">
+        <li class="flex min-w-0 flex-col items-center gap-5 break-words px-3 sm:px-5  sm:border-l-0 lg:border-l lg:border-brand/15 lg:border-l-0"><img src="assets/cond-anxiety.svg" alt="" class="size-16" /><span class="text-base leading-6 text-[#212321]">Anxiety Disorders</span></li>
+        <li class="flex min-w-0 flex-col items-center gap-5 break-words px-3 sm:px-5 border-l border-brand/15 sm:border-l sm:border-brand/15 lg:border-l lg:border-brand/15"><img src="assets/cond-depression.svg" alt="" class="size-16" /><span class="text-base leading-6 text-[#212321]">Major Depressive Disorder</span></li>
+        <li class="flex min-w-0 flex-col items-center gap-5 break-words px-3 sm:px-5  sm:border-l sm:border-brand/15 lg:border-l lg:border-brand/15"><img src="assets/cond-bipolar.svg" alt="" class="size-16" /><span class="text-base leading-6 text-[#212321]">Bipolar Disorders</span></li>
+        <li class="flex min-w-0 flex-col items-center gap-5 break-words px-3 sm:px-5 border-l border-brand/15 sm:border-l-0 lg:border-l lg:border-brand/15"><img src="assets/cond-adhd.svg" alt="" class="size-16" /><span class="text-base leading-6 text-[#212321]">Attention-Deficit/<wbr />Hyperactivity Disorder (ADHD)</span></li>
+        <li class="flex min-w-0 flex-col items-center gap-5 break-words px-3 sm:px-5  sm:border-l sm:border-brand/15 lg:border-l lg:border-brand/15"><img src="assets/cond-ptsd.svg" alt="" class="size-16" /><span class="text-base leading-6 text-[#212321]">Post-Traumatic Stress Disorder (PTSD)</span></li>
+        <li class="flex min-w-0 flex-col items-center gap-5 break-words px-3 sm:px-5 border-l border-brand/15 sm:border-l sm:border-brand/15 lg:border-l lg:border-brand/15"><img src="assets/cond-schizophrenia.svg" alt="" class="size-16" /><span class="text-base leading-6 text-[#212321]">Schizophrenia</span></li>
+      </ul>
+      <p class="max-w-[1208px] text-base leading-7 text-[#212321]/85 sm:text-[18px]">In many cases, a person may experience more than one condition at the same time. Co-occurring disorders often require both therapy and medication to achieve stability. Medication can be used to regulate mood, reduce anxiety, improve sleep, or decrease cravings, while therapy focuses on behavioral change and emotional healing.</p>
+    </section>
+
+    <!-- ============ WHY MEDICATION MUST BE SUPERVISED (numbered columns) ============ -->
+    <section class="bg-[#e6f9f7] py-16 lg:py-24 xl:py-[120px]">
+      <div class="wrap flex flex-col items-center gap-10 lg:gap-14">
+        <h2 class="h2 text-center text-[#212321]">Why Medication Must Be <span class="italic">Supervised by Specialists?</span></h2>
+        <div class="grid w-full gap-8 md:grid-cols-3 md:gap-6 xl:gap-10">
+          <div class="flex flex-col gap-4 md:border-l md:border-brand/25 md:pl-6 md:first:border-l-0 md:first:pl-0"><span class="font-serif text-[32px] leading-none text-brand">01</span><p class="text-base leading-7 text-[#212321]/85 sm:text-[18px]">Psychiatric medications can affect mood, sleep, energy levels, and overall functioning, which is why they should always be prescribed and monitored by board-certified physicians and psychiatric practitioners only. Without proper supervision, medications may be ineffective, cause unwanted side effects, or interact with other substances.</p></div>
+          <div class="flex flex-col gap-4 md:border-l md:border-brand/25 md:pl-6 md:first:border-l-0 md:first:pl-0"><span class="font-serif text-[32px] leading-none text-brand">02</span><p class="text-base leading-7 text-[#212321]/85 sm:text-[18px]">Specialists monitor symptoms closely, adjust dosages when needed, and evaluate how medication fits within the overall treatment plan. This is especially important for those recovering from substance use disorders, where even medication interactions and relapse risks must be carefully managed.</p></div>
+          <div class="flex flex-col gap-4 md:border-l md:border-brand/25 md:pl-6 md:first:border-l-0 md:first:pl-0"><span class="font-serif text-[32px] leading-none text-brand">03</span><p class="text-base leading-7 text-[#212321]/85 sm:text-[18px]">This clinical oversight also ensures that medication works alongside therapy, not instead of it. When medications are integrated into a structured treatment program, providers can respond quickly to changes in symptoms and help you stay on track with recovery.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MEDICATION MANAGEMENT FOR CYPRESS RESIDENTS (split text) ============ -->
+    <section class="wrap flex flex-col gap-8 pt-16 lg:pt-24 xl:pt-[120px] lg:flex-row lg:items-start lg:gap-14 xl:gap-[72px]">
+      <h2 class="h2 text-[#212321] lg:w-[380px] lg:shrink-0 xl:w-[440px]">Medication Management for <span class="italic">Cypress Residents</span></h2>
+      <div class="body-text flex flex-1 flex-col gap-4 text-[#212321]/85">
+          <p>Residents of Cypress and surrounding areas often look for outpatient treatment programs that allow them to receive psychiatric support while continuing their studies, job, or family responsibilities. Medication management within structured outpatient care provides the flexibility many of them need while still offering clinical supervision.</p>
+          <p>Outpatient programs make it possible to receive medication monitoring, therapy, and behavioral support without requiring overnight stays. This approach can be especially helpful for those who need consistent care but also want to maintain their daily routines.</p>
+          <p>In fact, people from Cypress and surrounding regions frequently choose outpatient treatment at NuView, as we combine clinical support with the ability to stay connected to your home, work, and community.</p>
+      </div>
+    </section>
+
+    <!-- ============ SUPPORT IN CYPRESS (image + text) ============ -->
+    <section class="wrap flex flex-col gap-10 py-16 lg:py-24 xl:py-[120px] lg:flex-row lg:items-center lg:gap-14 xl:gap-[72px]">
+      <div class="flex flex-1 flex-col gap-7 lg:order-2">
+        <h2 class="font-serif text-[32px] leading-[1.2] text-[#212321] sm:text-[40px] xl:text-[48px]">Substance Use Disorder and Mental Health Support in <span class="italic">Cypress</span></h2>
+        <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[17px]">
+          <p>People living in Cypress often face high levels of stress, fast-paced environments, and limited time for self-care, which can make substance use and mental health challenges more difficult to manage without professional support.</p>
+          <p>Residents of Los Angeles, as well as nearby communities such as Glendale, Pasadena, and Santa Monica, commonly seek structured outpatient programs that provide therapy, medication management, and clinical guidance in one place. Many of them commute from different parts of Southern California to NuView to access treatment while continuing their daily responsibilities.</p>
+          <p>Our programs, such as PHP and IOP, as well as step-down telehealth options, offer flexible scheduling and coordinated care that make it easier for you or your loved one to receive consistent treatment without stepping away from any of your obligations.</p>
+        </div>
+      </div>
+      <div class="relative h-64 w-full shrink-0 overflow-hidden rounded-3xl sm:h-[400px] lg:h-[460px] lg:w-[44%] xl:w-[560px] lg:order-1">
+        <img src="assets/php-intro-man.jpg" alt="Smiling man with curly hair outdoors" class="absolute inset-0 size-full object-cover object-left" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- ============ HOW TO GET STARTED WITH TREATMENT (white band, mint card) ============ -->
+    <section class="bg-white py-16 lg:py-24 xl:py-[120px]">
+      <div class="wrap">
+        <div class="flex flex-col items-center gap-10 rounded-2xl border border-brand bg-mint px-6 py-10 text-center shadow-[0_0_25px_rgba(0,0,0,0.05)] sm:p-12 xl:gap-12">
+          <div class="flex max-w-[1184px] flex-col items-center gap-6 text-[#212321]">
+            <h2 class="font-serif text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[48px] xl:text-[48px] xl:leading-[54px] xl:tracking-[-0.96px]">How to Get Started <span class="italic">With Treatment?</span></h2>
+            <div class="body-text flex flex-col gap-2.5">
+              <p>If you or a loved one is experiencing both substance use and mental health symptoms, structured treatment programs that integrate medication management into their treatment plans can help stabilize symptoms, prevent relapse, and pave the way for a well-rounded recovery that seeks to strengthen your mind, body, and spirit in this journey.</p>
+              <p>Medication management is most effective when it is part of a comprehensive treatment plan that includes therapy, clinical support, and ongoing monitoring.</p>
+              <p>If you are from Cypress or surrounding regions, you can contact our admissions team at <a href="tel:3233077997" class="font-semibold underline hover:text-brand">(323) 307-7997</a> to learn more about available programs, ask questions about treatment, and schedule a confidential assessment to determine the right level of care.</p>
+            </div>
+          </div>
+          <div class="btn-pair sm:justify-center">
+            <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Call us</a>
+            <a href="#verify-insurance" class="btn-outline"><img src="assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify insurance</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACCREDITATIONS ============ -->
+    <section class="mx-auto w-full max-w-[1440px] px-5 py-16 sm:px-8 lg:py-24 xl:px-12 xl:py-[120px]">
+      <div class="flex flex-col items-center gap-12 xl:px-[120px]">
+        <div class="flex w-full flex-col gap-6">
+          <h2 class="h2 text-center">NuView Treatment Center is <span class="italic">Fully Accredited and Trusted By</span></h2>
+          <img src="assets/line-accr.svg" alt="" class="h-px w-full" />
+        </div>
+        <!-- Accreditation slider: to add a logo, copy one data-slide block -->
+        <div class="w-full" data-logo-slider>
+          <div class="no-scrollbar flex w-full snap-x snap-mandatory overflow-x-auto scroll-smooth" data-track>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[114px] overflow-hidden"><img src="assets/accr-1.png" alt="West Los Angeles Chamber of Commerce" class="absolute max-w-none" style="height:100%;left:-11.4%;top:-1.39%;width:126.32%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[144px] overflow-hidden"><img src="assets/accr-2.png" alt="LegitScript" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[119px] overflow-hidden"><img src="assets/accr-3.png" alt="BBB Accredited Business A+ Rating" class="absolute max-w-none" style="height:129.73%;left:-27.93%;top:-18.25%;width:156.52%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[66px] overflow-hidden"><img src="assets/accr-4.png" alt="National Association of Addiction Treatment Providers" class="absolute max-w-none" style="height:100%;left:-56.97%;top:-1.39%;width:218.18%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[52px] overflow-hidden"><img src="assets/accr-5.png" alt="The Joint Commission Gold Seal" class="absolute max-w-none" style="height:100%;left:-87.31%;top:-1.39%;width:276.92%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[46px] overflow-hidden"><img src="assets/accr-6.png" alt="California Department of Health Care Services" class="absolute max-w-none" style="height:100%;left:-106.52%;top:-1.39%;width:313.04%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><img src="assets/accr-7.webp" alt="SAMHSA - Substance Abuse and Mental Health Services Administration" class="h-12 w-auto max-w-[150px] object-contain" loading="lazy" /></div>
+          </div>
+        </div>
+        <div class="flex items-center justify-center gap-2" data-dots aria-label="Accreditation slides">
+          <img src="assets/dot-grey.svg" alt="" class="size-2" />
+          <span class="h-2 w-[72px] rounded-full bg-[#212321]"></span>
+          <img src="assets/dot-grey.svg" alt="" class="size-2" />
+        </div>
+              </div>
+    </section>
+
+    <!-- ============ CTA (teal) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="relative flex flex-col items-center gap-10 overflow-hidden rounded-2xl bg-brand px-6 py-12 sm:p-12 xl:gap-12 xl:px-12 xl:py-20">
+        <div class="relative z-10 flex max-w-[1184px] flex-col items-center gap-6 text-center text-white">
+          <h2 class="h2 italic">No Matter What You Are Going Through, We Are Here For You!</h2>
+          <p class="body-text">Do not delay your recovery any longer; begin your IOP treatment today!</p>
+        </div>
+        <div class="btn-pair relative z-10 sm:justify-center">
+          <a href="tel:3233077997" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" />Speak To Us Today!</a>
+          <a href="#verify-insurance" class="btn-outline-white"><img src="assets/icon-shield-white.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a>
+        </div>
+        <!-- Decorative brand mark + glow -->
+        <div class="pointer-events-none absolute right-[80px] top-[70px] size-[300px] -translate-y-1/2 translate-x-1/2 rotate-[21.29deg] sm:right-[130px] sm:top-[100px] sm:h-[461px] sm:w-[460px]" aria-hidden="true">
+          <img src="assets/cta-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+        <div class="pointer-events-none absolute left-[-152px] top-[274px] size-[497px]" aria-hidden="true">
+          <div class="absolute" style="inset:-50.3%"><img src="assets/cta-glow.svg" alt="" class="block size-full max-w-none" /></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ MEDICATION MANAGEMENT NEAR CYPRESS (letter tabs) ============ -->
+    <!-- Letter tabs are radio buttons; css/site.css shows only the city cards whose data-letter matches the checked tab. -->
+    <section class="areas wrap flex flex-col items-center gap-10 pb-16 lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 text-center text-[#212321]">Medication Management Near <span class="italic">Cypress</span></h2>
+      <div class="w-full border-b border-ink/10">
+        <div class="no-scrollbar mx-auto flex w-max max-w-full gap-2 overflow-x-auto" role="radiogroup" aria-label="Filter cities by first letter">
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="i" class="sr-only" checked />I</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="l" class="sr-only" />L</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="s" class="sr-only" />S</label>
+        </div>
+      </div>
+      <ul class="flex w-full flex-wrap justify-center gap-4">
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="i"><a href="https://nuviewtreatment.com/medication-management-in-irvine" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-ink/[0.06] bg-white px-6 py-5 text-base font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Irvine<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="l"><a href="https://nuviewtreatment.com/medication-management-in-los-angeles" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-ink/[0.06] bg-white px-6 py-5 text-base font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Los Angeles<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="s"><a href="https://nuviewtreatment.com/medication-management-in-santa-ana" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-ink/[0.06] bg-white px-6 py-5 text-base font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Santa Ana<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="areas-empty hidden body-text text-muted">No cities listed for this letter yet.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative bg-ink text-white">
+    <div class="mx-auto flex max-w-[1440px] flex-col gap-12 px-5 pb-12 pt-16 sm:px-8 lg:pt-24 xl:px-12 xl:pt-[120px]">
+      <div class="grid gap-12 md:grid-cols-2 xl:flex xl:items-start">
+        <div class="flex flex-col gap-4 xl:flex-1">
+          <img src="assets/nuview-logo-white.svg" alt="NuView Treatment Center" width="131" height="32" class="h-8 w-[131px]" />
+          <p class="body-text">NuView Treatment Center offers evidence-based, personalized care for persons facing substance use and mental health challenges. Our licensed clinicians deliver personalized services, grounded in scientific, ethical, and privacy standards to ensure your safety and lasting recovery.</p>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-4">
+              <img src="assets/badge-legitscript.png" alt="LegitScript Certified" class="h-24 w-[89px] object-cover" loading="lazy" />
+              <img src="assets/badge-jointcommission.png" alt="The Joint Commission National Quality Approval" class="size-24 object-cover" loading="lazy" />
+            </div>
+            <img src="assets/badge-recovery.png" alt="Recovery.com" class="h-auto w-full max-w-[298px] object-cover" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-6 whitespace-nowrap">
+          <p class="text-[18px] font-semibold capitalize leading-7">Explore</p>
+          <ul class="flex flex-col gap-5 text-[18px] leading-7">
+            <li><a href="index.html" class="underline hover:text-[#8fd6cf]">Home</a></li>
+            <li><a href="about-us.html" class="underline hover:text-[#8fd6cf]">About Us</a></li>
+            <li><a href="our-facility.html" class="underline hover:text-[#8fd6cf]">Our Facility</a></li>
+            <li><a href="https://nuviewtreatment.com/what-we-treat" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">What We Treat</a></li>
+            <li><a href="https://nuviewtreatment.com/php-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">PHP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/iop-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">IOP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/aa-meetings-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">AA Meetings</a></li>
+            <li><a href="https://nuviewtreatment.com/admission-process" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Admission</a></li>
+            <li><a href="contact-us.html" class="underline hover:text-[#8fd6cf]">Contact Us</a></li>
+            <li><a href="https://nuviewtreatment.com/blog" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-5 xl:w-[305px]">
+          <p class="text-[18px] font-semibold capitalize leading-7">Quick Contact</p>
+          <div class="flex flex-col gap-4 text-[18px] leading-8">
+            <div class="flex items-center gap-4"><img src="assets/footer-phone.svg" alt="" class="size-5 shrink-0" /><a href="tel:3233077997" class="underline hover:text-[#8fd6cf]">(323) 307-7997</a></div>
+            <div class="flex items-center gap-4"><img src="assets/footer-mail.svg" alt="" class="size-5 shrink-0" /><a href="mailto:info@nuviewtreatment.com" class="break-all underline hover:text-[#8fd6cf]">info@nuviewtreatment.com</a></div>
+            <div class="flex items-start gap-4">
+              <span class="relative mt-1.5 size-5 shrink-0 overflow-hidden"><span class="absolute" style="inset:8.33% 12.5% 0.78% 12.5%"><img src="assets/footer-location.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span></span>
+              <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">2370 S Robertson Blvd Los Angeles, CA 90034</a>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="block overflow-hidden rounded-xl">
+            <img src="assets/footer-map.jpg" alt="Map showing NuView Treatment Center location" class="h-[193px] w-full object-cover" loading="lazy" />
+          </a>
+        </div>
+
+        <div class="xl:w-[330px]">
+          <div class="flex flex-col items-center gap-5 rounded-2xl bg-mint p-6">
+            <p class="text-center font-serif text-2xl capitalize leading-8 text-[#101111]">Are you covered for behavioral health treatment? Check your insurance.</p>
+            <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Check My Insurance</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-white/10 p-4 text-xs capitalize leading-4">
+        <p class="mb-4">Disclaimer: The information on this website is provided for general informational purposes only and describes services offered by NuView Treatment Center. It is not a substitute for professional medical advice, diagnosis, or treatment, or for a comprehensive psychiatric and physical evaluation by a licensed clinician. Do not disregard or delay seeking professional advice because of something you read on this site. Treatment plans and outcomes vary, and no specific results are guaranteed.</p>
+        <p class="mb-4">If you are experiencing an emergency, call 911 or go to the nearest emergency room. If you or someone you know is in crisis, call or text 988 (U.S. Suicide &amp; Crisis Lifeline).</p>
+        <p>See our <a href="privacy-policy.html" class="underline">Privacy Policy</a> for more information.</p>
+      </div>
+
+      <img src="assets/line-footer.svg" alt="" class="h-px w-full" />
+
+      <p class="text-center text-xs capitalize leading-6">
+        <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="font-bold underline">Certified by the State Department of Health Care Services 190093AP 11/30/2028</a><br />
+        ©2026 NuView Treatment Center. All Rights Reserved |
+        <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> |
+        <a href="#" class="font-bold underline">Editorial Policy</a> |
+        <a href="#" class="font-bold underline">Cookie Settings</a>
+      </p>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is substance use disorder treatment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Substance use disorder treatment offers holistic and personalized recovery options for those who are unable to control their substance use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does substance use disorder treatment work at NuView?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We conduct comprehensive psychiatric evaluations to understand the severity of your substance use and refer you to a certain level of care, such as: PHP: Runs up to 6 hours a day for 5 days a week. IOP: Runs up to 5 hours a day for 3 days a week. Telehealth: Offers virtual substance use treatment via phone and online video conferencing platforms."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I know if NuView’s substance use disorder treatment is right for me or my loved one?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At NuView, we believe in the power of evidence-based, holistic, and personalized care that is meant to meet you where you are in your journey toward recovery. Reach out to us at (323) 307-7997 to learn more."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer options for those who are not yet ready to quit substance use entirely?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we offer harm reduction-based programs for those who are not ready to quit substance use just yet. This path will typically involve psychoeducation, safety, and working toward a recovery-focused goal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is medication-assisted treatment (MAT) for substance use disorders?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MAT combines FDA-approved medications, such as methadone, buprenorphine, and naltrexone, with ongoing therapy for those who are struggling with substance use disorders."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long is NuView’s substance use disorder treatment program?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our substance use disorder treatment programs vary based on the severity of your substance use and other personal factors. Typically, our programs can last anywhere between 9 and 12 weeks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will insurance cover NuView’s substance use disorder treatment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we accept most private insurance policies for your substance use disorder treatment. At NuView, we accept most major private insurance policies and offer flexible self-payment plans for uninsured clients."
+      }
+    }
+  ]
+}
+  </script>
+  <script src="js/sliders.js"></script>
+</body>
+</html>
