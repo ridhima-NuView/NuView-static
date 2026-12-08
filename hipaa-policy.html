@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HIPAA Privacy Policy | NuView Treatment Center</title>
+  <meta name="description" content="How NuView Treatment Center protects your privacy: how your health information is used and shared, your rights under HIPAA, and how to contact us with questions." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#1c837a', dark: '#015049' },
+            ink: '#141515',
+            mint: '#f0fffe',
+            muted: '#7b7d7b',
+            field: '#e7e9ea',
+          },
+          fontFamily: {
+            serif: ['Baskervville', 'Georgia', 'serif'],
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          keyframes: {
+            marquee: { '0%': { transform: 'translateX(0)' }, '100%': { transform: 'translateX(-50%)' } },
+            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(10px)' } },
+          },
+          animation: {
+            marquee: 'marquee 30s linear infinite',
+            float: 'float 2.4s ease-in-out infinite',
+          },
+        },
+      },
+    };
+  </script>
+  <style type="text/tailwindcss">
+    @layer components {
+      .wrap { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-20; }
+      .h2 { @apply font-serif font-normal text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[54px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
+      .body-text { @apply text-base leading-[26px] sm:text-[18px] sm:leading-[28px]; }
+      .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-b-4 px-6 py-5 text-sm font-semibold uppercase leading-4 transition-colors sm:px-10; }
+      .btn-primary { @apply btn border-brand border-b-brand-dark bg-brand text-white hover:bg-[#17736b]; }
+      .btn-outline { @apply btn border-ink text-ink hover:bg-ink/5; }
+      .btn-white { @apply btn border-white border-b-ink bg-white text-ink drop-shadow-[0_4px_8px_rgba(0,0,0,0.1)] hover:bg-mint; }
+      .btn-outline-white { @apply btn border-white text-white hover:bg-white/10; }
+      .btn-pair { @apply grid w-full grid-cols-1 gap-4 sm:flex sm:w-auto sm:flex-wrap sm:gap-5; } /* mobile: equal full-width stack; sm+: Figma widths */
+      .pill { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand/10 py-1.5 pl-3 pr-3.5 text-[13px] font-medium uppercase leading-5 tracking-[1.3px] text-brand; }
+      .arrow-btn { @apply flex size-11 shrink-0 items-center justify-center rounded-full transition disabled:opacity-40 max-sm:[&>img]:size-5 sm:size-14; } /* smaller on mobile */
+      .arrow-prev { @apply arrow-btn border border-brand/35 bg-white hover:bg-mint; }
+      .arrow-next { @apply arrow-btn bg-brand hover:bg-[#17736b]; }
+    }
+  </style>
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+
+<body class="bg-mint font-sans text-ink antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header class="group/header sticky top-0 z-50">
+    <div class="mx-auto max-w-[1440px] px-4 py-3 sm:px-8 sm:py-4 xl:px-12">
+      <div class="flex items-center justify-between gap-4 rounded-[20px] bg-white/70 p-2 backdrop-blur-md">
+        <a href="index.html" class="shrink-0 pl-1">
+          <img src="assets/nuview-logo.svg" alt="NuView Treatment Center" width="192" height="47" class="h-9 w-auto sm:h-[46.75px]" />
+        </a>
+
+        <nav class="hidden items-center gap-4 xl:flex min-[1400px]:gap-6" aria-label="Main">
+          <a href="about-us.html" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="tel:3233077997" class="btn-primary !px-5 !py-4 sm:!px-10 sm:!py-5" aria-label="Call (323) 307-7997">
+            <img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />
+          </a>
+          <label class="flex size-12 cursor-pointer items-center justify-center rounded-xl text-ink hover:bg-ink/5 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 xl:hidden">
+          <input id="menu-toggle" type="checkbox" class="sr-only" aria-controls="mobile-menu" aria-label="Menu" />
+            <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </label>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="mt-2 hidden rounded-[20px] bg-white p-3 shadow-[0_0_50px_rgba(0,0,0,0.08)] max-xl:group-has-[#menu-toggle:checked]/header:block" aria-label="Mobile">
+        <a href="about-us.html" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative isolate overflow-x-clip bg-mint">
+
+    <!-- ============ PAGE HERO ============ -->
+    <section class="wrap pb-16 pt-4 sm:pt-6 lg:pb-24 xl:pb-[120px] xl:pt-8">
+      <div class="relative overflow-hidden rounded-3xl border border-brand/[0.12] bg-gradient-to-r from-[#e2f6f4] to-[#f6fdfc] px-5 py-12 sm:px-10 sm:py-16 lg:rounded-[32px] xl:pl-16 xl:pr-14">
+        <div class="relative z-10 mx-auto flex flex-col items-center justify-center gap-6 text-center">
+          <h1 class="font-serif text-[36px] font-normal leading-[46px] text-ink sm:text-5xl sm:leading-[60px] xl:text-[60px] xl:leading-[76px]"><span class="italic">HIPAA Privacy Policy</span> - NuView Treatment Center</h1>
+          <div class="body-text flex max-w-[1100px] flex-col gap-5 text-ink">
+            <p>NuView Treatment Center is committed to protecting your privacy and safeguarding your behavioral health information. This policy outlines how your information is collected, used, stored, and shared, as well as your rights under applicable privacy laws.</p>
+            <p>We follow all federal and state regulations, including the Health Insurance Portability and Accountability Act (HIPAA), to ensure your information remains confidential and secure.</p>
+          </div>
+          <div class="btn-pair pt-2 sm:justify-center sm:gap-4 sm:pt-5"><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a><a href="insurance.html#verify-insurance" class="btn-outline"><img src="assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a></div>
+        </div>
+        <!-- Decorative brand mark -->
+        <!-- Pinned to the panel's top-right corner in px (measured against the Figma 1440px render),
+             so it no longer shifts/scales when the panel grows taller on narrower screens. -->
+        <div class="pointer-events-none absolute hidden sm:block" style="top:140px;right:81px;width:428px;height:401px;transform:translate(50%,-50%) rotate(21.29deg)" aria-hidden="true">
+          <img src="assets/hero-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ POLICY CONTENT ============ -->
+    <section class="wrap flex flex-col gap-10 pb-16 lg:gap-14 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-4">
+        <h2 class="font-serif text-[34px] leading-[1.2] text-[#141515] sm:text-[40px] xl:text-5xl">Your Privacy Matters</h2>
+        <p class="body-text text-[#141515]">Your privacy is protected, and reaching out to NuView is completely confidential.</p>
+        <p class="body-text text-[#141515]">You do not need to commit to treatment to ask questions. Whether you call or fill out a form, your information is handled securely and in accordance with federal privacy laws.</p>
+        <p class="body-text text-[#141515]">We only use your information to explain your options and determine what level of care may be appropriate for your needs and goals.</p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="font-serif text-[34px] leading-[1.2] text-[#141515] sm:text-[40px] xl:text-5xl">Our Legal Responsibilities</h2>
+        <p class="body-text text-[#141515]">NuView Treatment Center is required by law to:</p>
+        <ul class="body-text list-disc pl-[27px] text-[#141515]">
+          <li>Maintain the privacy of your protected health information (PHI)</li>
+          <li>Provide you with this notice of our legal duties and privacy practices</li>
+          <li>Follow the terms of the policy currently in effect</li>
+          <li>Notify you in the event of a breach involving your unsecured health information</li>
+        </ul>
+        <p class="body-text text-[#141515]">We take these responsibilities seriously and apply strict safeguards across all areas of your care, communication, and recordkeeping.</p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="font-serif text-[34px] leading-[1.2] text-[#141515] sm:text-[40px] xl:text-5xl">What is Protected Health Information (PHI)?</h2>
+        <p class="body-text text-[#141515]">Protected health information (PHI) refers to any information that identifies you and relates to your physical or mental health, the care you receive, or payment for that care.</p>
+        <p class="body-text text-[#141515]">This can include:</p>
+        <ul class="body-text list-disc pl-[27px] text-[#141515]">
+          <li>Diagnosis and assessment information</li>
+          <li>Therapy notes and progress documentation</li>
+          <li>Clinical records and treatment plans</li>
+          <li>Appointment history</li>
+          <li>Billing and insurance details</li>
+          <li>Any communication related to your care</li>
+        </ul>
+        <p class="body-text text-[#141515]">PHI may exist in electronic, written, or verbal form.</p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="font-serif text-[34px] leading-[1.2] text-[#141515] sm:text-[40px] xl:text-5xl">How we use and Disclose Your Information?</h2>
+        <p class="body-text text-[#141515]">We may use and disclose your information for the following purposes:</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Treatment</h3>
+        <p class="body-text text-[#141515]">Your information may be used to provide, coordinate, and manage your care. This includes communication between therapists, medical providers, case managers, and other members of your care team.</p>
+        <p class="body-text text-[#141515]">Information may also be shared with outside providers involved in your care when necessary for continuity and safety.</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Payment</h3>
+        <p class="body-text text-[#141515]">We may use your information to:</p>
+        <ul class="body-text list-disc pl-[27px] text-[#141515]">
+          <li>Verify insurance coverage</li>
+          <li>Obtain prior authorizations</li>
+          <li>Submit claims to insurance providers</li>
+          <li>Collect payment for services</li>
+        </ul>
+        <p class="body-text text-[#141515]">This may include sharing limited information with insurance companies or third-party billing services.</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Healthcare Operations</h3>
+        <p class="body-text text-[#141515]">We may use your information for internal operations, including:</p>
+        <ul class="body-text list-disc pl-[27px] text-[#141515]">
+          <li>Program evaluation and improvement</li>
+          <li>Staff training and supervision</li>
+          <li>Licensing and accreditation requirements</li>
+          <li>Quality assurance and compliance reviews</li>
+        </ul>
+        <p class="body-text text-[#141515]">These processes help us maintain high standards of care.</p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="font-serif text-[34px] leading-[1.2] text-[#141515] sm:text-[40px] xl:text-5xl">What this means for you?</h2>
+        <ul class="body-text list-disc pl-[27px] text-[#141515]">
+          <li>Calling us is confidential - your information is not shared without your permission</li>
+          <li>Filling out a form does not commit you to treatment</li>
+          <li>You can ask questions and explore your options privately</li>
+          <li>Your information is protected under HIPAA regulations.</li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="font-serif text-[34px] leading-[1.2] text-[#141515] sm:text-[40px] xl:text-5xl">Additional Uses and Disclosures</h2>
+        <p class="body-text text-[#141515]">There are specific circumstances where your information may be used or shared without written authorization:</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">As Required by Law</h3>
+        <p class="body-text text-[#141515]">We may disclose information when required by federal, state, or local law.</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Public Health and Safety</h3>
+        <p class="body-text text-[#141515]">Information may be shared to:</p>
+        <ul class="body-text list-disc pl-[27px] text-[#141515]">
+          <li>Report abuse or neglect</li>
+          <li>Prevent or control disease</li>
+          <li>Reduce a serious threat to health or safety.</li>
+        </ul>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Health Oversight Activities</h3>
+        <p class="body-text text-[#141515]">We may disclose information to regulatory agencies for audits, inspections, or investigations related to healthcare oversight.</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Judicial and Administrative Proceedings</h3>
+        <p class="body-text text-[#141515]">Your information may be disclosed in response to a court order, subpoena, or other lawful process.</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Law Enforcement</h3>
+        <p class="body-text text-[#141515]">We may share information with law enforcement under specific legal conditions, including locating a person or responding to a legal request.</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Emergency Reasons</h3>
+        <p class="body-text text-[#141515]">If there is an immediate risk to your safety or the safety of others, limited information may be shared to address the situation appropriately.</p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="font-serif text-[34px] leading-[1.2] text-[#141515] sm:text-[40px] xl:text-5xl">Uses That Require Your Authorization</h2>
+        <p class="body-text text-[#141515]">Certain uses and disclosures require your written permission. These include:</p>
+        <ul class="body-text list-disc pl-[27px] text-[#141515]">
+          <li>Sharing psychotherapy notes beyond treatment, payment, or operations</li>
+          <li>Marketing communications</li>
+          <li>Disclosure of information not otherwise permitted under HIPAA</li>
+        </ul>
+        <p class="body-text text-[#141515]">You may revoke your authorization at any time in writing. Revocation will not apply to actions already taken.</p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="font-serif text-[34px] leading-[1.2] text-[#141515] sm:text-[40px] xl:text-5xl">Your Rights Regarding Your Information</h2>
+        <p class="body-text text-[#141515]">You have the following rights related to your health information:</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Right to Access</h3>
+        <p class="body-text text-[#141515]">You may request a review or receive a copy of your health records. Requests must be made in writing, and we will respond within the timeframe required by law. We may also charge a minimal, cost-based fee.</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Right to Request Amendments</h3>
+        <p class="body-text text-[#141515]">If you believe information in your record is incorrect or incomplete, you may request a correction. We may deny the request in certain cases, but we will provide a written explanation.</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Right to an Accounting of Disclosures</h3>
+        <p class="body-text text-[#141515]">You may request a list of certain disclosures of your information made outside of treatment, payment, and operations.</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Right to Request Restrictions</h3>
+        <p class="body-text text-[#141515]">You may ask us to limit how your information is used or shared. While we will consider your request, we are not always required to agree, especially when it comes to decisions involving your care.</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Right to Confidential Communications</h3>
+        <p class="body-text text-[#141515]">You may request that we contact you in a specific way, such as by phone, email, or at a different mailing address.</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Right to a Copy of This Notice</h3>
+        <p class="body-text text-[#141515]">You have the right to receive a copy of this privacy policy at any time.</p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="font-serif text-[34px] leading-[1.2] text-[#141515] sm:text-[40px] xl:text-5xl">How Do We Protect Your Information?</h2>
+        <p class="body-text text-[#141515]">NuView Treatment Center maintains strict safeguards to protect your information from unauthorized access, loss, or misuse.<br />These safeguards include:</p>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Administrative Safeguards</h3>
+        <ul class="body-text list-disc pl-[27px] text-[#141515]">
+          <li>Staff training on privacy and confidentiality</li>
+          <li>Role-based access to sensitive information</li>
+          <li>Internal policies and procedures for handling PHI</li>
+        </ul>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Technical Safeguards</h3>
+        <ul class="body-text list-disc pl-[27px] text-[#141515]">
+          <li>Secure electronic health record systems</li>
+          <li>Password protection and encryption</li>
+          <li>Controlled access to digital platforms</li>
+        </ul>
+        <h3 class="pt-1 text-[20px] font-medium leading-8 text-[#141515] sm:text-[22px]">Physical Safeguards</h3>
+        <ul class="body-text list-disc pl-[27px] text-[#141515]">
+          <li>Secure storage of paper records</li>
+          <li>Restricted access to facilities and workspaces</li>
+          <li>Proper disposal of sensitive documents</li>
+        </ul>
+        <p class="body-text text-[#141515]">We continuously review and update our security practices to maintain compliance and protect your information.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="wrap flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-12 xl:gap-20">
+        <div class="flex flex-1 flex-col gap-8 lg:sticky lg:top-[120px] lg:gap-[120px]">
+          <h2 class="h2 text-[#212321]">Common <span class="italic">Privacy Questions</span></h2>
+          <div><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a></div>
+        </div>
+        <div class="flex flex-1 flex-col">
+          <details class="group border-b border-muted" name="faq" open>
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Will my employer find out?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">No. Your information is confidential and not shared with employers.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Will my insurance notify my family?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">Insurance communication depends on your specific plan, but we can help you understand what to expect before anything is processed.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Can I ask questions without committing to treatment?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">Yes. You can speak with our team to understand your options without any obligation.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Is my information protected if I just reach out?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">Yes. Any information you share is protected under federal privacy laws.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA (teal) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="relative flex flex-col items-center gap-10 overflow-hidden rounded-2xl bg-brand px-6 py-12 sm:p-12 xl:gap-12 xl:px-12 xl:py-20">
+        <div class="relative z-10 flex max-w-[1184px] flex-col items-center gap-6 text-center text-white">
+          <h2 class="h2 xl:tracking-[-0.96px]">You Do Not Have to Figure This Out Alone</h2>
+          <div class="body-text flex flex-col gap-2">
+            <p>Most people who review this page are not ready to commit to anything - they just want to understand what their options look like and whether it is safe to reach out.</p>
+            <p>If you have questions about privacy, treatment, or what next steps could look like, you can speak with our team confidentially.</p>
+          </div>
+        </div>
+        <div class="btn-pair relative z-10 sm:justify-center">
+          <a href="tel:3233077997" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" /><span class="underline">(323) 307-7997</span></a>
+        </div>
+        <!-- Decorative brand mark + glow -->
+        <div class="pointer-events-none absolute right-[80px] top-[70px] size-[300px] -translate-y-1/2 translate-x-1/2 rotate-[21.29deg] sm:right-[130px] sm:top-[100px] sm:h-[461px] sm:w-[460px]" aria-hidden="true">
+          <img src="assets/cta-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+        <div class="pointer-events-none absolute left-[-152px] top-[274px] size-[497px]" aria-hidden="true">
+          <div class="absolute" style="inset:-50.3%"><img src="assets/cta-glow.svg" alt="" class="block size-full max-w-none" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BREACH, CHANGES, COMPLAINTS ============ -->
+    <section class="wrap flex flex-col gap-10 pb-16 lg:gap-14 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-4">
+        <h2 class="font-serif text-[34px] leading-[1.2] text-[#141515] sm:text-[40px] xl:text-5xl">Breach Notification</h2>
+        <p class="body-text text-[#141515]">If your unsecured health information is compromised, you will be notified as required by law.<br />This notification will include:</p>
+        <ul class="body-text list-disc pl-[27px] text-[#141515]">
+          <li>A description of what occurred</li>
+          <li>The type of information involved</li>
+          <li>Steps you can take to protect yourself</li>
+          <li>Actions we are taking to address the issue</li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="font-serif text-[34px] leading-[1.2] text-[#141515] sm:text-[40px] xl:text-5xl">Changes to This Policy</h2>
+        <p class="body-text text-[#141515]">NuView Treatment Center reserves the right to update this policy at any time.<br />Any changes will apply to all information we maintain. The most current version will always be available upon request and on our website.</p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h2 class="font-serif text-[34px] leading-[1.2] text-[#141515] sm:text-[40px] xl:text-5xl">Complaints and Contact Information</h2>
+        <p class="body-text text-[#141515]">If you believe your privacy rights have been violated, you may file a complaint with NuView Treatment Center or with the U.S. Department of Health and Human Services.<br />Filing a complaint will not affect your care in any way.<br />For questions, concerns, or to submit a request related to your privacy rights, you may contact us at <a href="tel:3233077997" class="font-bold underline hover:text-brand">(323) 307-7997</a> directly.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative bg-ink text-white">
+    <div class="mx-auto flex max-w-[1440px] flex-col gap-12 px-5 pb-12 pt-16 sm:px-8 lg:pt-24 xl:px-12 xl:pt-[120px]">
+      <div class="grid gap-12 md:grid-cols-2 xl:flex xl:items-start">
+        <div class="flex flex-col gap-4 xl:flex-1">
+          <img src="assets/nuview-logo-white.svg" alt="NuView Treatment Center" width="131" height="32" class="h-8 w-[131px]" />
+          <p class="body-text">NuView Treatment Center offers evidence-based, personalized care for persons facing substance use and mental health challenges. Our licensed clinicians deliver personalized services, grounded in scientific, ethical, and privacy standards to ensure your safety and lasting recovery.</p>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-4">
+              <img src="assets/badge-legitscript.png" alt="LegitScript Certified" class="h-24 w-[89px] object-cover" loading="lazy" />
+              <img src="assets/badge-jointcommission.png" alt="The Joint Commission National Quality Approval" class="size-24 object-cover" loading="lazy" />
+            </div>
+            <img src="assets/badge-recovery.png" alt="Recovery.com" class="h-auto w-full max-w-[298px] object-cover" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-6 whitespace-nowrap">
+          <p class="text-[18px] font-semibold capitalize leading-7">Explore</p>
+          <ul class="flex flex-col gap-5 text-[18px] leading-7">
+            <li><a href="index.html" class="underline hover:text-[#8fd6cf]">Home</a></li>
+            <li><a href="about-us.html" class="underline hover:text-[#8fd6cf]">About Us</a></li>
+            <li><a href="our-facility.html" class="underline hover:text-[#8fd6cf]">Our Facility</a></li>
+            <li><a href="https://nuviewtreatment.com/what-we-treat" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">What We Treat</a></li>
+            <li><a href="https://nuviewtreatment.com/php-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">PHP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/iop-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">IOP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/aa-meetings-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">AA Meetings</a></li>
+            <li><a href="https://nuviewtreatment.com/admission-process" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Admission</a></li>
+            <li><a href="contact-us.html" class="underline hover:text-[#8fd6cf]">Contact Us</a></li>
+            <li><a href="https://nuviewtreatment.com/blog" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-5 xl:w-[305px]">
+          <p class="text-[18px] font-semibold capitalize leading-7">Quick Contact</p>
+          <div class="flex flex-col gap-4 text-[18px] leading-8">
+            <div class="flex items-center gap-4"><img src="assets/footer-phone.svg" alt="" class="size-5 shrink-0" /><a href="tel:3233077997" class="underline hover:text-[#8fd6cf]">(323) 307-7997</a></div>
+            <div class="flex items-center gap-4"><img src="assets/footer-mail.svg" alt="" class="size-5 shrink-0" /><a href="mailto:info@nuviewtreatment.com" class="break-all underline hover:text-[#8fd6cf]">info@nuviewtreatment.com</a></div>
+            <div class="flex items-start gap-4">
+              <span class="relative mt-1.5 size-5 shrink-0 overflow-hidden"><span class="absolute" style="inset:8.33% 12.5% 0.78% 12.5%"><img src="assets/footer-location.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span></span>
+              <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">2370 S Robertson Blvd Los Angeles, CA 90034</a>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="block overflow-hidden rounded-xl">
+            <img src="assets/footer-map.jpg" alt="Map showing NuView Treatment Center location" class="h-[193px] w-full object-cover" loading="lazy" />
+          </a>
+        </div>
+
+        <div class="xl:w-[330px]">
+          <div class="flex flex-col items-center gap-5 rounded-2xl bg-mint p-6">
+            <p class="text-center font-serif text-2xl capitalize leading-8 text-[#101111]">Are you covered for behavioral health treatment? Check your insurance.</p>
+            <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Check My Insurance</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-white/10 p-4 text-xs capitalize leading-4">
+        <p class="mb-4">Disclaimer: The information on this website is provided for general informational purposes only and describes services offered by NuView Treatment Center. It is not a substitute for professional medical advice, diagnosis, or treatment, or for a comprehensive psychiatric and physical evaluation by a licensed clinician. Do not disregard or delay seeking professional advice because of something you read on this site. Treatment plans and outcomes vary, and no specific results are guaranteed.</p>
+        <p class="mb-4">If you are experiencing an emergency, call 911 or go to the nearest emergency room. If you or someone you know is in crisis, call or text 988 (U.S. Suicide &amp; Crisis Lifeline).</p>
+        <p>See our <a href="privacy-policy.html" class="underline">Privacy Policy</a> for more information.</p>
+      </div>
+
+      <img src="assets/line-footer.svg" alt="" class="h-px w-full" />
+
+      <p class="text-center text-xs capitalize leading-6">
+        <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="font-bold underline">Certified by the State Department of Health Care Services 190093AP 11/30/2028</a><br />
+        ©2026 NuView Treatment Center. All Rights Reserved |
+        <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> |
+        <a href="#" class="font-bold underline">Editorial Policy</a> |
+        <a href="#" class="font-bold underline">Cookie Settings</a>
+      </p>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Will my employer find out?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Your information is confidential and not shared with employers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will my insurance notify my family?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Insurance communication depends on your specific plan, but we can help you understand what to expect before anything is processed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I ask questions without committing to treatment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can speak with our team to understand your options without any obligation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my information protected if I just reach out?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Any information you share is protected under federal privacy laws."
+        }
+      }
+    ]
+  }
+  </script>
+  <script src="js/sliders.js"></script>
+</body>
+</html>

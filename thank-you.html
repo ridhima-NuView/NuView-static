@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You | NuView Treatment Center</title>
+  <meta name="description" content="Thank you for contacting NuView Treatment Center. Our admissions team will call you shortly to answer your questions and talk through your next steps." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#1c837a', dark: '#015049' },
+            ink: '#141515',
+            mint: '#f0fffe',
+            muted: '#7b7d7b',
+            field: '#e7e9ea',
+          },
+          fontFamily: {
+            serif: ['Baskervville', 'Georgia', 'serif'],
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          keyframes: {
+            marquee: { '0%': { transform: 'translateX(0)' }, '100%': { transform: 'translateX(-50%)' } },
+            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(10px)' } },
+          },
+          animation: {
+            marquee: 'marquee 30s linear infinite',
+            float: 'float 2.4s ease-in-out infinite',
+          },
+        },
+      },
+    };
+  </script>
+  <style type="text/tailwindcss">
+    @layer components {
+      .wrap { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-20; }
+      .h2 { @apply font-serif font-normal text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[54px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
+      .body-text { @apply text-base leading-[26px] sm:text-[18px] sm:leading-[28px]; }
+      .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-b-4 px-6 py-5 text-sm font-semibold uppercase leading-4 transition-colors sm:px-10; }
+      .btn-primary { @apply btn border-brand border-b-brand-dark bg-brand text-white hover:bg-[#17736b]; }
+      .btn-outline { @apply btn border-ink text-ink hover:bg-ink/5; }
+      .btn-white { @apply btn border-white border-b-ink bg-white text-ink drop-shadow-[0_4px_8px_rgba(0,0,0,0.1)] hover:bg-mint; }
+      .btn-outline-white { @apply btn border-white text-white hover:bg-white/10; }
+      .btn-pair { @apply grid w-full grid-cols-1 gap-4 sm:flex sm:w-auto sm:flex-wrap sm:gap-5; } /* mobile: equal full-width stack; sm+: Figma widths */
+      .pill { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand/10 py-1.5 pl-3 pr-3.5 text-[13px] font-medium uppercase leading-5 tracking-[1.3px] text-brand; }
+      .arrow-btn { @apply flex size-11 shrink-0 items-center justify-center rounded-full transition disabled:opacity-40 max-sm:[&>img]:size-5 sm:size-14; } /* smaller on mobile */
+      .arrow-prev { @apply arrow-btn border border-brand/35 bg-white hover:bg-mint; }
+      .arrow-next { @apply arrow-btn bg-brand hover:bg-[#17736b]; }
+    }
+  </style>
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+
+<body class="bg-mint font-sans text-ink antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header class="group/header sticky top-0 z-50">
+    <div class="mx-auto max-w-[1440px] px-4 py-3 sm:px-8 sm:py-4 xl:px-12">
+      <div class="flex items-center justify-between gap-4 rounded-[20px] bg-white/70 p-2 backdrop-blur-md">
+        <a href="index.html" class="shrink-0 pl-1">
+          <img src="assets/nuview-logo.svg" alt="NuView Treatment Center" width="192" height="47" class="h-9 w-auto sm:h-[46.75px]" />
+        </a>
+
+        <nav class="hidden items-center gap-4 xl:flex min-[1400px]:gap-6" aria-label="Main">
+          <a href="about-us.html" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="tel:3233077997" class="btn-primary !px-5 !py-4 sm:!px-10 sm:!py-5" aria-label="Call (323) 307-7997">
+            <img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />
+          </a>
+          <label class="flex size-12 cursor-pointer items-center justify-center rounded-xl text-ink hover:bg-ink/5 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 xl:hidden">
+          <input id="menu-toggle" type="checkbox" class="sr-only" aria-controls="mobile-menu" aria-label="Menu" />
+            <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </label>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="mt-2 hidden rounded-[20px] bg-white p-3 shadow-[0_0_50px_rgba(0,0,0,0.08)] max-xl:group-has-[#menu-toggle:checked]/header:block" aria-label="Mobile">
+        <a href="about-us.html" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative isolate overflow-x-clip bg-mint">
+
+    <!-- ============ HERO: THANK YOU + CONTACT CARD ============ -->
+    <section class="wrap pb-16 pt-4 sm:pt-6 lg:pb-24 xl:pb-[120px] xl:pt-8">
+      <div class="relative overflow-hidden rounded-3xl border border-brand/[0.12] bg-gradient-to-r from-[#e2f6f4] to-[#f6fdfc] px-5 py-12 sm:px-10 sm:py-16 lg:rounded-[32px] xl:pl-16 xl:pr-14">
+        <div class="relative z-10 mx-auto flex flex-col items-center gap-6 text-center">
+          <h1 class="font-serif text-[36px] font-normal leading-[46px] text-ink sm:text-5xl sm:leading-[60px] xl:text-[60px] xl:leading-[76px]">Thank You- for Getting in Touch with us</h1>
+          <div class="body-text flex max-w-[1158px] flex-col gap-5 text-ink">
+            <p>Taking the first step isn’t easy, and we’re glad you reached out. Our admissions team has received your inquiry and will call you within approximately 30 minutes.</p>
+            <p>You’ll speak with a caring admissions specialist who will answer your questions, listen without judgment, and help you understand your next steps - without pressure or obligation.</p>
+          </div>
+          <div class="grid w-full max-w-[632px] gap-8 rounded-3xl border border-brand bg-white p-6 sm:grid-cols-2 sm:p-7">
+            <div class="flex flex-col items-center gap-4">
+              <p class="text-base font-semibold leading-6 text-ink">Expect a call from</p>
+              <a href="tel:8882912394" class="btn-primary max-sm:w-full"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(888) 291-2394</a>
+              <p class="max-w-[261px] text-[15px] leading-6 text-ink/80">Our admissions team will call from the above number.</p>
+            </div>
+            <div class="flex flex-col items-center gap-4">
+              <p class="text-base font-semibold leading-6 text-ink">We’ve Sent You a Text</p>
+              <a href="sms:3233109311" class="btn-primary max-sm:w-full"><img src="assets/icon-mail-white.svg" alt="" class="h-[12.33px] w-[14.33px]" />(323) 310-9311</a>
+              <p class="max-w-[261px] text-[15px] leading-6 text-ink/80">Check your texts for next steps and a quick way to reconnect.</p>
+            </div>
+          </div>
+          <p class="w-full max-w-[632px] rounded-xl bg-ink/[0.06] px-5 py-3.5 text-sm italic leading-[22px] text-ink/80">Your privacy comes first. Everything you share remains confidential and is protected through our HIPAA-compliant intake process.</p>
+        </div>
+        <!-- Decorative brand mark, pinned to the panel's top-right corner -->
+        <div class="pointer-events-none absolute hidden sm:block" style="top:140px;right:81px;width:428px;height:401px;transform:translate(50%,-50%) rotate(21.29deg)" aria-hidden="true">
+          <img src="assets/hero-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHILE YOU WAIT (questions form) ============ -->
+    <section class="wrap flex flex-col items-center gap-10 pb-16 lg:gap-12 lg:pb-24 xl:pb-[120px]">
+      <div class="flex max-w-[1114px] flex-col items-center gap-6 text-center text-[#212321]">
+        <h2 class="h2">While You Wait, <span class="italic">You Can Help Us Prepare</span></h2>
+        <p class="body-text">Take a few moments to answer some additional questions. The more we know about your situation, the better we can prepare to support you when we connect.</p>
+      </div>
+      <form class="flex w-full max-w-[880px] flex-col gap-8 rounded-3xl border border-brand/15 bg-[#e6f9f7] px-5 py-8 sm:p-12" action="#" method="post">
+        <h3 class="text-[20px] font-semibold leading-[30px] text-ink">A Few Questions to Get Started</h3>
+        <label class="flex flex-col gap-2">
+          <span class="text-base font-medium leading-6 text-ink">Email Address*</span>
+          <input type="email" name="email" required autocomplete="email" class="h-11 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" />
+          <p class="text-sm leading-[22px] text-ink/70">Use the person’s email this submission is for. You can change this if you’re completing the form on behalf of someone else.</p>
+        </label>
+              <fieldset class="flex flex-col gap-2">
+                <legend class="mb-2 text-base font-medium leading-6 text-ink">Are You Currently Enrolled?*</legend>
+                <p class="text-sm leading-[22px] text-ink/70">Help us understand where you are in your recovery journey.</p>
+                <div class="flex flex-wrap gap-2.5 pt-1">
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="radio" name="enrolled" value="Yes" class="sr-only" required />Yes</label>
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="radio" name="enrolled" value="No" class="sr-only" required />No</label>
+                </div>
+              </fieldset>
+              <fieldset class="flex flex-col gap-2">
+                <legend class="mb-2 text-base font-medium leading-6 text-ink">What Are You Seeking Support For?*</legend>
+                <p class="text-sm leading-[22px] text-ink/70">Select the primary area of concern. Choose all that apply.</p>
+                <div class="flex flex-wrap gap-2.5 pt-1">
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="checkbox" name="support_for" value="Substance Use (SA)" class="sr-only" />Substance Use (SA)</label>
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="checkbox" name="support_for" value="Mental Health (MH)" class="sr-only" />Mental Health (MH)</label>
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="checkbox" name="support_for" value="Dual Diagnosis (both substance use and mental health)" class="sr-only" />Dual Diagnosis (both substance use and mental health)</label>
+                </div>
+              </fieldset>
+              <fieldset class="flex flex-col gap-2">
+                <legend class="mb-2 text-base font-medium leading-6 text-ink">What Level of Care Are You Looking For?*</legend>
+                <p class="text-sm leading-[22px] text-ink/70">Not sure? Our team can help you figure out the right fit during the call.</p>
+                <div class="flex flex-wrap gap-2.5 pt-1">
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="radio" name="level_of_care" value="Partial Hospitalization Program (PHP)" class="sr-only" required />Partial Hospitalization Program (PHP)</label>
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="radio" name="level_of_care" value="Intensive Outpatient Program (IOP)" class="sr-only" required />Intensive Outpatient Program (IOP)</label>
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="radio" name="level_of_care" value="Detox (DTX)" class="sr-only" required />Detox (DTX)</label>
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="radio" name="level_of_care" value="Residential (RES)" class="sr-only" required />Residential (RES)</label>
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="radio" name="level_of_care" value="Other / Not Sure" class="sr-only" required />Other / Not Sure</label>
+                </div>
+              </fieldset>
+              <fieldset class="flex flex-col gap-2">
+                <legend class="mb-2 text-base font-medium leading-6 text-ink">Will You Also Need a Sober Living Home?</legend>
+                <p class="text-sm leading-[22px] text-ink/70">For those entering PHP or IOP, stable housing can make a significant difference in outcomes.</p>
+                <div class="flex flex-wrap gap-2.5 pt-1">
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="radio" name="sober_living" value="Yes" class="sr-only" />Yes</label>
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="radio" name="sober_living" value="No" class="sr-only" />No</label>
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="radio" name="sober_living" value="Not Sure, Would Like More Information" class="sr-only" />Not Sure, Would Like More Information</label>
+                </div>
+              </fieldset>
+              <fieldset class="flex flex-col gap-2">
+                <legend class="mb-2 text-base font-medium leading-6 text-ink">Do You Have a Location Preference?*</legend>
+                <p class="text-sm leading-[22px] text-ink/70">Let us know what works best for you.</p>
+                <div class="flex flex-wrap gap-2.5 pt-1">
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="radio" name="location" value="In-Person" class="sr-only" required />In-Person</label>
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="radio" name="location" value="Virtual" class="sr-only" required />Virtual</label>
+                  <label class="flex cursor-pointer items-center rounded-[40px] border border-transparent bg-white px-4 py-2 text-sm leading-6 text-[#141414] shadow-[0_4px_16px_rgba(0,0,0,0.06)] transition-colors hover:border-brand/40 has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 sm:px-5 sm:py-2.5 sm:text-base"><input type="radio" name="location" value="No Preference" class="sr-only" required />No Preference</label>
+                </div>
+              </fieldset>
+        <label class="flex flex-col gap-2">
+          <span class="text-base font-medium leading-6 text-ink">When Are You Looking to Start?</span>
+          <input type="text" name="start_date" class="h-11 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" />
+          <p class="text-sm leading-[22px] text-ink/70">Even a rough idea helps us prepare the right options for you.</p>
+        </label>
+        <div><button type="submit" class="btn-primary !px-8 !py-4">Submit</button></div>
+      </form>
+    </section>
+
+    <!-- ============ WHAT TO EXPECT DURING THE CALL (icon cards, 3 + 2 centred) ============ -->
+    <section class="wrap flex flex-col items-center gap-10 pb-16 lg:gap-12 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-6 text-center text-[#212321]">
+        <h2 class="h2">What to Expect <span class="italic">During the Call</span></h2>
+        <p class="body-text max-w-[1240px]">Your conversation typically lasts 10–15 minutes and is simply an opportunity for us to understand your situation, answer your questions, and help you explore the best path forward.</p>
+      </div>
+      <div class="flex w-full flex-wrap justify-center gap-4 lg:gap-6">
+        <article class="flex w-full flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)] xl:gap-12">
+          <span class="flex size-12 items-center justify-center"><img src="assets/benefit-wallet.svg" alt="" class="size-10" /></span>
+          <div class="flex flex-col gap-4 text-[#262323]">
+            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Have Your Insurance Information Ready</h3>
+            <p class="body-text">A photo of the front and back of your insurance card helps us verify your benefits quickly and explain your coverage.</p>
+          </div>
+        </article>
+        <article class="flex w-full flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)] xl:gap-12">
+          <span class="flex size-12 items-center justify-center"><img src="assets/benefit-chat.svg" alt="" class="size-10" /></span>
+          <div class="flex flex-col gap-4 text-[#262323]">
+            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Bring Any Questions You Have</h3>
+            <p class="body-text">Ask us anything about treatment programs, insurance, costs, daily schedules, family involvement, or next steps. No question is too small.</p>
+          </div>
+        </article>
+        <article class="flex w-full flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)] xl:gap-12">
+          <span class="flex size-12 items-center justify-center"><img src="assets/thank-moon.svg" alt="" class="size-10" /></span>
+          <div class="flex flex-col gap-4 text-[#262323]">
+            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Find a Comfortable Place to Talk</h3>
+            <p class="body-text">If possible, choose a quiet, private place where you can speak openly and comfortably during the call.</p>
+          </div>
+        </article>
+        <article class="flex w-full flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)] xl:gap-12">
+          <span class="flex size-12 items-center justify-center"><img src="assets/benefit-bulb.svg" alt="" class="size-10" /></span>
+          <div class="flex flex-col gap-4 text-[#262323]">
+            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Learn About Our Programs</h3>
+            <p class="body-text">The next section provides a brief overview of each treatment program to help you better understand your options before we connect.</p>
+          </div>
+        </article>
+        <article class="flex w-full flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)] xl:gap-12">
+          <span class="flex size-12 items-center justify-center"><img src="assets/step-clipboard.svg" alt="" class="size-10" /></span>
+          <div class="flex flex-col gap-4 text-[#262323]">
+            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Review Insurance &amp; Next Steps</h3>
+            <p class="body-text">If you’re ready, we’ll review your insurance benefits, explain the admissions process, and discuss what moving forward could look like.</p>
+          </div>
+        </article>
+      </div>
+      <p class="body-text text-center text-[#262323]">Don’t worry if you don’t have everything ready. We’ll guide you through everything during the conversation.</p>
+    </section>
+
+    <!-- ============ EXPLORE OUR TREATMENT PROGRAMS ============ -->
+    <section class="wrap flex flex-col gap-10 pb-16 lg:gap-12 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-6 text-[#212321]">
+        <h2 class="h2">Explore Our <span class="italic">Treatment Programs</span></h2>
+        <p class="body-text">If you’d like to learn more before we connect, these brief overviews can help you understand the different levels of care we offer.</p>
+      </div>
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <article class="flex flex-col items-center gap-6 rounded-2xl bg-white p-6 text-center text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-10 xl:p-12">
+          <span class="relative block size-16 shrink-0 overflow-hidden" aria-hidden="true">
+            <span class="absolute" style="inset:37.43% 6.25% 6.25% 37.22%"><img src="assets/svc-php-vector.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+            <span class="absolute" style="inset:0 18.22% 18.52% 0"><img src="assets/svc-php-group.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+          </span>
+          <h3 class="font-serif text-2xl font-medium capitalize leading-8">Partial Hospitalization Program (PHP)</h3>
+          <div class="flex flex-1 flex-col items-center justify-between gap-6">
+            <p class="body-text">A highly structured, full-day treatment program that provides intensive clinical support while allowing you to return home or to supportive housing in the evenings. Ideal for individuals who need a higher level of care without inpatient hospitalization.</p>
+            <a href="treatment-programs/partial-hospitalization-program.html" class="text-sm font-semibold uppercase leading-4 underline hover:text-brand">Learn More</a>
+          </div>
+        </article>
+        <article class="flex flex-col items-center gap-6 rounded-2xl bg-white p-6 text-center text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-10 xl:p-12">
+          <span class="relative block size-16 shrink-0 overflow-hidden" aria-hidden="true">
+            <span class="absolute" style="inset:38.37% 3.13% 3.12% 39.34%"><img src="assets/svc-iop-vector.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+            <span class="absolute" style="inset:3.13% 14.83% 13.29% 3.13%"><img src="assets/svc-iop-group.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+          </span>
+          <h3 class="font-serif text-2xl font-medium capitalize leading-8">Intensive Outpatient Program (IOP)</h3>
+          <div class="flex flex-1 flex-col items-center justify-between gap-6">
+            <p class="body-text">A flexible treatment program that combines evidence-based therapy with a schedule that allows you to continue work, school, or family responsibilities while receiving consistent support.</p>
+            <a href="treatment-programs/intensive-outpatient-program.html" class="text-sm font-semibold uppercase leading-4 underline hover:text-brand">Learn More</a>
+          </div>
+        </article>
+        <article class="flex flex-col items-center gap-6 rounded-2xl bg-white p-6 text-center text-ink shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-10 xl:p-12 md:col-span-2 lg:col-span-1">
+          <span class="relative block size-16 shrink-0 overflow-hidden" aria-hidden="true">
+            <span class="absolute" style="inset:38.54% 3.13% 12.85% 48.26%"><img src="assets/svc-tele-vector.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+            <span class="absolute" style="inset:12.5% 7.77% 13.58% 3.13%"><img src="assets/svc-tele-group.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span>
+          </span>
+          <h3 class="font-serif text-2xl font-medium capitalize leading-8">Telehealth Program</h3>
+          <div class="flex flex-1 flex-col items-center justify-between gap-6">
+            <p class="body-text">Receive therapy and recovery support through secure virtual appointments from the comfort of your home. A convenient option for those who need greater flexibility without sacrificing quality care.</p>
+            <a href="treatment-programs/telehealth.html" class="text-sm font-semibold uppercase leading-4 underline hover:text-brand">Learn More</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ REACHING OUT FOR SOMEONE ELSE (mint card) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-6 rounded-3xl bg-[#e6f9f7] px-5 py-12 text-center sm:px-12 xl:px-20 xl:py-[72px]">
+        <h2 class="h2 max-w-[900px] text-[#212321] xl:leading-[1.2]">Reaching Out <span class="italic">for Someone Else?</span></h2>
+        <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85">
+          <p>If you’re contacting us on behalf of a loved one, that’s completely okay. If possible, have their insurance information, date of birth, and any details you’re comfortable sharing about what they’re experiencing.</p>
+          <p>Our admissions team will guide you through the process with patience, compassion, and care every step of the way.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA: NEED HELP RIGHT AWAY (teal) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="relative flex flex-col items-center gap-10 overflow-hidden rounded-2xl bg-brand px-6 py-12 sm:p-12 xl:gap-12 xl:p-20">
+        <div class="relative z-10 flex max-w-[1184px] flex-col items-center gap-6 text-center text-white">
+          <h2 class="h2">Need Help <span class="italic">Right Away?</span></h2>
+          <p class="body-text">If you’d rather speak with someone now, our admissions team is available 24/7.</p>
+        </div>
+        <div class="btn-pair relative z-10 sm:justify-center">
+          <a href="tel:8882912394" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" />Call: (888) 291-2394</a>
+          <a href="sms:3233109311" class="btn-outline-white"><img src="assets/icon-mail-white.svg" alt="" class="h-[12.33px] w-[14.33px]" />Text: (323) 310-9311</a>
+        </div>
+        <!-- Decorative brand mark + glow -->
+        <div class="pointer-events-none absolute right-[80px] top-[70px] size-[300px] -translate-y-1/2 translate-x-1/2 rotate-[21.29deg] sm:right-[130px] sm:top-[100px] sm:h-[461px] sm:w-[460px]" aria-hidden="true">
+          <img src="assets/cta-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+        <div class="pointer-events-none absolute left-[-152px] top-[274px] size-[497px]" aria-hidden="true">
+          <div class="absolute" style="inset:-50.3%"><img src="assets/cta-glow.svg" alt="" class="block size-full max-w-none" /></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-ink text-white">
+    <div class="mx-auto flex max-w-[1440px] flex-col gap-12 px-5 pb-12 pt-16 sm:px-8 lg:pt-24 xl:px-12 xl:pt-[120px]">
+      <div class="grid gap-12 md:grid-cols-2 xl:flex xl:items-start">
+        <div class="flex flex-col gap-4 xl:flex-1">
+          <img src="assets/nuview-logo-white.svg" alt="NuView Treatment Center" width="131" height="32" class="h-8 w-[131px]" />
+          <p class="body-text">NuView Treatment Center offers evidence-based, personalized care for persons facing substance use and mental health challenges. Our licensed clinicians deliver personalized services, grounded in scientific, ethical, and privacy standards to ensure your safety and lasting recovery.</p>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-4">
+              <img src="assets/badge-legitscript.png" alt="LegitScript Certified" class="h-24 w-[89px] object-cover" loading="lazy" />
+              <img src="assets/badge-jointcommission.png" alt="The Joint Commission National Quality Approval" class="size-24 object-cover" loading="lazy" />
+            </div>
+            <img src="assets/badge-recovery.png" alt="Recovery.com" class="h-auto w-full max-w-[298px] object-cover" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-6 whitespace-nowrap">
+          <p class="text-[18px] font-semibold capitalize leading-7">Explore</p>
+          <ul class="flex flex-col gap-5 text-[18px] leading-7">
+            <li><a href="index.html" class="underline hover:text-[#8fd6cf]">Home</a></li>
+            <li><a href="about-us.html" class="underline hover:text-[#8fd6cf]">About Us</a></li>
+            <li><a href="our-facility.html" class="underline hover:text-[#8fd6cf]">Our Facility</a></li>
+            <li><a href="https://nuviewtreatment.com/what-we-treat" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">What We Treat</a></li>
+            <li><a href="https://nuviewtreatment.com/php-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">PHP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/iop-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">IOP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/aa-meetings-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">AA Meetings</a></li>
+            <li><a href="https://nuviewtreatment.com/admission-process" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Admission</a></li>
+            <li><a href="contact-us.html" class="underline hover:text-[#8fd6cf]">Contact Us</a></li>
+            <li><a href="https://nuviewtreatment.com/blog" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-5 xl:w-[305px]">
+          <p class="text-[18px] font-semibold capitalize leading-7">Quick Contact</p>
+          <div class="flex flex-col gap-4 text-[18px] leading-8">
+            <div class="flex items-center gap-4"><img src="assets/footer-phone.svg" alt="" class="size-5 shrink-0" /><a href="tel:3233077997" class="underline hover:text-[#8fd6cf]">(323) 307-7997</a></div>
+            <div class="flex items-center gap-4"><img src="assets/footer-mail.svg" alt="" class="size-5 shrink-0" /><a href="mailto:info@nuviewtreatment.com" class="break-all underline hover:text-[#8fd6cf]">info@nuviewtreatment.com</a></div>
+            <div class="flex items-start gap-4">
+              <span class="relative mt-1.5 size-5 shrink-0 overflow-hidden"><span class="absolute" style="inset:8.33% 12.5% 0.78% 12.5%"><img src="assets/footer-location.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span></span>
+              <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">2370 S Robertson Blvd Los Angeles, CA 90034</a>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="block overflow-hidden rounded-xl">
+            <img src="assets/footer-map.jpg" alt="Map showing NuView Treatment Center location" class="h-[193px] w-full object-cover" loading="lazy" />
+          </a>
+        </div>
+
+        <div class="xl:w-[330px]">
+          <div class="flex flex-col items-center gap-5 rounded-2xl bg-mint p-6">
+            <p class="text-center font-serif text-2xl capitalize leading-8 text-[#101111]">Are you covered for behavioral health treatment? Check your insurance.</p>
+            <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Check My Insurance</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-white/10 p-4 text-xs capitalize leading-4">
+        <p class="mb-4">Disclaimer: The information on this website is provided for general informational purposes only and describes services offered by NuView Treatment Center. It is not a substitute for professional medical advice, diagnosis, or treatment, or for a comprehensive psychiatric and physical evaluation by a licensed clinician. Do not disregard or delay seeking professional advice because of something you read on this site. Treatment plans and outcomes vary, and no specific results are guaranteed.</p>
+        <p class="mb-4">If you are experiencing an emergency, call 911 or go to the nearest emergency room. If you or someone you know is in crisis, call or text 988 (U.S. Suicide &amp; Crisis Lifeline).</p>
+        <p>See our <a href="privacy-policy.html" class="underline">Privacy Policy</a> for more information.</p>
+      </div>
+
+      <img src="assets/line-footer.svg" alt="" class="h-px w-full" />
+
+      <p class="text-center text-xs capitalize leading-6">
+        <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="font-bold underline">Certified by the State Department of Health Care Services 190093AP 11/30/2028</a><br />
+        ©2026 NuView Treatment Center. All Rights Reserved |
+        <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> |
+        <a href="#" class="font-bold underline">Editorial Policy</a> |
+        <a href="#" class="font-bold underline">Cookie Settings</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/sliders.js"></script>
+</body>
+</html>
