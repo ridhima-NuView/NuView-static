@@ -41,7 +41,7 @@
   <style type="text/tailwindcss">
     @layer components {
       .wrap { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-20; }
-      .h2 { @apply font-serif font-normal text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[54px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
+      .h2 { @apply font-serif font-normal text-[28px] leading-[38px] tracking-[-0.56px] sm:text-[40px] sm:leading-[54px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
       .body-text { @apply text-base leading-[26px] sm:text-[18px] sm:leading-[28px]; }
       .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-b-4 px-6 py-5 text-sm font-semibold uppercase leading-4 transition-colors sm:px-10; }
       .btn-primary { @apply btn border-brand border-b-brand-dark bg-brand text-white hover:bg-[#17736b]; }
@@ -182,7 +182,7 @@
       <div class="relative overflow-hidden rounded-3xl border border-brand/[0.12] bg-gradient-to-r from-[#e2f6f4] to-[#f6fdfc] px-5 py-12 sm:px-10 sm:py-16 lg:rounded-[32px] xl:pl-16 xl:pr-14">
         <div class="relative z-10 mx-auto flex flex-col items-center justify-center gap-6 text-center xl:min-h-[452px]">
           <h1 class="font-serif text-[36px] font-normal leading-[46px] text-ink sm:text-5xl sm:leading-[60px] xl:text-[60px] xl:leading-[76px]">About <span class="italic">NuView</span> Treatment Center</h1>
-          <p class="body-text">NuView is a premier outpatient rehab center in Los Angeles, delivering evidence-based, personalized care options for substance use and mental health disorders - in-person and online. From partial hospitalization programs, intensive outpatient programs, and standard outpatient options, to telehealth, we offer a full continuum of outpatient care built around your life for a lasting recovery.</p>
+          <p class="body-text">NuView is a Joint Commission–accredited outpatient treatment center in Los Angeles, providing evidence-based, personalized care for substance use and mental health disorders since 2018, both in person and online. From partial hospitalization and intensive outpatient programs to standard outpatient care and telehealth, we offer a full continuum of outpatient care built around your life and long-term recovery.</p>
           <div class="btn-pair pt-2 sm:justify-center sm:gap-4 sm:pt-5"><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a><a href="#verify-insurance" class="btn-outline"><img src="assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a></div>
         </div>
         <!-- Decorative brand mark -->
@@ -194,15 +194,42 @@
       </div>
     </section>
 
-    <!-- ============ CONTACT FORM ============ -->
+    <!-- ============ WELCOME VIDEO ============ -->
+    <section class="wrap flex flex-col gap-10 pb-16 lg:gap-12 lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 text-center">Watch Our <span class="italic">Welcome Video!</span></h2>
+      <!-- Video: thumbnail until play is clicked, then js/sliders.js plays assets/welcome-video.mp4 in this frame (YouTube ID in data-video is the fallback) -->
+      <div class="relative overflow-hidden rounded-2xl bg-white shadow-[0_0_50px_rgba(0,0,0,0.05)]" data-video="NKko6xIyG54" data-video-src="assets/welcome-video.mp4">
+        <img src="assets/about-video.jpg" alt="A woman speaking about her recovery at NuView Treatment Center" class="aspect-[4/3] w-full object-cover sm:aspect-[1280/597]" loading="lazy" />
+        <button type="button" class="absolute left-1/2 top-1/2 size-16 -translate-x-1/2 -translate-y-1/2 rounded-full backdrop-blur-sm transition-transform hover:scale-105 sm:size-24" aria-label="Play welcome video" data-play>
+          <img src="assets/icon-play.svg" alt="" class="block size-full" />
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ WHOLE PERSON HEALING (quote + intro) ============ -->
+    <section class="wrap flex flex-col gap-12 pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-6 text-center text-ink">
+        <h2 class="h2">A Whole Person <span class="italic">Healing Experience</span> for Substance Use and Mental Health Disorders</h2>
+        <blockquote class="flex flex-col items-center gap-2">
+          <p class="font-serif text-2xl italic leading-9 text-brand sm:text-[28px]">“True healing embraces the whole person - mind, body, and spirit - not just the symptoms.”</p>
+          <footer class="text-ink">- Unknown.</footer>
+        </blockquote>
+        <div class="body-text flex flex-col gap-5">
+          <p>For decades, traditional care options for substance use and mental health struggles have drawn a hard line between the mind and body. We do not believe in this divide. At <a href="index.html" class="hover:text-brand">NuView</a>, we bring the mind, body, and spirit under one roof to offer a whole person healing experience. No silos. No judgment. Just a safe, serene setting where you can relax, reset, and focus on what truly matters - your recovery.</p>
+          <p>We see the whole you; our team is always available to hear from you, and we are invested in your healing journey and beyond.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEED SOMEONE TO TALK TO? (options + form) ============ -->
     <section id="verify-insurance" class="relative scroll-mt-28 pb-16 lg:pb-24 xl:pb-[120px]">
       <div class="pointer-events-none absolute inset-x-0 top-[-87px] -z-10 h-[1359px] bg-[linear-gradient(0deg,rgba(255,255,255,0)_0%,rgba(255,255,255,0.9)_29.808%,rgba(255,255,255,0.9)_73.077%,rgba(255,255,255,0)_100%)]"></div>
 
       <div class="wrap">
         <div class="flex flex-col gap-6 sm:overflow-hidden sm:rounded-[32px] sm:px-8 lg:rounded-[48px] xl:px-12">
           <div class="flex flex-col items-center gap-5 text-center text-[#212321]">
-            <h2 class="font-serif text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[50px] xl:text-[48px] xl:leading-[54px] xl:tracking-[-0.96px]">Need Someone To <span class="italic">Talk To</span>?</h2>
-            <p class="body-text">A simple, confidential conversation can be the beginning of healing.</p>
+            <h2 class="font-serif text-[28px] leading-[38px] tracking-[-0.56px] sm:text-[40px] sm:leading-[50px] xl:text-[48px] xl:leading-[54px] xl:tracking-[-0.96px]">Need Someone To <span class="italic">Talk To</span>?</h2>
+            <p class="body-text">No matter what you are going through, we are here for you. Reach out today.</p>
           </div>
 
           <div class="flex flex-col gap-8 lg:flex-row lg:items-stretch lg:gap-10 xl:gap-14">
@@ -259,35 +286,57 @@
       </div>
     </section>
 
-    <!-- ============ WHOLE PERSON HEALING (intro + video + CTA) ============ -->
-    <section class="wrap flex flex-col gap-12 pb-16 lg:pb-24 xl:pb-[120px]">
-      <div class="flex flex-col items-center gap-6 text-center text-ink">
-        <h2 class="h2">A Whole Person <span class="italic">Healing Experience</span> for Substance Use and Mental Health Disorders</h2>
-        <div class="body-text flex flex-col gap-5">
-          <p>For decades, traditional care options for substance use and mental health struggles have drawn a hard line between the mind and body. We do not believe in this divide. At <a href="index.html" class="hover:text-brand">NuView</a>, we bring the mind, body, and spirit under one roof to offer a whole person healing experience. No silos. No judgment. Just a safe, serene setting where you can relax, reset, and focus on what truly matters - your recovery.</p>
-          <p>We see the whole you; our team is always available to hear from you, and we are invested in your healing journey and beyond.</p>
+    <!-- ============ OUR MISSION / OUR VISION ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-8 lg:flex-row lg:items-center lg:gap-12 xl:gap-20">
+        <img src="assets/offer-photo.jpg" alt="Smiling woman wrapped in a knit cardigan" class="aspect-[7/6] w-full shrink-0 rounded-3xl object-cover lg:w-[43.75%]" loading="lazy" />
+        <div class="flex flex-1 flex-col gap-10">
+          <div class="flex flex-col items-start gap-5">
+            <h3 class="h2 text-[#212321]">Our <span class="italic">Mission</span></h3>
+            <p class="text-base leading-[1.65] text-[#262323] sm:text-[17px]">We are on a mission to bring sustainable substance use and mental health recovery options that are built around your life, rather than the other way around. Our levels of care are grounded in clinical excellence, evidence-based methods, holistic healing, and community.</p>
+          </div>
+          <div class="flex flex-col items-start gap-5">
+            <h3 class="h2 text-[#212321]">Our <span class="italic">Vision</span></h3>
+            <p class="text-base leading-[1.65] text-[#262323] sm:text-[17px]">We are redefining substance use and mental health treatment options by rising to meet the increasing behavioral health needs, offering quality care, and breaking the barriers to your recovery.</p>
+          </div>
         </div>
       </div>
+    </section>
 
-      <!-- Video: thumbnail until play is clicked, then js/sliders.js plays assets/welcome-video.mp4 in this frame (YouTube ID in data-video is the fallback) -->
-      <div class="relative overflow-hidden rounded-2xl bg-white shadow-[0_0_50px_rgba(0,0,0,0.05)]" data-video="NKko6xIyG54" data-video-src="assets/welcome-video.mp4">
-        <img src="assets/about-video.jpg" alt="A woman speaking about her recovery at NuView Treatment Center" class="aspect-[4/3] w-full object-cover sm:aspect-[1280/597]" loading="lazy" />
-        <button type="button" class="absolute left-1/2 top-1/2 size-16 -translate-x-1/2 -translate-y-1/2 rounded-full backdrop-blur-sm transition-transform hover:scale-105 sm:size-24" aria-label="Play welcome video" data-play>
-          <img src="assets/icon-play.svg" alt="" class="block size-full" />
-        </button>
-      </div>
-
-      <div class="flex flex-col gap-10 rounded-2xl bg-white p-6 drop-shadow-[0_0_25px_rgba(0,0,0,0.05)] sm:p-10 xl:gap-12 xl:p-12"><h2 class="h2 text-[#212321]">Speak With Licensed and Trusted Clinicians Who Understand</h2>
-        <div class="btn-pair"><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a><a href="#verify-insurance" class="btn-outline"><img src="assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a></div>
+    <!-- ============ ACCREDITATIONS ============ -->
+    <section class="mx-auto w-full max-w-[1440px] px-5 pb-16 sm:px-8 lg:pb-24 xl:px-12 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-12 xl:px-[120px]">
+        <div class="flex w-full flex-col gap-6">
+          <h2 class="h2 text-center">NuView Treatment Center is <span class="italic">Fully Accredited and Trusted By</span></h2>
+          <img src="assets/line-accr.svg" alt="" class="h-px w-full" />
+        </div>
+        <!-- Accreditation slider: to add a logo, copy one data-slide block -->
+        <div class="w-full" data-logo-slider>
+          <div class="no-scrollbar flex w-full snap-x snap-mandatory overflow-x-auto scroll-smooth" data-track>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[114px] overflow-hidden"><img src="assets/accr-1.png" alt="West Los Angeles Chamber of Commerce" class="absolute max-w-none" style="height:100%;left:-11.4%;top:-1.39%;width:126.32%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[144px] overflow-hidden"><img src="assets/accr-2.png" alt="LegitScript" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[119px] overflow-hidden"><img src="assets/accr-3.png" alt="BBB Accredited Business A+ Rating" class="absolute max-w-none" style="height:129.73%;left:-27.93%;top:-18.25%;width:156.52%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[66px] overflow-hidden"><img src="assets/accr-4.png" alt="National Association of Addiction Treatment Providers" class="absolute max-w-none" style="height:100%;left:-56.97%;top:-1.39%;width:218.18%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[52px] overflow-hidden"><img src="assets/accr-5.png" alt="The Joint Commission Gold Seal" class="absolute max-w-none" style="height:100%;left:-87.31%;top:-1.39%;width:276.92%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[46px] overflow-hidden"><img src="assets/accr-6.png" alt="California Department of Health Care Services" class="absolute max-w-none" style="height:100%;left:-106.52%;top:-1.39%;width:313.04%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><img src="assets/accr-7.webp" alt="SAMHSA - Substance Abuse and Mental Health Services Administration" class="h-12 w-auto max-w-[150px] object-contain" loading="lazy" /></div>
+          </div>
+        </div>
+        <div class="flex items-center justify-center gap-2" data-dots aria-label="Accreditation slides">
+          <img src="assets/dot-grey.svg" alt="" class="size-2" />
+          <span class="h-2 w-[72px] rounded-full bg-[#212321]"></span>
+          <img src="assets/dot-grey.svg" alt="" class="size-2" />
+        </div>
+        <p class="body-text max-w-[959px] text-center">We are a fully accredited treatment center in Los Angeles - which means you are working with a healthcare provider who meets U.S. rigorous standards, and your insurance is more likely to cover the full continuum of substance use and mental health treatment options with us.</p>
       </div>
     </section>
 
     <!-- ============ FACILITY GALLERY (slider) ============ -->
-    <section class="relative">
+    <section class="relative pb-16 lg:pb-24 xl:pb-[120px]">
       <div class="pointer-events-none absolute inset-x-0 top-[-10px] -z-10 h-[1459px] bg-[linear-gradient(0deg,rgba(255,255,255,0)_27.64%,rgba(255,255,255,0.9)_45.035%,rgba(255,255,255,0.9)_77.388%,rgba(255,255,255,0)_100%)]"></div>
 
       <div class="wrap flex flex-col items-center gap-12" data-slider>
-        <h2 class="h2 max-w-[1184px] text-center xl:leading-[54px] xl:tracking-[-0.8px]"><span class="italic">Here’s What the NuView Experience Looks Like!</span></h2>
+        <h2 class="h2 max-w-[1184px] text-center xl:leading-[54px] xl:tracking-[-0.8px]">See It To Believe It - <span class="italic">Tour Our Behavioral Health Treatment Center</span></h2>
         <div class="no-scrollbar w-full snap-x snap-mandatory overflow-x-auto" data-track>
           <div class="flex gap-6">
             <img src="assets/facility-1.jpg" alt="NuView lounge area with seating" class="aspect-[3/2] w-[85%] shrink-0 snap-start rounded-2xl object-cover sm:w-[calc(50%-12px)] lg:w-[calc((100%-48px)/3)]" loading="lazy" data-card />
@@ -308,8 +357,131 @@
       </div>
     </section>
 
+    <!-- ============ OUR PRINCIPLES (bento) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-6 lg:flex-row">
+        <div class="relative flex flex-col overflow-hidden rounded-[28px] bg-brand px-6 py-8 sm:px-12 sm:py-14 lg:min-h-[600px] lg:w-[400px] lg:shrink-0 xl:w-[400px]">
+          <div class="relative z-10 flex flex-col items-start gap-5">
+            <h2 class="font-serif text-[28px] font-normal leading-[38px] tracking-[-0.56px] text-white sm:text-[48px] sm:leading-[1.1] sm:tracking-normal">Our <span class="italic">Principles</span></h2>
+          </div>
+          <div class="pointer-events-none absolute left-[calc(100%-200px)] top-[calc(100%-268px)] flex h-[387px] w-[400px] items-center justify-center" aria-hidden="true">
+            <img src="assets/principles-mark.svg" alt="" class="h-[311.736px] w-[330.705px] max-w-none rotate-[15deg]" />
+          </div>
+        </div>
+        <div class="grid flex-1 gap-6 sm:grid-cols-2">
+          <article class="flex flex-col gap-5 rounded-3xl border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] sm:p-9">
+            <div class="flex items-center gap-4">
+              <img src="assets/principle-compassion.svg" alt="" class="size-16 shrink-0" />
+              <h3 class="font-serif text-[26px] font-medium leading-tight text-[#212321] sm:text-[30px]">Client Always the Focus</h3>
+            </div>
+            <p class="text-base leading-[1.65] text-[#262323]">You are always the focus - we strive for an active, intentional recovery experience.</p>
+          </article>
+          <article class="flex flex-col gap-5 rounded-3xl border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] sm:p-9">
+            <div class="flex items-center gap-4">
+              <div class="relative size-16 shrink-0">
+                <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
+                <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:12.08% 15.83% 14.58% 10.42%"><div class="absolute" style="inset:-2.13% -2.12%"><img src="assets/principle-service.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+              </div>
+              <h3 class="font-serif text-[26px] font-medium leading-tight text-[#212321] sm:text-[30px]">Expert Team</h3>
+            </div>
+            <p class="text-base leading-[1.65] text-[#262323]">Our team brings a wealth of experience and success to your healing.</p>
+          </article>
+          <article class="flex flex-col gap-5 rounded-3xl border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] sm:p-9">
+            <div class="flex items-center gap-4">
+              <div class="relative size-16 shrink-0">
+                <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
+                <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:11.67% 13.33% 13.33% 18.75%"><div class="absolute" style="inset:-2.08% -2.3%"><img src="assets/icon-assessment.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+              </div>
+              <h3 class="font-serif text-[26px] font-medium leading-tight text-[#212321] sm:text-[30px]">Follow the Science</h3>
+            </div>
+            <p class="text-base leading-[1.65] text-[#262323]">We use evidence-based methods for your recovery.</p>
+          </article>
+          <article class="flex flex-col gap-5 rounded-3xl border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] sm:p-9">
+            <div class="flex items-center gap-4">
+              <div class="relative size-16 shrink-0">
+                <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
+                <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 10.42% 12.5% 14.58%"><div class="absolute" style="inset:-2.14% -2.08%"><img src="assets/principle-dedication.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+              </div>
+              <h3 class="font-serif text-[26px] font-medium leading-tight text-[#212321] sm:text-[30px]">Pushing Boundaries</h3>
+            </div>
+            <p class="text-base leading-[1.65] text-[#262323]">We integrate cutting-edge innovations in the behavioral health field for your recovery.</p>
+          </article>
+          <article class="flex flex-col gap-5 rounded-3xl border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] sm:p-9">
+            <div class="flex items-center gap-4">
+              <div class="relative size-16 shrink-0">
+                <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
+                <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:12.5% 20.83%"><div class="absolute" style="inset:-2.08% -2.68%"><img src="assets/principle-integrity.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+              </div>
+              <h3 class="font-serif text-[26px] font-medium leading-tight text-[#212321] sm:text-[30px]">Quality, Affordable Care</h3>
+            </div>
+            <p class="text-base leading-[1.65] text-[#262323]">We offer quality and insurance-covered, cost-effective care options.</p>
+          </article>
+          <article class="flex flex-col gap-5 rounded-3xl border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] sm:p-9">
+            <div class="flex items-center gap-4">
+              <div class="relative size-16 shrink-0">
+                <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
+                <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:13.19% 14.58% 20.84% 14.58%"><div class="absolute" style="inset:-2.37% -2.21%"><img src="assets/icon-support.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+              </div>
+              <h3 class="font-serif text-[26px] font-medium leading-tight text-[#212321] sm:text-[30px]">We Are a Community</h3>
+            </div>
+            <p class="text-base leading-[1.65] text-[#262323]">We are not yet another treatment center; we are a behavioral health community consisting of qualified specialists, case managers, peers, families, and communities.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT DO WE DO? ============ -->
+    <section class="wrap flex flex-col items-center gap-12 pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex max-w-[1184px] flex-col items-center gap-6 text-center text-ink">
+        <h2 class="h2">What Do <span class="italic">We Do?</span></h2>
+        <p class="body-text">NuView offers a full continuum of outpatient care options for your substance use and mental health healing and recovery.</p>
+      </div>
+      <!-- Mobile: swipeable row with arrows (js/sliders.js [data-mobile-slider]). sm and up: grid. -->
+      <div class="flex w-full flex-col items-center gap-8" data-mobile-slider>
+      <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 py-6 sm:mx-0 sm:my-0 sm:grid sm:w-full sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:py-0 lg:grid-cols-3 lg:gap-6" data-track>
+        <div class="flex w-[85%] shrink-0 snap-start flex-col gap-3 rounded-[20px] bg-white sm:w-auto px-6 py-6 shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:px-8 sm:py-7">
+          <h3 class="font-serif text-2xl font-medium leading-8 text-ink">Core Programs</h3>
+          <p class="text-base leading-[26px] text-ink/85"><a href="substance-use-disorder.html" class="hover:text-brand">Substance Use Disorders Treatment</a>, <a href="https://nuviewtreatment.com/mental-health-disorders" target="_blank" rel="noopener" class="hover:text-brand">Mental Health Disorders Treatment</a>, and <a href="dual-diagnosis-treatment.html" class="hover:text-brand">Dual Diagnosis Treatment</a></p>
+        </div>
+        <div class="flex w-[85%] shrink-0 snap-start flex-col gap-3 rounded-[20px] bg-white sm:w-auto px-6 py-6 shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:px-8 sm:py-7">
+          <h3 class="font-serif text-2xl font-medium leading-8 text-ink">Outpatient Programs</h3>
+          <p class="text-base leading-[26px] text-ink/85"><a href="treatment-programs/partial-hospitalization-program.html" class="hover:text-brand">Partial Hospitalization Programs</a>, <a href="treatment-programs/intensive-outpatient-program.html" class="hover:text-brand">Intensive Outpatient Programs</a>, and <a href="treatment-programs/telehealth.html" class="hover:text-brand">Telehealth Services</a></p>
+        </div>
+        <div class="flex w-[85%] shrink-0 snap-start flex-col gap-3 rounded-[20px] bg-white sm:w-auto px-6 py-6 shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:px-8 sm:py-7">
+          <h3 class="font-serif text-2xl font-medium leading-8 text-ink">Specialized Tracks</h3>
+          <p class="text-base leading-[26px] text-ink/85"><a href="treatment-programs/evening-iop.html" class="hover:text-brand">Evening Intensive Outpatient Programs</a> for students and jobholders.</p>
+        </div>
+        <div class="flex w-[85%] shrink-0 snap-start flex-col gap-3 rounded-[20px] bg-white sm:w-auto px-6 py-6 shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:px-8 sm:py-7">
+          <h3 class="font-serif text-2xl font-medium leading-8 text-ink">Methods of Care</h3>
+          <p class="text-base leading-[26px] text-ink/85">Evidence-based, holistic modalities like <a href="https://nuviewtreatment.com/individual-therapy/cognitive-behavioral-therapy" target="_blank" rel="noopener" class="hover:text-brand">Cognitive Behavioral Therapy</a>, <a href="https://nuviewtreatment.com/individual-therapy/dialectical-behavior-therapy" target="_blank" rel="noopener" class="hover:text-brand">Dialectical Behavior Therapy</a>, <a href="https://nuviewtreatment.com/individual-therapy/trauma-focused-therapy" target="_blank" rel="noopener" class="hover:text-brand">Trauma-Informed Care</a>, <a href="https://nuviewtreatment.com/individual-therapy/grief-therapy" target="_blank" rel="noopener" class="hover:text-brand">Grief Therapy</a>, <a href="group-therapy.html" class="hover:text-brand">Group Therapy</a>, <a href="https://nuviewtreatment.com/blog/mindfulness-therapy" target="_blank" rel="noopener" class="hover:text-brand">Mindfulness</a>, Art/Music Therapy, Yoga, <a href="https://nuviewtreatment.com/group-therapy/nutrition-in-recovery" target="_blank" rel="noopener" class="hover:text-brand">Nutrition</a>, and more.</p>
+        </div>
+        <div class="flex w-[85%] shrink-0 snap-start flex-col gap-3 rounded-[20px] bg-white sm:w-auto px-6 py-6 shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:px-8 sm:py-7">
+          <h3 class="font-serif text-2xl font-medium leading-8 text-ink">Add-On Services</h3>
+          <p class="text-base leading-[26px] text-ink/85"><a href="https://nuviewtreatment.com/blog/medication-assisted-treatment-pros-and-cons" target="_blank" rel="noopener" class="hover:text-brand">Medication-Assisted Treatment (MAT)</a>, <a href="https://nuviewtreatment.com/group-therapy/medication-management" target="_blank" rel="noopener" class="hover:text-brand">Medication Management</a>, Ketamine-Assisted Therapy, and <a href="https://nuviewtreatment.com/medical-services/psychiatry" target="_blank" rel="noopener" class="hover:text-brand">Psychiatry</a>.</p>
+        </div>
+        <div class="flex w-[85%] shrink-0 snap-start flex-col gap-3 rounded-[20px] bg-white sm:w-auto px-6 py-6 shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:px-8 sm:py-7">
+          <h3 class="font-serif text-2xl font-medium leading-8 text-ink">Case Management Services</h3>
+          <p class="text-base leading-[26px] text-ink/85"><a href="https://nuviewtreatment.com/case-management/housing-assistance" target="_blank" rel="noopener" class="hover:text-brand">Housing Assistance</a>, <a href="case-management/employment-assistance.html" class="hover:text-brand">Employment Assistance</a>, <a href="https://nuviewtreatment.com/case-management/financial-guidance" target="_blank" rel="noopener" class="hover:text-brand">Financial Guidance</a>, <a href="https://nuviewtreatment.com/case-management/legal-support" target="_blank" rel="noopener" class="hover:text-brand">Legal Support</a>, and <a href="https://nuviewtreatment.com/case-management/referrals" target="_blank" rel="noopener" class="hover:text-brand">Referrals</a>.</p>
+        </div>
+      </div>
+      <div class="flex gap-4 sm:hidden">
+        <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+        <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
+      </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA: GET STARTED WITH NUVIEW TODAY ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-6 rounded-2xl bg-white p-6 drop-shadow-[0_0_25px_rgba(0,0,0,0.05)] sm:p-10 xl:gap-8 xl:p-12">
+        <h2 class="h2 text-[#212321]">Get Started With <span class="italic">NuView Treatment Center</span> Today!</h2>
+        <p class="body-text">Our dedicated team is here for you and your loved ones on this journey toward recovery and beyond.</p>
+        <div class="btn-pair pt-2"><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a></div>
+      </div>
+    </section>
+
     <!-- ============ MEET THE TEAM (slider) ============ -->
-    <section class="wrap flex flex-col items-center gap-12 pt-16 lg:pt-24 xl:pt-[120px]" data-slider>
+    <section class="wrap flex flex-col items-center gap-12 pb-16 lg:pb-24 xl:pb-[120px]" data-slider>
       <div class="flex max-w-[1184px] flex-col items-center gap-6 text-center text-ink">
         <h2 class="h2">Meet the Team</h2>
         <p class="body-text">We have carefully selected the best of the best for your recovery. Our expert team brings training, experience, and understanding to your recovery. We believe in combining expertise with empathy to create a safe, non-judgmental setting for your healing.</p>
@@ -317,12 +489,40 @@
       <div class="no-scrollbar -my-10 w-full snap-x snap-mandatory overflow-x-auto py-10" data-track>
         <div class="flex gap-4">
           <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
-            <img src="assets/team-justin-cohen.jpg" alt="Justin Cohen, CADC II" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <img src="assets/team-justin-cohen.jpg" alt="Justin Cohen" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
             <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
             <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
-              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Justin Cohen, CADC II</h3>
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Justin Cohen</h3>
               <p class="text-[15px] leading-7 text-white/85">Executive Director</p>
             </div>
+            <a href="https://nuviewtreatment.com/our-staff/justin-cohen" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Justin Cohen, Executive Director"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-linda-whiteside.jpg" alt="Linda Whiteside" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Linda Whiteside</h3>
+              <p class="text-[15px] leading-7 text-white/85">Clinical Supervisor</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/linda-whiteside" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Linda Whiteside, Clinical Supervisor"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-carolina-najera.jpg" alt="Carolina Najera" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Carolina Najera</h3>
+              <p class="text-[15px] leading-7 text-white/85">Operations Manager</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/carolina-najera" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Carolina Najera, Operations Manager"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-alena-voss.jpg" alt="Alena Voss" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Alena Voss</h3>
+              <p class="text-[15px] leading-7 text-white/85">Lead Therapist</p>
+            </div>
+            <a href="our-staff/alena-voss.html" class="absolute inset-0 z-10" aria-label="Alena Voss, Lead Therapist"></a>
           </article>
           <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
             <img src="assets/team-daniel-lathrop.jpg" alt="Daniel Lathrop" class="absolute max-w-none object-cover" style="left:-5.56%;top:-11.11%;width:111.11%;height:111.11%" loading="lazy" />
@@ -331,6 +531,7 @@
               <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Daniel Lathrop</h3>
               <p class="text-[15px] leading-7 text-white/85">Director of Business Development and Admissions</p>
             </div>
+            <a href="https://nuviewtreatment.com/our-staff/daniel-lathrop" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Daniel Lathrop, Director of Business Development and Admissions"></a>
           </article>
           <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
             <img src="assets/team-ryan-peterson.jpg" alt="Dr. Ryan Peterson" class="absolute max-w-none object-cover" style="left:0;top:-60px;width:100%;height:calc(100% + 60px)" loading="lazy" />
@@ -339,6 +540,52 @@
               <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Dr. Ryan Peterson</h3>
               <p class="text-[15px] leading-7 text-white/85">Physician</p>
             </div>
+            <a href="https://nuviewtreatment.com/our-staff/dr-ryan-peterson" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Dr. Ryan Peterson, Physician"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-joseph-mwangi.jpg" alt="Joseph Mwangi, PMHNP-BC" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Joseph Mwangi, PMHNP-BC</h3>
+              <p class="text-[15px] leading-7 text-white/85">Psychiatric Practitioner</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/joseph-mwangi" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Joseph Mwangi, PMHNP-BC, Psychiatric Practitioner"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-julia-gache.jpg" alt="Julia Gache" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Julia Gache</h3>
+              <p class="text-[15px] leading-7 text-white/85">Primary Therapist</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/julia-gache" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Julia Gache, Primary Therapist"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-ross-williams.jpg" alt="Ross Williams" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Ross Williams</h3>
+              <p class="text-[15px] leading-7 text-white/85">Primary Therapist</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/ross-williams" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Ross Williams, Primary Therapist"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-antonio-hill.jpg" alt="Antonio Hill" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Antonio Hill</h3>
+              <p class="text-[15px] leading-7 text-white/85">Intake Coordinator</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/antonio-hill" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Antonio Hill, Intake Coordinator"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card>
+            <img src="assets/team-dakota-kreger.jpg" alt="Dakota Kreger" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-8 text-white sm:text-[26px]">Dakota Kreger</h3>
+              <p class="text-[15px] leading-7 text-white/85">Behavioral Health Technician</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/dakota-kreger" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Dakota Kreger, Behavioral Health Technician"></a>
           </article>
         </div>
       </div>
@@ -348,39 +595,10 @@
       </div>
     </section>
 
-    <!-- ============ ACCREDITATIONS ============ -->
-    <section class="mx-auto w-full max-w-[1440px] px-5 py-16 sm:px-8 lg:py-24 xl:px-12 xl:py-[120px]">
-      <div class="flex flex-col items-center gap-12 xl:px-[120px]">
-        <div class="flex w-full flex-col gap-6">
-          <h2 class="h2 text-center">NuView is <span class="italic">Fully Accredited and Trusted By</span></h2>
-          <img src="assets/line-accr.svg" alt="" class="h-px w-full" />
-        </div>
-        <!-- Accreditation slider: to add a logo, copy one data-slide block -->
-        <div class="w-full" data-logo-slider>
-          <div class="no-scrollbar flex w-full snap-x snap-mandatory overflow-x-auto scroll-smooth" data-track>
-            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[114px] overflow-hidden"><img src="assets/accr-1.png" alt="West Los Angeles Chamber of Commerce" class="absolute max-w-none" style="height:100%;left:-11.4%;top:-1.39%;width:126.32%" /></div></div>
-            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[144px] overflow-hidden"><img src="assets/accr-2.png" alt="LegitScript" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
-            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[119px] overflow-hidden"><img src="assets/accr-3.png" alt="BBB Accredited Business A+ Rating" class="absolute max-w-none" style="height:129.73%;left:-27.93%;top:-18.25%;width:156.52%" /></div></div>
-            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[66px] overflow-hidden"><img src="assets/accr-4.png" alt="National Association of Addiction Treatment Providers" class="absolute max-w-none" style="height:100%;left:-56.97%;top:-1.39%;width:218.18%" /></div></div>
-            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[52px] overflow-hidden"><img src="assets/accr-5.png" alt="The Joint Commission Gold Seal" class="absolute max-w-none" style="height:100%;left:-87.31%;top:-1.39%;width:276.92%" /></div></div>
-            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[46px] overflow-hidden"><img src="assets/accr-6.png" alt="California Department of Health Care Services" class="absolute max-w-none" style="height:100%;left:-106.52%;top:-1.39%;width:313.04%" /></div></div>
-            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><img src="assets/accr-7.webp" alt="SAMHSA - Substance Abuse and Mental Health Services Administration" class="h-12 w-auto max-w-[150px] object-contain" loading="lazy" /></div>
-          </div>
-        </div>
-        <div class="flex items-center justify-center gap-2" data-dots aria-label="Accreditation slides">
-          <img src="assets/dot-grey.svg" alt="" class="size-2" />
-          <span class="h-2 w-[72px] rounded-full bg-[#212321]"></span>
-          <img src="assets/dot-grey.svg" alt="" class="size-2" />
-        </div>
-        <p class="body-text max-w-[959px] text-center">We are a fully accredited treatment center in Los Angeles - which means you are working with a healthcare provider who meets U.S. rigorous standards, and your insurance is more likely to cover the full continuum of behavioral health treatment services with us.</p>
-      </div>
-    </section>
-
     <!-- ============ ADMISSIONS STEPS ============ -->
     <section class="wrap flex flex-col items-center gap-12 pb-16 lg:pb-24 xl:pb-[120px]">
       <div class="flex max-w-[1184px] flex-col items-center gap-6 text-center text-[#212321]">
         <h2 class="h2">How Can You <span class="italic">Get Started</span> With NuView?</h2>
-        <p class="body-text">Here is a quick overview of our admissions process, which we have made simple and effortless for you:</p>
       </div>
       <ol class="flex w-full flex-wrap justify-center gap-6 lg:gap-12">
         <li class="w-full drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] sm:w-[calc(50%-12px)] lg:w-[394px]">
@@ -388,7 +606,7 @@
             <div class="relative size-12 shrink-0"><img src="assets/step-phone.svg" alt="" class="absolute left-1 top-1 size-10" /></div>
             <div class="flex flex-col gap-4">
               <h3 class="font-serif text-2xl font-medium capitalize leading-8">Call Us</h3>
-              <p class="body-text text-[#262323]">Our admissions team is always here for you and eager to find a recovery path for you. Whether you have lingering questions on your mind or want to find the right level of care for your substance use or mental health struggles, your healing begins with a simple call to <a href="tel:3233077997" class="underline hover:text-brand">(323) 307-7997</a>.</p>
+              <p class="body-text text-[#262323]">Our admissions team is always here for you and eager to find a recovery path for you. Whether you have lingering questions on your mind or want to find the right level of care for your substance use or mental health struggles, your healing begins with a simple call to <a href="tel:3233077997" class="hover:text-brand">(323) 307-7997</a>.</p>
             </div>
             <span class="absolute right-6 top-3.5 text-right text-[72px] font-light leading-[88px] tracking-[-3.52px] text-brand opacity-20 sm:text-[88px]" aria-hidden="true">01</span>
           </div>
@@ -407,7 +625,7 @@
           <div class="relative flex h-full flex-col gap-12 overflow-hidden rounded-2xl bg-white p-6">
             <div class="relative size-12 shrink-0"><img src="assets/step-shield.svg" alt="" class="absolute left-1 top-1 size-10" /></div>
             <div class="flex flex-col gap-4">
-              <h3 class="font-serif text-2xl font-medium capitalize leading-8">Verify Insurance and Payment Options</h3>
+              <h3 class="font-serif text-2xl font-medium capitalize leading-8">Verify Your Insurance and Payment Options</h3>
               <p class="body-text text-[#262323]">Our insurance experts will verify your insurance for you and discuss other payment options to ease this journey for you.</p>
             </div>
             <span class="absolute right-6 top-3.5 text-right text-[72px] font-light leading-[88px] tracking-[-3.52px] text-brand opacity-20 sm:text-[88px]" aria-hidden="true">03</span>
@@ -428,7 +646,7 @@
             <div class="relative size-12 shrink-0"><img src="assets/step-sprout.svg" alt="" class="absolute left-1 top-1 size-10" /></div>
             <div class="flex flex-col gap-4">
               <h3 class="font-serif text-2xl font-medium capitalize leading-8">Begin Healing</h3>
-              <p class="body-text text-[#262323]">Our outpatient rehab options offer varying degrees of intensive care, structure, and flexibility. You can meet with your case managers, clinical team, and peers to begin healing.</p>
+              <p class="body-text text-[#262323]">Our outpatient behavioral health treatment options offer varying degrees of intensive care, structure, and flexibility. You can meet with your case managers, clinical team, and peers to begin healing.</p>
             </div>
             <span class="absolute right-6 top-3.5 text-right text-[72px] font-light leading-[88px] tracking-[-3.52px] text-brand opacity-20 sm:text-[88px]" aria-hidden="true">05</span>
           </div>
