@@ -65,7 +65,7 @@
     const lastAnniversary = addYears(start, years);
     const yearLength = (addYears(start, years + 1) - lastAnniversary) / DAY;
     const progress = ((today - lastAnniversary) / DAY / yearLength) * 100;
-    ring.style.strokeDashoffset = 100 - progress;
+    if (ring) ring.style.strokeDashoffset = 100 - progress; // pages with the compact results card have no ring
   });
 
   form.elements.start.addEventListener('input', () => form.elements.start.setCustomValidity(''));

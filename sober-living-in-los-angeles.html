@@ -246,8 +246,8 @@
       </article>
 
       <!-- Sidebar. Below lg its cards join the page flow: Contents moves above the article, the rest follow it. -->
-      <aside data-sticky-sidebar class="contents lg:sticky lg:top-[120px] lg:flex lg:flex-col lg:gap-6" aria-label="Article sidebar">
-        <details class="rounded-[20px] border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] group/toc order-first lg:order-none lg:shrink-0" open>
+      <aside data-sticky-sidebar class="contents lg:sticky lg:top-[120px] lg:flex lg:flex-col lg:gap-4" aria-label="Article sidebar">
+        <details class="rounded-[20px] border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] group/toc order-first lg:order-none lg:shrink-0">
           <summary class="flex cursor-pointer items-center justify-between gap-4 text-[18px] font-semibold leading-7">
             Contents
             <img src="assets/icon-chevron-down-24.svg" alt="" class="size-6 shrink-0 transition-transform group-open/toc:rotate-180" />
@@ -265,24 +265,24 @@
           </nav>
         </details>
 
-        <div class="rounded-[20px] border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] flex flex-col gap-4 lg:shrink-0">
+        <div class="rounded-[20px] border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] flex flex-col gap-4 lg:shrink-0 lg:gap-3 lg:p-5">
           <h2 class="text-[18px] font-semibold leading-7">Get Help Today!</h2>
-          <form class="flex flex-col gap-4" action="#" method="post">
-            <div class="grid gap-4 sm:grid-cols-2">
-              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">First name*</span><input type="text" name="first_name" required autocomplete="given-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
-              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Last name*</span><input type="text" name="last_name" required autocomplete="family-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+          <form class="flex flex-col gap-4 lg:gap-3" action="#" method="post">
+            <div class="grid gap-4 sm:grid-cols-2 lg:gap-3">
+              <label class="flex flex-col gap-2 lg:gap-1.5"><span class="text-base font-medium leading-6 lg:text-sm lg:leading-5">First name*</span><input type="text" name="first_name" required autocomplete="given-name" class="h-12 lg:h-11 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              <label class="flex flex-col gap-2 lg:gap-1.5"><span class="text-base font-medium leading-6 lg:text-sm lg:leading-5">Last name*</span><input type="text" name="last_name" required autocomplete="family-name" class="h-12 lg:h-11 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
             </div>
-            <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Email*</span><input type="email" name="email" required autocomplete="email" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
-            <div class="grid gap-4 sm:grid-cols-2">
-              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Phone number*</span><input type="tel" name="phone" required autocomplete="tel" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
-              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Date of birth:*</span><input type="date" name="dob" required autocomplete="bday" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            <label class="flex flex-col gap-2 lg:gap-1.5"><span class="text-base font-medium leading-6 lg:text-sm lg:leading-5">Email*</span><input type="email" name="email" required autocomplete="email" class="h-12 lg:h-11 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            <div class="grid gap-4 sm:grid-cols-2 lg:gap-3">
+              <label class="flex flex-col gap-2 lg:gap-1.5"><span class="text-base font-medium leading-6 lg:text-sm lg:leading-5">Phone number*</span><input type="tel" name="phone" required autocomplete="tel" class="h-12 lg:h-11 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              <label class="flex flex-col gap-2 lg:gap-1.5"><span class="text-base font-medium leading-6 lg:text-sm lg:leading-5">Date of birth:*</span><input type="date" name="dob" required autocomplete="bday" class="h-12 lg:h-11 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
             </div>
-            <div class="grid gap-4 sm:grid-cols-2">
-              <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Name of Insurance Provider*</span><input type="text" name="insurance_provider" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
-              <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Member ID/Policy Number*</span><input type="text" name="member_id" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+            <div class="grid gap-4 sm:grid-cols-2 lg:gap-3">
+              <label class="flex flex-col justify-between gap-2 lg:gap-1.5"><span class="text-base font-medium leading-6 lg:text-sm lg:leading-5">Name of Insurance Provider*</span><input type="text" name="insurance_provider" required class="h-12 lg:h-11 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              <label class="flex flex-col justify-between gap-2 lg:gap-1.5"><span class="text-base font-medium leading-6 lg:text-sm lg:leading-5">Member ID/Policy Number*</span><input type="text" name="member_id" required class="h-12 lg:h-11 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
             </div>
             <label class="flex flex-col gap-2">
-              <span class="text-base font-medium leading-6">I am inquiring for*</span>
+              <span class="text-base font-medium leading-6 lg:text-sm lg:leading-5">I am inquiring for*</span>
               <span class="relative">
                 <select name="inquiring_for" required class="w-full appearance-none rounded-xl border border-field bg-white py-2.5 pl-4 pr-10 text-sm leading-[21px] text-ink outline-none invalid:text-[rgba(33,35,33,0.45)] focus:border-brand focus:ring-2 focus:ring-brand/20">
                   <option value="" disabled selected>Select an option</option>
@@ -511,9 +511,16 @@
     (function () {
       var aside = document.querySelector('[data-sticky-sidebar]');
       if (!aside) return;
-      function fit() { aside.style.top = Math.min(120, window.innerHeight - aside.offsetHeight - 24) + 'px'; }
-      window.addEventListener('resize', fit);
-      window.addEventListener('load', fit);
+      var toc = aside.querySelector("details");
+      // Pinned 120px from the top, like the live article pages (Contents starts collapsed).
+      // If the sidebar is ever taller than the window (Contents opened on a short screen),
+      // it scrolls with the page until its bottom shows, then pins there.
+      function fit() {
+        aside.style.top = Math.min(120, window.innerHeight - aside.offsetHeight - 24) + "px";
+      }
+      window.addEventListener("resize", fit);
+      window.addEventListener("load", fit);
+      if (toc) toc.addEventListener("toggle", fit);
       fit();
     })();
   </script>

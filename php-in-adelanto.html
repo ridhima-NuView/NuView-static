@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Partial Hospitalization Program (PHP) in Adelanto, CA | NuView Treatment Center</title>
+  <meta name="description" content="Partial hospitalization programs for Adelanto residents at NuView Treatment Center: 6 hours a day, 5 days a week of structured care for substance use and co-occurring mental health conditions, covered by most private insurance." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#1c837a', dark: '#015049' },
+            ink: '#141515',
+            mint: '#f0fffe',
+            muted: '#7b7d7b',
+            field: '#e7e9ea',
+          },
+          fontFamily: {
+            serif: ['Baskervville', 'Georgia', 'serif'],
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          keyframes: {
+            marquee: { '0%': { transform: 'translateX(0)' }, '100%': { transform: 'translateX(-50%)' } },
+            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(10px)' } },
+          },
+          animation: {
+            marquee: 'marquee 30s linear infinite',
+            float: 'float 2.4s ease-in-out infinite',
+          },
+        },
+      },
+    };
+  </script>
+  <style type="text/tailwindcss">
+    @layer components {
+      .wrap { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-20; }
+      .h2 { @apply font-serif font-normal text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[54px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
+      .body-text { @apply text-base leading-[26px] sm:text-[18px] sm:leading-[28px]; }
+      .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-b-4 px-6 py-5 text-sm font-semibold uppercase leading-4 transition-colors sm:px-10; }
+      .btn-primary { @apply btn border-brand border-b-brand-dark bg-brand text-white hover:bg-[#17736b]; }
+      .btn-outline { @apply btn border-ink text-ink hover:bg-ink/5; }
+      .btn-white { @apply btn border-white border-b-ink bg-white text-ink drop-shadow-[0_4px_8px_rgba(0,0,0,0.1)] hover:bg-mint; }
+      .btn-outline-white { @apply btn border-white text-white hover:bg-white/10; }
+      .btn-pair { @apply grid w-full grid-cols-1 gap-4 sm:flex sm:w-auto sm:flex-wrap sm:gap-5; } /* mobile: equal full-width stack; sm+: Figma widths */
+      .pill { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand/10 py-1.5 pl-3 pr-3.5 text-[13px] font-medium uppercase leading-5 tracking-[1.3px] text-brand; }
+      .arrow-btn { @apply flex size-11 shrink-0 items-center justify-center rounded-full transition disabled:opacity-40 max-sm:[&>img]:size-5 sm:size-14; } /* smaller on mobile */
+      .arrow-prev { @apply arrow-btn border border-brand/35 bg-white hover:bg-mint; }
+      .arrow-next { @apply arrow-btn bg-brand hover:bg-[#17736b]; }
+    }
+  </style>
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+
+<body class="bg-mint font-sans text-ink antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header class="group/header sticky top-0 z-50">
+    <div class="mx-auto max-w-[1440px] px-4 py-3 sm:px-8 sm:py-4 xl:px-12">
+      <div class="flex items-center justify-between gap-4 rounded-[20px] bg-white/70 p-2 backdrop-blur-md">
+        <a href="index.html" class="shrink-0 pl-1">
+          <img src="assets/nuview-logo.svg" alt="NuView Treatment Center" width="192" height="47" class="h-9 w-auto sm:h-[46.75px]" />
+        </a>
+
+        <nav class="hidden items-center gap-4 xl:flex min-[1400px]:gap-6" aria-label="Main">
+          <a href="about-us.html" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+          <a href="#" class="flex items-center gap-2 whitespace-nowrap text-base font-medium leading-6 text-[#212321] hover:text-brand">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4" /></a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="tel:3233077997" class="btn-primary !px-5 !py-4 sm:!px-10 sm:!py-5" aria-label="Call (323) 307-7997">
+            <img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />
+          </a>
+          <label class="flex size-12 cursor-pointer items-center justify-center rounded-xl text-ink hover:bg-ink/5 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 xl:hidden">
+          <input id="menu-toggle" type="checkbox" class="sr-only" aria-controls="mobile-menu" aria-label="Menu" />
+            <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </label>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="mt-2 hidden rounded-[20px] bg-white p-3 shadow-[0_0_50px_rgba(0,0,0,0.08)] max-xl:group-has-[#menu-toggle:checked]/header:block" aria-label="Mobile">
+        <a href="about-us.html" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+        <a href="#" class="flex items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4 -rotate-90" /></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative isolate overflow-x-clip bg-mint">
+
+    <!-- ============ HERO (split: text left, photo right) ============ -->
+    <section class="relative overflow-hidden">
+      <!-- Photo + overlays, placed as in Figma (1440 frame: photo from x 308.5 to 1559.5, mirrored).
+           Hidden on mobile; from sm to lg a mint wash keeps the text readable, like the homepage hero. -->
+      <div class="pointer-events-none absolute inset-0 hidden sm:block" aria-hidden="true">
+        <img src="assets/php-adelanto-hero.jpg" alt="" class="absolute left-[21.42%] top-[-6px] h-[calc(100%+6px)] w-[86.88%] max-w-none -scale-x-100 object-cover object-center" fetchpriority="high" />
+        <!-- Overlay – Left Edge -->
+        <div class="absolute inset-y-0 right-[52.43%] hidden w-[22.22%] bg-gradient-to-r from-mint to-mint/0 lg:block"></div>
+        <!-- Overlay – Radial (same as homepage) -->
+        <div class="hero-radial absolute inset-x-0 bottom-0 top-[-15px] hidden lg:block"></div>
+        <div class="absolute inset-0 bg-mint/80 lg:hidden"></div>
+        <!-- Overlay – Bottom Fade (same as homepage) -->
+        <div class="absolute inset-x-0 bottom-0 h-[261px] bg-[linear-gradient(180deg,rgba(240,255,254,0)_0%,rgba(240,255,254,0.25)_30%,rgba(240,255,254,0.7)_60%,#f0fffe_100%)]"></div>
+      </div>
+
+      <div class="wrap relative flex flex-col items-start gap-6 py-[60px] sm:py-20 lg:min-h-[786px] lg:pb-20 lg:pt-[112px]">
+        <h1 class="max-w-[813px] font-serif text-[40px] font-normal leading-[52px] text-ink sm:text-[52px] sm:leading-[66px] lg:max-w-[560px] xl:max-w-[813px] xl:text-[60px] xl:leading-[76px]"><span class="italic">Partial Hospitalization Programs</span> in Adelanto with Personalized Care</h1>
+        <p class="body-text max-w-[682px] text-ink/85 lg:max-w-[540px] xl:max-w-[682px]">In Adelanto, Partial Hospitalization Programs can provide intensive support without inpatient admission. Daytime treatment often includes therapeutic structure and tools to support daily functioning.</p>
+        <div class="btn-pair sm:items-center sm:gap-4">
+          <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a>
+          <a href="#verify-insurance" class="btn-outline"><img src="assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a>
+        </div>
+        <p class="rounded-lg bg-ink/[0.06] px-3.5 py-2 text-[13px] leading-5 text-ink/80">Clinically reviewed by <a href="https://nuviewtreatment.com/our-staff/linda-whiteside" target="_blank" rel="noopener" class="font-semibold text-brand hover:underline">Linda Whiteside, MA, LPCC</a> | Updated <time datetime="2026-05-28">May 28, 2026</time></p>
+        <!-- Trust badges: auto-scrolling strip (two identical sets for a seamless loop) -->
+        <div class="h-12 w-full max-w-[640px] [-webkit-mask-image:linear-gradient(90deg,#000_80%,transparent)] [mask-image:linear-gradient(90deg,#000_80%,transparent)] overflow-hidden rounded-lg bg-gradient-to-r from-white/55 via-white/55 via-[62%] to-white/0">
+          <ul class="flex h-full w-max animate-marquee items-center pl-[18px] text-[15px] leading-[22px] hover:[animation-play-state:paused]" aria-label="Accreditations">
+                <li class="flex shrink-0 items-center gap-3.5 pr-3.5">
+                  <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="font-semibold text-ink/85 hover:text-brand">DHCS-Certified</a>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                  <span class="flex items-center gap-2"><img src="assets/badge-jc-icon.png" alt="" class="size-7 rounded-full object-contain" /><a href="https://www.jointcommission.org/en-us/about-us/recognizing-excellence/find-accredited-organizations/677132" target="_blank" rel="noopener" class="font-semibold text-ink/85 hover:text-brand">Joint Commission accredited</a></span>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                  <span class="flex items-center gap-2"><img src="assets/badge-ls-icon.png" alt="" class="size-7 rounded-full object-contain" /><a href="https://www.legitscript.com/websites/?checker_keywords=nuviewtreatment.com" target="_blank" rel="noopener" class="font-semibold text-ink/85 hover:text-brand">LegitScript approved</a></span>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                </li>
+                <li class="flex shrink-0 items-center gap-3.5 pr-3.5" aria-hidden="true">
+                  <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" tabindex="-1" class="font-semibold text-ink/85 hover:text-brand">DHCS-Certified</a>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                  <span class="flex items-center gap-2"><img src="assets/badge-jc-icon.png" alt="" class="size-7 rounded-full object-contain" /><a href="https://www.jointcommission.org/en-us/about-us/recognizing-excellence/find-accredited-organizations/677132" target="_blank" rel="noopener" tabindex="-1" class="font-semibold text-ink/85 hover:text-brand">Joint Commission accredited</a></span>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                  <span class="flex items-center gap-2"><img src="assets/badge-ls-icon.png" alt="" class="size-7 rounded-full object-contain" /><a href="https://www.legitscript.com/websites/?checker_keywords=nuviewtreatment.com" target="_blank" rel="noopener" tabindex="-1" class="font-semibold text-ink/85 hover:text-brand">LegitScript approved</a></span>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INTRO (mint card) ============ -->
+    <section class="wrap">
+      <div class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-6 py-10 text-center text-base leading-[1.65] text-[#212321]/85 sm:px-12 sm:py-14 xl:px-20 xl:py-[72px]">
+        <p>What lies on the other side of substance use and mental health struggles can feel scary in itself - the fear is genuine. Previously, seeking the care you need and deserve for these behavioral health concerns meant disrupting your life and disconnecting with your family. However, with advancing science, there are growing options.</p>
+        <p><a href="treatment-programs/partial-hospitalization-program.html" class="font-semibold text-[#1c786b] hover:text-brand-dark">Partial hospitalization programs (PHPs)</a> in Adelanto are the highest level of outpatient care you can receive for substance use and mental health challenges. You receive care and structure for 6 hours per day for 5 days per week, after which you can go back home or to a sober living.</p>
+      </div>
+    </section>
+
+    <!-- ============ NEED SOMEONE TO TALK TO (two outlined cards) ============ -->
+    <section class="wrap flex flex-col items-center gap-8 py-16 lg:py-24 xl:py-[120px] lg:gap-10">
+      <h2 class="h2 text-center text-[#212321]"><span class="italic">Need Someone</span> To Talk To?</h2>
+      <p class="body-text text-center text-[#141515]">No matter what you are going through, we are here for you. Reach out today.</p>
+      <div class="mt-2 grid w-full gap-4 md:grid-cols-2 lg:mt-2 lg:gap-6">
+        <a href="tel:3233077997" class="flex items-center gap-5 rounded-[20px] border border-brand bg-white px-6 py-7 transition-shadow hover:shadow-[0_0_25px_rgba(0,0,0,0.08)] sm:gap-6 sm:px-8 sm:py-9"><span class="relative block size-16 shrink-0"><img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" /><span class="absolute left-0 top-0 size-[52px] overflow-hidden"><span class="absolute" style="inset:20.83% 10.42%"><span class="absolute" style="inset:-2.68% -1.97%"><img src="assets/ins-who-member.svg" alt="" class="block size-full max-w-none" /></span></span></span></span><span class="font-serif text-[22px] leading-[1.25] text-[#212321] sm:text-[26px]">I’m seeking treatment for myself</span></a>
+        <a href="tel:3233077997" class="flex items-center gap-5 rounded-[20px] border border-brand bg-white px-6 py-7 transition-shadow hover:shadow-[0_0_25px_rgba(0,0,0,0.08)] sm:gap-6 sm:px-8 sm:py-9"><span class="relative block size-16 shrink-0"><img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" /><span class="absolute left-0 top-0 size-[52px] overflow-hidden"><span class="absolute" style="inset:12.08% 15.83% 14.58% 10.42%"><span class="absolute" style="inset:-2.13% -2.12%"><img src="assets/tp-family.svg" alt="" class="block size-full max-w-none" /></span></span></span></span><span class="font-serif text-[22px] leading-[1.25] text-[#212321] sm:text-[26px]">I’m seeking information for my family member/friend</span></a>
+      </div>
+    </section>
+
+    <!-- ============ SUBSTANCE USE AND MENTAL HEALTH TRENDS (white band, stat cards) ============ -->
+    <section class="bg-white py-16 lg:py-24 xl:py-[120px]">
+      <div class="wrap flex flex-col items-center gap-10 lg:gap-12">
+        <h2 class="h2 max-w-[1100px] text-center text-[#212321] xl:tracking-[-0.96px]">Substance Use and Mental Health Trends in <span class="italic">Adelanto and Surrounding Regions</span></h2>
+        <div class="grid w-full gap-4 md:grid-cols-2 lg:gap-6">
+          <div class="flex flex-col items-center gap-5 rounded-2xl border border-brand bg-mint px-6 py-8 text-center sm:px-8 sm:py-10">
+            <a href="https://www.chcf.org/resource/substance-use-in-california-almanac/" target="_blank" rel="noopener" class="text-[28px] leading-[1.2] text-brand underline hover:text-brand-dark sm:text-[32px]">5.6 million (17%)</a>
+            <p class="body-text text-[#141515]">Californians reported struggling with a substance use disorder between 2022 and 2023.</p>
+          </div>
+          <div class="flex flex-col items-center gap-5 rounded-2xl border border-brand bg-mint px-6 py-8 text-center sm:px-8 sm:py-10">
+            <a href="https://www.nami.org/wp-content/uploads/2025/05/California-GRPA-Data-Sheet-8.5-x-11-wide.pdf" target="_blank" rel="noopener" class="text-[28px] leading-[1.2] text-brand underline hover:text-brand-dark sm:text-[32px]">1.6 million</a>
+            <p class="body-text text-[#141515]">also reported living with a mental health disorder.</p>
+          </div>
+        </div>
+        <div class="body-text flex flex-col gap-2 text-center text-[#141515]">
+          <p>In San Bernardino County and Adelanto, you see the same trends repeating, as a heavily digitized world has increased stress, isolation, and easy access to substances.</p>
+          <p>Substance use or mental health patterns do not develop suddenly - which can become easy to overlook. Becoming sensitive to these patterns can increase your awareness levels and allow you to seek treatment early for the best outcomes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT IS A PARTIAL HOSPITALIZATION PROGRAM (teal checklist) ============ -->
+    <section class="wrap py-16 lg:py-24 xl:py-[120px]">
+      <div class="flex flex-col items-center gap-8 rounded-[32px] bg-brand px-5 py-10 text-center sm:p-12 xl:p-16">
+        <h2 class="h2 text-white">What Is a <span class="italic">Partial Hospitalization Program?</span></h2>
+        <div class="flex flex-col text-base leading-7 text-white/90 sm:text-[18px]">
+          <p>A partial hospitalization program, or PHP, is an intensive outpatient treatment program for substance use disorders and mental health struggles.</p>
+          <p>It runs for 6 hours per day from Monday to Friday. You receive:</p>
+        </div>
+        <ul class="grid w-full gap-4 text-left sm:grid-cols-2">
+          <li class="flex items-start gap-3.5 rounded-2xl bg-white/10 px-5 py-[18px] text-base leading-7 text-white/95 sm:text-[18px]"><img src="assets/dd-check.svg" alt="" class="mt-0.5 size-6 shrink-0" />Individual and group therapy</li>
+          <li class="flex items-start gap-3.5 rounded-2xl bg-white/10 px-5 py-[18px] text-base leading-7 text-white/95 sm:text-[18px]"><img src="assets/dd-check.svg" alt="" class="mt-0.5 size-6 shrink-0" />Medication management (when required)</li>
+          <li class="flex items-start gap-3.5 rounded-2xl bg-white/10 px-5 py-[18px] text-base leading-7 text-white/95 sm:text-[18px]"><img src="assets/dd-check.svg" alt="" class="mt-0.5 size-6 shrink-0" />Coping and life skills development</li>
+          <li class="flex items-start gap-3.5 rounded-2xl bg-white/10 px-5 py-[18px] text-base leading-7 text-white/95 sm:text-[18px]"><img src="assets/dd-check.svg" alt="" class="mt-0.5 size-6 shrink-0" />Holistic healing practices, such as nutrition, exercise, creative expression, meditation, and mindfulness</li>
+          <li class="flex items-start gap-3.5 rounded-2xl bg-white/10 px-5 py-[18px] text-base leading-7 text-white/95 sm:text-[18px]"><img src="assets/dd-check.svg" alt="" class="mt-0.5 size-6 shrink-0" />Couples and family therapy (when required)</li>
+          <li class="flex items-start gap-3.5 rounded-2xl bg-white/10 px-5 py-[18px] text-base leading-7 text-white/95 sm:text-[18px]"><img src="assets/dd-check.svg" alt="" class="mt-0.5 size-6 shrink-0" />Aftercare planning, such as relapse prevention, ongoing therapy, and peer support</li>
+        </ul>
+        <p class="text-base leading-7 text-white/90 sm:text-[18px]">Once you attend the scheduled sessions for the day, you can return home.</p>
+      </div>
+    </section>
+
+    <!-- ============ SIGNS PHP MAY BE THE RIGHT LEVEL OF SUPPORT (split card: mint text + numbered list) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col overflow-hidden rounded-[32px] border border-brand/[0.12] bg-white lg:flex-row">
+        <div class="flex flex-col gap-5 bg-[#e6f9f7] px-6 py-10 sm:px-12 sm:py-14 lg:w-[41%] lg:shrink-0">
+          <h2 class="h2 text-[#212321]">Signs PHP May Be the <span class="italic">Right Level of Support</span></h2>
+          <div class="flex flex-col gap-3.5 text-base leading-7 text-[#212321]/85 sm:text-[18px]">
+            <p>If you’re in Adelanto and unsure what kind of help you need, a partial hospitalization program may make sense if:</p>
+            <p>If you’re recognizing yourself in any of this, it may be worth talking it through with someone who understands.</p>
+            <p>You don’t have to commit to anything, just get clarity on what your options could look like.</p>
+          </div>
+        </div>
+        <ol class="flex flex-1 flex-col justify-center divide-y divide-brand/[0.12] p-6 sm:p-10">
+          <li class="flex items-start gap-3 py-[18px] sm:items-center sm:gap-4"><span class="w-9 shrink-0 text-2xl leading-7 text-brand sm:w-10 sm:text-[28px] sm:leading-[27px]">01</span><p class="flex-1 text-base leading-7 text-[#212321] sm:text-[18px]">You’re trying to keep things together day-to-day, but it’s starting to feel harder than it used to</p></li>
+          <li class="flex items-start gap-3 py-[18px] sm:items-center sm:gap-4"><span class="w-9 shrink-0 text-2xl leading-7 text-brand sm:w-10 sm:text-[28px] sm:leading-[27px]">02</span><p class="flex-1 text-base leading-7 text-[#212321] sm:text-[18px]">You’re already getting some support, but it doesn’t feel like enough to create real change</p></li>
+          <li class="flex items-start gap-3 py-[18px] sm:items-center sm:gap-4"><span class="w-9 shrink-0 text-2xl leading-7 text-brand sm:w-10 sm:text-[28px] sm:leading-[27px]">03</span><p class="flex-1 text-base leading-7 text-[#212321] sm:text-[18px]">You’ve tried to manage things on your own, but the same patterns keep coming back</p></li>
+          <li class="flex items-start gap-3 py-[18px] sm:items-center sm:gap-4"><span class="w-9 shrink-0 text-2xl leading-7 text-brand sm:w-10 sm:text-[28px] sm:leading-[27px]">04</span><p class="flex-1 text-base leading-7 text-[#212321] sm:text-[18px]">You’re functioning in work, school, or relationships, but it doesn’t feel stable</p></li>
+          <li class="flex items-start gap-3 py-[18px] sm:items-center sm:gap-4"><span class="w-9 shrink-0 text-2xl leading-7 text-brand sm:w-10 sm:text-[28px] sm:leading-[27px]">05</span><p class="flex-1 text-base leading-7 text-[#212321] sm:text-[18px]">You don’t need 24/7 supervision, but you know you need more consistent structure</p></li>
+          <li class="flex items-start gap-3 py-[18px] sm:items-center sm:gap-4"><span class="w-9 shrink-0 text-2xl leading-7 text-brand sm:w-10 sm:text-[28px] sm:leading-[27px]">06</span><p class="flex-1 text-base leading-7 text-[#212321] sm:text-[18px]">You feel like you’re close to slipping back into old patterns, even if things seem “okay” on the surface</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHAT DOES NUVIEW’S PHP LOOK LIKE (numbered mint tiles) ============ -->
+    <section class="wrap flex flex-col items-center gap-8 pb-16 lg:pb-24 xl:pb-[120px] lg:gap-10">
+      <h2 class="h2 text-center text-[#212321]">What Does <span class="italic">NuView’s PHP Look Like?</span></h2>
+      <p class="body-text max-w-[1000px] text-center text-[#212321]/90">At NuView Treatment Center, our partial hospitalization program provides a high level of structure and support for substance use and mental health. For individuals coming from Adelanto and surrounding areas, your day-to-day PHP experience may look something like this:</p>
+      <ol class="grid w-full gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
+        <li class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-7 py-8 lg:min-h-[180px]"><span class="font-serif text-[40px] leading-[44px] text-brand sm:text-[48px]">01</span><p class="text-base leading-7 text-[#212321]/90 sm:text-[18px]">Morning check-in</p></li>
+        <li class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-7 py-8 lg:min-h-[180px]"><span class="font-serif text-[40px] leading-[44px] text-brand sm:text-[48px]">02</span><p class="text-base leading-7 text-[#212321]/90 sm:text-[18px]">Individual and group therapy sessions</p></li>
+        <li class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-7 py-8 lg:min-h-[180px]"><span class="font-serif text-[40px] leading-[44px] text-brand sm:text-[48px]">03</span><p class="text-base leading-7 text-[#212321]/90 sm:text-[18px]">Psychiatric consultations for medication management (if required)</p></li>
+        <li class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-7 py-8 lg:min-h-[180px]"><span class="font-serif text-[40px] leading-[44px] text-brand sm:text-[48px]">04</span><p class="text-base leading-7 text-[#212321]/90 sm:text-[18px]">Skills development</p></li>
+        <li class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-7 py-8 lg:min-h-[180px]"><span class="font-serif text-[40px] leading-[44px] text-brand sm:text-[48px]">05</span><p class="text-base leading-7 text-[#212321]/90 sm:text-[18px]">Holistic practices</p></li>
+        <li class="flex flex-col gap-4 rounded-3xl bg-[#e6f9f7] px-7 py-8 lg:min-h-[180px]"><span class="font-serif text-[40px] leading-[44px] text-brand sm:text-[48px]">06</span><p class="text-base leading-7 text-[#212321]/90 sm:text-[18px]">Evening check-in and planning for the next day</p></li>
+      </ol>
+      <p class="body-text max-w-[1000px] text-center text-[#212321]/90">When no two persons are the same, their recovery cannot follow a one-size-fits-all approach either. Therefore, NuView’s PHPs are personalized to meet you where you are - your recovery planning can look different from others, as it is unique to you.</p>
+    </section>
+
+    <!-- ============ QUICK CHECK-IN (outlined white banner) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-8 rounded-[28px] border-[1.5px] border-brand bg-white px-6 py-10 sm:px-12 sm:py-12 lg:flex-row lg:items-center lg:gap-14 xl:px-14">
+        <div class="flex flex-1 flex-col gap-3.5 text-[#212321]">
+          <h2 class="h2">Is the Partial Hospitalization Program Right for You? <span class="italic">Quick Check-In</span></h2>
+          <p class="text-base font-medium leading-7 sm:text-[18px]">Taking a moment to check in with yourself can make a world of difference.</p>
+          <p class="text-base leading-7 text-[#212321]/85 sm:text-[18px]">This quick check-in allows you to reflect on your feelings lately. By answering these questions, you will gain clarity on where you are now and the right level of care you might need moving forward. There is no right or wrong answer, just be honest with yourself.</p>
+        </div>
+        <div class="btn-pair shrink-0"><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Take the Test</a></div>
+      </div>
+    </section>
+
+    <!-- ============ HOW DO SUBSTANCE USE PATTERNS DEVELOP (image left, text right) ============ -->
+    <section class="wrap flex flex-col gap-10 lg:flex-row lg:items-center lg:gap-16 xl:gap-[72px]">
+      <img src="assets/php-adelanto-patterns.jpg" alt="Couple celebrating together at home" class="aspect-[560/460] w-full rounded-3xl object-cover lg:w-[44%] lg:shrink-0" loading="lazy" />
+      <div class="flex flex-1 flex-col gap-6 lg:gap-7">
+        <h2 class="h2 text-[#212321]">How Do <span class="italic">Substance Use Patterns</span> Develop?</h2>
+        <div class="flex flex-col gap-4 text-base leading-7 text-[#212321]/90 sm:text-[18px]">
+          <p><a href="substance-use-disorder.html" class="text-[#1c786b] underline hover:text-brand-dark">Substance use disorder (or addiction)</a> is a condition characterized by an inability to control your substance use, such as alcohol, cannabis, opioids, stimulants, or prescription medication misuse.</p>
+          <p>Problematic substance use patterns do not develop overnight. They are subtle - like one drink after a long day - only for the occasional use to become frequent and harder to control.</p>
+          <p>Some evident patterns of misuse can be:</p>
+          <ul class="flex list-disc flex-col gap-2 pl-6 marker:text-brand">
+            <li>Persistent cravings and urges</li>
+            <li>Using more frequently and heavily than intended</li>
+            <li>Difficulty cutting back</li>
+            <li>Ongoing use despite serious physical and mental health consequences</li>
+            <li>Prioritizing substance use over education, job, and relationships</li>
+            <li>Increased tolerance and withdrawal symptoms</li>
+          </ul>
+          <p>If these patterns appear familiar, NuView’s partial hospitalization program in Los Angeles can provide the highly structured level of care you need to overcome these patterns and lay the foundation for a healthier life you are willing to embrace.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TREATING SUBSTANCE USE AND CO-OCCURRING MENTAL HEALTH CONDITIONS (chips) ============ -->
+    <section class="wrap flex flex-col items-center gap-10 py-16 lg:py-24 xl:py-[120px] lg:gap-12">
+      <div class="flex flex-col items-center gap-6 text-center text-[#212321]">
+        <h2 class="h2 max-w-[1100px] xl:tracking-[-0.96px]">Treating Substance Use and Co-Occurring Mental Health Conditions in <span class="italic">Adelanto</span></h2>
+        <p class="body-text">When substance use co-occurs with mental health conditions, it is known as a dual diagnosis. <a href="dual-diagnosis-treatment.html" class="text-[#1c786b] underline hover:text-brand-dark">Dual diagnosis</a> is more common than we realize, with some studies reporting that <a href="https://www.sciencedirect.com/science/article/abs/pii/S0165178122003158" target="_blank" rel="noopener" class="text-[#1c786b] underline hover:text-brand-dark">36.5%</a> of those with a substance use disorder (or addiction) also struggle with a psychiatric condition, such as:</p>
+      </div>
+      <ul class="grid w-full gap-2.5 sm:flex sm:w-auto sm:flex-wrap sm:justify-center sm:gap-3">
+        <li class="flex items-start gap-3 rounded-xl border border-brand/35 bg-[#e6f9f7] px-4 py-3.5 text-[15px] font-medium leading-6 text-[#141515] sm:items-center sm:gap-2.5 sm:rounded-full sm:py-3 sm:pl-5 sm:pr-6 sm:text-base"><span class="mt-2 size-2 shrink-0 rounded-full bg-brand sm:mt-0" aria-hidden="true"></span>Anxiety disorders</li>
+        <li class="flex items-start gap-3 rounded-xl border border-brand/35 bg-[#e6f9f7] px-4 py-3.5 text-[15px] font-medium leading-6 text-[#141515] sm:items-center sm:gap-2.5 sm:rounded-full sm:py-3 sm:pl-5 sm:pr-6 sm:text-base"><span class="mt-2 size-2 shrink-0 rounded-full bg-brand sm:mt-0" aria-hidden="true"></span>Major depressive disorder (depression)</li>
+        <li class="flex items-start gap-3 rounded-xl border border-brand/35 bg-[#e6f9f7] px-4 py-3.5 text-[15px] font-medium leading-6 text-[#141515] sm:items-center sm:gap-2.5 sm:rounded-full sm:py-3 sm:pl-5 sm:pr-6 sm:text-base"><span class="mt-2 size-2 shrink-0 rounded-full bg-brand sm:mt-0" aria-hidden="true"></span>Bipolar disorders</li>
+        <li class="flex items-start gap-3 rounded-xl border border-brand/35 bg-[#e6f9f7] px-4 py-3.5 text-[15px] font-medium leading-6 text-[#141515] sm:items-center sm:gap-2.5 sm:rounded-full sm:py-3 sm:pl-5 sm:pr-6 sm:text-base"><span class="mt-2 size-2 shrink-0 rounded-full bg-brand sm:mt-0" aria-hidden="true"></span>Post-traumatic stress disorder (PTSD)</li>
+        <li class="flex items-start gap-3 rounded-xl border border-brand/35 bg-[#e6f9f7] px-4 py-3.5 text-[15px] font-medium leading-6 text-[#141515] sm:items-center sm:gap-2.5 sm:rounded-full sm:py-3 sm:pl-5 sm:pr-6 sm:text-base"><span class="mt-2 size-2 shrink-0 rounded-full bg-brand sm:mt-0" aria-hidden="true"></span>Stress-related disorders</li>
+        <li class="flex items-start gap-3 rounded-xl border border-brand/35 bg-[#e6f9f7] px-4 py-3.5 text-[15px] font-medium leading-6 text-[#141515] sm:items-center sm:gap-2.5 sm:rounded-full sm:py-3 sm:pl-5 sm:pr-6 sm:text-base"><span class="mt-2 size-2 shrink-0 rounded-full bg-brand sm:mt-0" aria-hidden="true"></span>Obsessive-compulsive disorder (OCD)</li>
+        <li class="flex items-start gap-3 rounded-xl border border-brand/35 bg-[#e6f9f7] px-4 py-3.5 text-[15px] font-medium leading-6 text-[#141515] sm:items-center sm:gap-2.5 sm:rounded-full sm:py-3 sm:pl-5 sm:pr-6 sm:text-base"><span class="mt-2 size-2 shrink-0 rounded-full bg-brand sm:mt-0" aria-hidden="true"></span>Personality disorders</li>
+        <li class="flex items-start gap-3 rounded-xl border border-brand/35 bg-[#e6f9f7] px-4 py-3.5 text-[15px] font-medium leading-6 text-[#141515] sm:items-center sm:gap-2.5 sm:rounded-full sm:py-3 sm:pl-5 sm:pr-6 sm:text-base"><span class="mt-2 size-2 shrink-0 rounded-full bg-brand sm:mt-0" aria-hidden="true"></span>Schizophrenia</li>
+      </ul>
+      <div class="body-text flex max-w-[1232px] flex-col gap-7 text-center text-[#212321]/90">
+        <p>NuView’s partial hospitalization programs are designed to be condition-specific and personalized to meet you where you are so that you receive the care you need for a lasting recovery.</p>
+        <p>For dual diagnosis, PHPs typically use motivational interviewing, cognitive behavioral therapy, dialectical behavior therapy, contingency management, medication management, and peer support for a lasting recovery.</p>
+        <p>Behavioral therapies can be used to treat both, while medications can be used to offer relief from one or both conditions and prevent relapse.</p>
+        <p>Many come to sobriety by way of treating mental health conditions, and later adopt it as a lifestyle. But when both of these conditions are addressed together, it lays the foundation for a well-rounded recovery and reduces the likelihood of returning to unhealthy patterns.</p>
+      </div>
+    </section>
+
+    <!-- ============ WHAT MAKES NUVIEW DIFFERENT (teal split card) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-8 rounded-3xl bg-brand px-6 py-10 sm:p-12 lg:flex-row lg:gap-16 xl:p-14">
+        <h2 class="font-serif text-[32px] leading-[1.2] text-white sm:text-[40px] lg:w-[360px] lg:shrink-0 xl:w-[440px] xl:text-[48px]">What Makes NuView Different for <span class="italic">Partial Hospitalization Programs?</span></h2>
+        <div class="flex flex-1 flex-col gap-3.5 text-base leading-[1.65] text-white/90">
+          <p>At the NuView Treatment Center in Los Angeles, our partial hospitalization programs are designed to go beyond treating the outward symptoms. We treat the whole person - mind, body, and spirit - by combining therapy, medication, holistic healing practices, skills development, and aftercare so that you receive meaningful care while staying engaged in your daily life.</p>
+          <p>Our PHP is both structured and flexible - offering the best of both worlds for an active, intentional recovery.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPLORING PHPS BEYOND YOUR IMMEDIATE AREA (split text: heading left, body right) ============ -->
+    <section class="wrap flex flex-col gap-6 pb-16 lg:pb-24 xl:pb-[120px] lg:flex-row lg:items-center lg:gap-16">
+      <h2 class="font-serif text-[32px] leading-[1.2] text-[#212321] sm:text-[40px] lg:w-[360px] lg:shrink-0 xl:w-[440px] xl:text-[48px]">Exploring Partial Hospitalization Programs <span class="italic">Beyond Your Immediate Area</span></h2>
+      <div class="flex flex-1 flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[18px]">
+        <p>Partial hospitalization programs run for 6 hours per day, after which you can go home. Because of this, many are open to exploring PHPs outside their immediate area for several reasons, such as:</p>
+        <ul class="flex list-disc flex-col gap-2 pl-6 marker:text-brand">
+          <li>It takes you away from your familiar triggers and stressors</li>
+          <li>Provides a greater sense of privacy</li>
+          <li>Offers an environment where you can slow down, reset, and relax for a focused recovery</li>
+        </ul>
+        <p>If you are willing to commute or relocate, Los Angeles can become the perfect backdrop for your recovery, as it provides evidence-based, trusted PHPs and connects you with a strong recovery community for a lasting recovery.</p>
+      </div>
+    </section>
+
+    <!-- ============ CTA: SPEAK WITH EXPERTS (white band, mint card) ============ -->
+    <section class="bg-white py-16 lg:py-24 xl:py-[120px]">
+      <div class="wrap">
+        <div class="flex flex-col items-center gap-10 rounded-2xl border border-brand bg-mint px-6 py-10 text-center shadow-[0_0_25px_rgba(0,0,0,0.05)] sm:p-12 xl:gap-12">
+          <div class="flex max-w-[1184px] flex-col items-center gap-6 text-[#212321]">
+            <h2 class="font-serif text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[48px] xl:text-[48px] xl:leading-[54px] xl:tracking-[-0.96px]">Speak With Experts Who Understand You, <span class="italic">Confidentially</span></h2>
+            <p class="body-text">If you are unsure about relocating or staying closer to home, connect with our experts who can offer more clarity - without any pressure to commit. This is just a conversation that can be the beginning of something positive.</p>
+          </div>
+          <div class="btn-pair sm:justify-center"><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Call (323) 307-7997</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT TO EXPECT WITH OUTPATIENT TREATMENT PROGRAMS (heading left, numbered steps right) ============ -->
+    <section class="wrap flex flex-col gap-10 py-16 lg:py-24 xl:py-[120px] lg:flex-row lg:gap-16">
+      <h2 class="font-serif text-[32px] leading-[1.2] text-[#212321] sm:text-[40px] lg:w-[360px] lg:shrink-0 xl:w-[440px] xl:text-[48px]">What to Expect With <span class="italic">Outpatient Treatment Programs?</span></h2>
+      <ol class="flex flex-1 flex-col gap-8 lg:gap-10">
+        <li class="flex items-start gap-5 sm:gap-7"><span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">01</span><p class="flex-1 text-base leading-[1.65] text-[#212321]/85 sm:pt-1 sm:text-[18px]">Beginning a partial hospitalization program can feel like a big step toward a positive change, but it can also feel something new and different.</p></li>
+        <li class="flex items-start gap-5 sm:gap-7"><span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">02</span><p class="flex-1 text-base leading-[1.65] text-[#212321]/85 sm:pt-1 sm:text-[18px]">To understand what you can expect from a PHP, a confidential consultation can help you understand your circumstances to determine whether it is the right level of care, first.</p></li>
+        <li class="flex items-start gap-5 sm:gap-7"><span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">03</span><p class="flex-1 text-base leading-[1.65] text-[#212321]/85 sm:pt-1 sm:text-[18px]">From there, you will collaborate with your licensed clinical team to create a personalized plan that may include therapy, medication management, and other practical tools for your healing and recovery.</p></li>
+        <li class="flex items-start gap-5 sm:gap-7"><span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">04</span><p class="flex-1 text-base leading-[1.65] text-[#212321]/85 sm:pt-1 sm:text-[18px]">Moreover, your PHP at NuView is designed to move with you. You will actively be involved in making adaptations and adjustments to ensure that the personalized plan is always relevant to where you are in your recovery journey.</p></li>
+        <li class="flex items-start gap-5 sm:gap-7"><span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">05</span><p class="flex-1 text-base leading-[1.65] text-[#212321]/85 sm:pt-1 sm:text-[18px]">When appropriate, you may step down to an <a href="treatment-programs/intensive-outpatient-program.html" class="text-[#1c786b] underline hover:text-brand-dark">intensive outpatient program</a> that provides more flexibility and offers an easier transition to daily life after a more structured program.</p></li>
+        <li class="flex items-start gap-5 sm:gap-7"><span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">06</span><p class="flex-1 text-base leading-[1.65] text-[#212321]/85 sm:pt-1 sm:text-[18px]">If you are still unsure what this can mean for you, call us at <a href="tel:3233077997" class="font-semibold underline hover:text-brand">(323) 307-7997</a> to explore what you can expect based on your needs and goals.</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ ADELANTO AT A GLANCE & LOCAL PEER SUPPORT (white band, mint cards) ============ -->
+    <section class="bg-white py-16 lg:py-24 xl:py-[120px]">
+      <div class="wrap grid gap-6 md:grid-cols-2">
+        <div class="flex flex-col gap-5 rounded-3xl bg-[#e6f9f7] p-6 sm:p-10 xl:p-12">
+          <h2 class="font-serif text-[26px] leading-[1.25] text-[#212321] sm:text-[32px]"><span class="italic">Adelanto</span> at a Glance</h2>
+          <p class="text-base leading-7 text-[#212321]/90">Adelanto is part of San Bernardino County, which can reflect broader substance use and mental health patterns observed in California. But it can also offer a unique environment for your healing and recovery - to slow down, reset, and focus.</p>
+        </div>
+        <div class="flex flex-col gap-5 rounded-3xl bg-[#e6f9f7] p-6 sm:p-10 xl:p-12">
+          <h2 class="font-serif text-[26px] leading-[1.25] text-[#212321] sm:text-[32px]">Local Peer Support Groups in <span class="italic">Adelanto</span></h2>
+          <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[17px]">
+            <p>Recovery does not happen in isolation - it happens in a community. Residents of Adelanto can benefit from informal peer support groups, such as:</p>
+            <ul class="flex list-disc flex-col gap-2 pl-6 marker:text-brand">
+              <li><a href="https://www.aa.org/find-aa/north-america?dist_center%5Bcoordinates%5D%5Blat%5D=34.5827699&amp;dist_center%5Bcoordinates%5D%5Blng%5D=-117.409215&amp;dist_center%5Bgeocoder%5D%5Bgeolocation_geocoder_address%5D=Adelanto%2C+CA%2C+USA" target="_blank" rel="noopener" class="underline hover:text-brand">Alcoholics Anonymous meetings (AA)</a></li>
+              <li><a href="https://meetings.smartrecovery.org/meetings/?coordinates=50&amp;location=Adelanto" target="_blank" rel="noopener" class="underline hover:text-brand">SMART Recovery</a></li>
+              <li><a href="https://ddainc.org/online-dda-meetings/" target="_blank" rel="noopener" class="underline hover:text-brand">Dual Diagnosis Anonymous (DDA)</a></li>
+            </ul>
+            <p>Combined with structured care, these resources provide a safe environment where you can share and learn from others on similar recovery journeys as you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHERE TO TURN DURING EMERGENCIES IN ADELANTO (CSS-only tabs) ============ -->
+    <!-- Each tab is a radio; css/site.css shows the panel whose data-sud matches the checked one.
+         Below lg each panel opens right under its tab (accordion); on lg+ the open panel fills column 2. -->
+    <section class="sud wrap flex flex-col gap-10 py-16 lg:py-24 xl:py-[120px] lg:gap-12">
+      <div class="flex flex-col gap-6 text-center text-[#212321] lg:gap-[30px]">
+        <h2 class="h2 xl:tracking-[-0.96px]">Where to Turn During Emergencies In <span class="italic">Adelanto?</span></h2>
+        <p class="body-text">For your more urgent needs, immediate help options are available for you. You can seek immediate support by calling <a href="tel:911" class="font-semibold underline hover:text-brand">9-1-1</a> or visiting the nearest emergency room. You can also contact the <a href="tel:988" class="font-semibold underline hover:text-brand">9-8-8</a> Suicide &amp; Crisis Lifeline for confidential support 24/7.</p>
+      </div>
+      <div class="grid gap-2 lg:grid-cols-[400px_1fr] lg:grid-rows-[repeat(2,auto)_1fr] lg:gap-x-6 lg:gap-y-4">
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="emergency-option" value="pharmacy" class="sr-only" checked />
+          <span class="flex-1 text-base leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">Local Pharmacies Near You</span>
+          <img src="assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-5 rounded-2xl bg-[#e6f9f7] p-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="pharmacy">
+          <span class="relative block size-16 shrink-0 sm:size-20" aria-hidden="true">
+            <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:11.67% 13.33% 13.33% 18.75%"><span class="absolute" style="inset:-2.08% -2.3%"><img src="assets/icon-assessment.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+          </span>
+          <div class="flex flex-col gap-4 text-base leading-[26px] text-[#141515]">
+            <p>If you need medications for medically supervised detox or medication management, then there are some trusted local pharmacies in Adelanto, such as:</p>
+            <ul class="flex list-disc flex-col gap-3 pl-6 marker:text-brand">
+              <li><span class="font-medium">CVS Pharmacy</span> - 12058 Palmdale Rd, Adelanto, CA 92301, Phone: <a href="tel:7602462803" class="underline hover:text-brand">(760) 246-2803</a></li>
+              <li><span class="font-medium">Adelanto Pharmacy</span> – 18620 Highway 395, Adelanto, CA 92301, Phone: <a href="tel:7602453200" class="underline hover:text-brand">(760) 245-3200</a></li>
+            </ul>
+          </div>
+        </div>
+        <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
+          <input type="radio" name="emergency-option" value="police" class="sr-only" />
+          <span class="flex-1 text-base leading-[25px] text-[#212321] group-has-[:checked]:text-white sm:text-[18px]">Local Police Department</span>
+          <img src="assets/dd-chevron.svg" alt="" class="size-5 shrink-0 rotate-90 group-has-[:checked]:hidden lg:rotate-0" />
+          <img src="assets/dd-chevron-white.svg" alt="" class="hidden size-5 shrink-0 -rotate-90 group-has-[:checked]:block lg:rotate-0" />
+        </label>
+        <div class="sud-panel mb-2 flex-col justify-center gap-5 rounded-2xl bg-[#e6f9f7] p-5 sm:p-10 lg:col-start-2 lg:row-[1/-1] lg:mb-0 lg:rounded-[28px] xl:p-14" data-sud="police">
+          <span class="relative block size-16 shrink-0 sm:size-20" aria-hidden="true">
+            <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/icon-crisis-shield.svg" alt="" class="absolute left-0 top-0 size-[81.25%]" />
+          </span>
+          <div class="flex flex-col gap-4 text-base leading-[26px] text-[#141515]">
+            <p>If you need to contact local police in Adelanto, call <a href="tel:911" class="font-semibold underline hover:text-brand">9-1-1</a> for emergency reasons. For non-emergencies, here is the contact information:</p>
+            <ul class="flex list-disc flex-col gap-3 pl-6 marker:text-brand">
+              <li><span class="font-medium">Adelanto Sheriff Station (SBSD)</span> – 11613 Bartlett Ave, Adelanto, CA 92301, Phone: <a href="tel:7605526800" class="underline hover:text-brand">(760) 552-6800</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA: TAKING THE NEXT STEP (teal) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="relative flex flex-col items-center gap-10 overflow-hidden rounded-2xl bg-brand px-6 py-12 sm:p-12 xl:gap-12 xl:p-20">
+        <div class="relative z-10 flex max-w-[1184px] flex-col items-center gap-6 text-center text-white">
+          <h2 class="h2">Taking the Next Step Forward Toward <span class="italic">Your Healing</span></h2>
+          <div class="body-text flex flex-col gap-3">
+            <p>If you or a loved one is experiencing substance use and co-occurring mental health conditions that are impacting your daily life, health, and relationships, speaking to someone who understands can offer you clarity on what your next step toward healing can be.</p>
+            <p>Partial hospitalization programs in Adelanto offer intensive and structured care for a positive change without needing to step away from your academics, job, and family responsibilities.</p>
+            <p>When you are beginning to question your substance use or mental health patterns, you do not have to have everything figured out. The question in itself is an empowering step toward change.</p>
+            <p>If you are unsure what comes next, you can reach out to the <a href="index.html" class="underline hover:text-white/80">NuView Treatment Center</a> to speak confidentially with licensed specialists who will sit with you to understand your story, needs, and goals as you begin laying the foundation for a healthier, sober life ahead of you.</p>
+          </div>
+        </div>
+        <div class="btn-pair relative z-10 sm:justify-center">
+          <a href="tel:3233077997" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" />Speak With Us Confidentially</a>
+        </div>
+        <!-- Decorative brand mark + glow -->
+        <div class="pointer-events-none absolute right-[80px] top-[70px] size-[300px] -translate-y-1/2 translate-x-1/2 rotate-[21.29deg] sm:right-[130px] sm:top-[100px] sm:h-[461px] sm:w-[460px]" aria-hidden="true">
+          <img src="assets/cta-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+        <div class="pointer-events-none absolute left-[-152px] top-[274px] size-[497px]" aria-hidden="true">
+          <div class="absolute" style="inset:-50.3%"><img src="assets/cta-glow.svg" alt="" class="block size-full max-w-none" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GET IN TOUCH WITH US (contact form) ============ -->
+    <section id="verify-insurance" class="relative scroll-mt-28 pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="pointer-events-none absolute inset-x-0 top-[-87px] -z-10 h-[1359px] bg-[linear-gradient(0deg,rgba(255,255,255,0)_0%,rgba(255,255,255,0.9)_29.808%,rgba(255,255,255,0.9)_73.077%,rgba(255,255,255,0)_100%)]"></div>
+
+      <div class="wrap">
+        <div class="flex flex-col gap-6 sm:overflow-hidden sm:rounded-[32px] sm:px-8 lg:rounded-[48px] xl:px-12">
+          <div class="flex flex-col items-center gap-5 text-center text-[#212321]">
+            <h2 class="font-serif text-[32px] leading-[42px] tracking-[-0.64px] sm:text-[40px] sm:leading-[50px] xl:text-[48px] xl:leading-[54px] xl:tracking-[-0.96px]">Get In Touch <span class="italic">With Us</span></h2>
+          </div>
+
+          <div class="flex flex-col gap-8 lg:flex-row lg:items-stretch lg:gap-10 xl:gap-14">
+            <!-- Photo + quick contact -->
+            <div class="relative h-[460px] w-full shrink-0 overflow-hidden rounded-2xl sm:h-[600px] lg:h-auto lg:min-h-[640px] lg:w-1/2 min-[1400px]:w-[700px]">
+              <img src="assets/form-photo.jpg" alt="Smiling woman standing in a field of tall grass" class="absolute inset-0 size-full object-cover object-[50%_30%]" loading="lazy" />
+              <!-- Bottom fade: soft blur that eases in (no hard edge) + white gradient, as in Figma -->
+              <div class="pointer-events-none absolute bottom-0 left-0 h-[304px] w-full backdrop-blur-[2px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_60%)] [mask-image:linear-gradient(to_bottom,transparent,#000_60%)]"></div>
+              <div class="pointer-events-none absolute bottom-0 left-0 h-[304px] w-full bg-gradient-to-b from-white/0 from-[15.461%] to-white"></div>
+              <div class="absolute bottom-0 left-0 flex w-full justify-center p-4 sm:p-6"><div class="btn-pair sm:items-end sm:justify-center sm:gap-4">
+                <a href="tel:3233077997" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" /><span class="underline">(323) 307-7997</span></a>
+                <a href="mailto:info@nuviewtreatment.com" class="btn-white">
+                  <span class="relative size-4 -scale-x-100 overflow-hidden"><span class="absolute" style="inset:14.59% 8.33% 14.58% 8.33%"><span class="absolute" style="inset:-4.41% -3.75%"><img src="assets/icon-mail.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+                  info@nuviewtreatment.com
+                </a>
+              </div></div>
+            </div>
+
+            <!-- Form -->
+            <form class="flex flex-1 flex-col justify-center gap-4 lg:py-12" action="#" method="post">
+              <div class="grid gap-4 sm:grid-cols-2">
+                <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">First name*</span><input type="text" name="first_name" required autocomplete="given-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+                <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Last name*</span><input type="text" name="last_name" required autocomplete="family-name" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              </div>
+              <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Email*</span><input type="email" name="email" required autocomplete="email" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Phone number*</span><input type="tel" name="phone" required autocomplete="tel" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+                <label class="flex flex-col gap-2"><span class="text-base font-medium leading-6">Date of birth:*</span><input type="date" name="dob" required autocomplete="bday" class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              </div>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Name of Insurance Provider*</span><input type="text" name="insurance_provider" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+                <label class="flex flex-col justify-between gap-2"><span class="text-base font-medium leading-6">Member ID/Policy Number*</span><input type="text" name="member_id" required class="h-12 w-full rounded-xl border border-field bg-white px-4 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20" /></label>
+              </div>
+              <label class="flex flex-col gap-2">
+                <span class="text-base font-medium leading-6">I am inquiring for*</span>
+                <span class="relative">
+                  <select name="inquiring_for" required class="w-full appearance-none rounded-xl border border-field bg-white py-2.5 pl-4 pr-10 text-sm leading-[21px] text-ink outline-none invalid:text-[rgba(33,35,33,0.45)] focus:border-brand focus:ring-2 focus:ring-brand/20">
+                    <option value="" disabled selected>Select an option</option>
+                    <option>Myself</option>
+                    <option>A loved one</option>
+                    <option>A client / patient</option>
+                  </select>
+                  <img src="assets/icon-select-chevron.svg" alt="" class="pointer-events-none absolute right-4 top-1/2 size-5 -translate-y-1/2" />
+                </span>
+              </label>
+              <label class="flex items-start gap-4">
+                <input type="checkbox" name="sms_consent" class="mt-0.5 size-5 shrink-0 appearance-none rounded border border-field bg-white checked:border-brand checked:bg-brand checked:bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22><path d=%22M5 10.5l3 3 7-7%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>')] focus:ring-2 focus:ring-brand/20" />
+                <span class="text-xs capitalize leading-4 text-muted">I agree to receive recurring automated text messages at the phone number provided. Msg &amp; data rates may apply. Msg frequency varies. Reply HELP for help and STOP to cancel. View our <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> and <a href="privacy-policy.html" class="font-bold underline">Privacy Policy</a>.</span>
+              </label>
+              <div><button type="submit" class="btn-primary">Submit</button></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACCREDITATIONS ============ -->
+    <section class="mx-auto w-full max-w-[1440px] px-5 pb-16 sm:px-8 lg:pb-24 xl:px-12 xl:pb-[120px]">
+      <div class="flex flex-col items-center gap-12 xl:px-[120px]">
+        <div class="flex w-full flex-col gap-6">
+          <h2 class="h2 text-center">NuView Treatment Center is <span class="italic">Fully Accredited and Trusted By</span></h2>
+          <img src="assets/line-accr.svg" alt="" class="h-px w-full" />
+        </div>
+        <!-- Accreditation slider: to add a logo, copy one data-slide block -->
+        <div class="w-full" data-logo-slider>
+          <div class="no-scrollbar flex w-full snap-x snap-mandatory overflow-x-auto scroll-smooth" data-track>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[114px] overflow-hidden"><img src="assets/accr-1.png" alt="West Los Angeles Chamber of Commerce" class="absolute max-w-none" style="height:100%;left:-11.4%;top:-1.39%;width:126.32%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[144px] overflow-hidden"><img src="assets/accr-2.png" alt="LegitScript" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[119px] overflow-hidden"><img src="assets/accr-3.png" alt="BBB Accredited Business A+ Rating" class="absolute max-w-none" style="height:129.73%;left:-27.93%;top:-18.25%;width:156.52%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[66px] overflow-hidden"><img src="assets/accr-4.png" alt="National Association of Addiction Treatment Providers" class="absolute max-w-none" style="height:100%;left:-56.97%;top:-1.39%;width:218.18%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[52px] overflow-hidden"><img src="assets/accr-5.png" alt="The Joint Commission Gold Seal" class="absolute max-w-none" style="height:100%;left:-87.31%;top:-1.39%;width:276.92%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[46px] overflow-hidden"><img src="assets/accr-6.png" alt="California Department of Health Care Services" class="absolute max-w-none" style="height:100%;left:-106.52%;top:-1.39%;width:313.04%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><img src="assets/accr-7.webp" alt="SAMHSA - Substance Abuse and Mental Health Services Administration" class="h-12 w-auto max-w-[150px] object-contain" loading="lazy" /></div>
+          </div>
+        </div>
+        <div class="flex items-center justify-center gap-2" data-dots aria-label="Accreditation slides">
+          <img src="assets/dot-grey.svg" alt="" class="size-2" />
+          <span class="h-2 w-[72px] rounded-full bg-[#212321]"></span>
+          <img src="assets/dot-grey.svg" alt="" class="size-2" />
+        </div>
+        <p class="body-text max-w-[959px] text-center">NuView Treatment Center is accredited by The Joint Commission and certified by the California Department of Health Care Services, which means our care meets established national and state standards.</p>
+      </div>
+    </section>
+
+    <!-- ============ HOW TO GET STARTED (3-step timeline) ============ -->
+    <section class="wrap flex flex-col items-center gap-12 pb-16 lg:pb-24 xl:pb-[120px] lg:gap-16">
+      <div class="flex max-w-[1240px] flex-col items-center gap-6 text-center text-[#262323]">
+        <h2 class="h2 xl:tracking-[-0.96px]">How Can You <span class="italic">Get Started</span> With NuView’s <span class="italic">Partial Hospitalization Programs?</span></h2>
+        <div class="body-text flex flex-col gap-4">
+          <p>Taking the first step to your recovery from substance use and mental health struggles comes with its challenges - this is why our team is always with you to ensure you feel safe and comfortable every step of the way.</p>
+          <p>Here is what our admission procedure will look like:</p>
+        </div>
+      </div>
+      <ol class="relative flex w-full flex-col lg:grid lg:grid-cols-3 lg:gap-8 lg:before:absolute lg:before:left-[calc((100%-64px)/6)] lg:before:right-[calc((100%-64px)/6)] lg:before:top-[31px] lg:before:h-0.5 lg:before:bg-brand/25 lg:before:content-['']">
+        <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">01</span>
+          <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
+            <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Reach Out</h3>
+            <p class="text-base leading-[1.6] text-[#212321]/80 sm:text-[18px]">Reach out to us at <a href="tel:3233077997" class="font-semibold underline hover:text-brand">(323) 307-7997</a>. We are here for you 24/7.</p>
+          </div>
+        </li>
+        <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">02</span>
+          <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
+            <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Psychiatric Evaluation</h3>
+            <p class="text-base leading-[1.6] text-[#212321]/80 sm:text-[18px]">We conduct a comprehensive psych eval to understand the diagnosis and your needs/goals and refer you to PHP if you need the level of care.</p>
+          </div>
+        </li>
+        <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">03</span>
+          <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
+            <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Begin Healing</h3>
+            <p class="text-base leading-[1.6] text-[#212321]/80 sm:text-[18px]">Meet with your clinical team and peers as you begin your journey toward recovery.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ CTA: WE ARE HERE FOR YOU (teal) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="relative flex flex-col items-center gap-10 overflow-hidden rounded-2xl bg-brand px-6 py-12 sm:p-12 xl:gap-12 xl:px-12 xl:py-20">
+        <div class="relative z-10 flex max-w-[1184px] flex-col items-center gap-6 text-center text-white">
+          <h2 class="h2">No Matter What You Are Going Through, We Are <span class="italic">Here For You!</span></h2>
+          <p class="body-text">Do not delay your recovery any longer; begin your PHP treatment today!</p>
+        </div>
+        <div class="btn-pair relative z-10 sm:justify-center">
+          <a href="tel:3233077997" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" />Speak To Us Today!</a>
+          <a href="#verify-insurance" class="btn-outline-white"><img src="assets/icon-shield-white.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a>
+        </div>
+        <!-- Decorative brand mark + glow -->
+        <div class="pointer-events-none absolute right-[80px] top-[70px] size-[300px] -translate-y-1/2 translate-x-1/2 rotate-[21.29deg] sm:right-[130px] sm:top-[100px] sm:h-[461px] sm:w-[460px]" aria-hidden="true">
+          <img src="assets/cta-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+        <div class="pointer-events-none absolute left-[-152px] top-[274px] size-[497px]" aria-hidden="true">
+          <div class="absolute" style="inset:-50.3%"><img src="assets/cta-glow.svg" alt="" class="block size-full max-w-none" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="relative pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="pointer-events-none absolute inset-x-0 top-[-217px] -z-10 h-[567px] bg-gradient-to-t from-[rgba(105,28,131,0)] from-[27.64%] via-[rgba(105,28,131,0.05)] via-[63.472%] to-[rgba(105,28,131,0)]"></div>
+
+      <div class="wrap flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-12 xl:gap-20">
+        <div class="flex flex-1 flex-col gap-8 lg:sticky lg:top-[120px] lg:gap-[120px]">
+          <h2 class="h2 text-[#212321]">Frequently Asked Questions About <span class="italic">Partial Hospitalization Programs</span> in <span class="italic">Adelanto, CA</span></h2>
+          <div><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a></div>
+        </div>
+
+        <div class="flex flex-1 flex-col">
+          <details class="group border-b border-muted" name="faq" open>
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">How do I know if a partial hospitalization program in Adelanto is the right level of care for me?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">If you live in Adelanto, and substance use or mental health symptoms interfere with daily functioning despite receiving outpatient care, but you do not need 24/7 medical supervision or hospitalization, PHP can be the right level of care for you.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Can I maintain my education or job while participating in a PHP in Adelanto?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">PHPs run for 6 hours a day from Monday to Friday, so you can maintain certain aspects of your daily responsibilities while participating in PHPs in Adelanto.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Is PHP covered by insurance in Adelanto?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#212321]">Yes, many private insurance plans cover partial hospitalization programs, though benefits vary by plan. NuView Treatment Center works with most private insurance plans. Contact us to check your plan’s benefits for PHP before you begin.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARTIAL HOSPITALIZATION PROGRAM (PHP) NEAR ADELANTO (letter tabs) ============ -->
+    <!-- Letter tabs are radio buttons; css/site.css shows only the city cards whose data-letter matches the checked tab. -->
+    <section class="areas wrap flex flex-col items-center gap-10 pb-16 lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 text-center text-[#212321]">Partial Hospitalization Program (PHP) Near <span class="italic">Adelanto</span></h2>
+      <div class="w-full border-b border-ink/10">
+        <div class="no-scrollbar mx-auto flex w-max max-w-full gap-2 overflow-x-auto" role="radiogroup" aria-label="Filter cities by first letter">
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="a" class="sr-only" checked />A</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="b" class="sr-only" />B</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="c" class="sr-only" />C</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="d" class="sr-only" />D</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="f" class="sr-only" />F</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="g" class="sr-only" />G</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="h" class="sr-only" />H</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="l" class="sr-only" />L</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="m" class="sr-only" />M</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="n" class="sr-only" />N</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="o" class="sr-only" />O</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="p" class="sr-only" />P</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="r" class="sr-only" />R</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="s" class="sr-only" />S</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="t" class="sr-only" />T</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="u" class="sr-only" />U</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="v" class="sr-only" />V</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="w" class="sr-only" />W</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#787d7d] transition-colors hover:text-brand has-[:checked]:text-[#1c786b] has-[:checked]:shadow-[inset_0_-2px_0_#1c786b] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="y" class="sr-only" />Y</label>
+        </div>
+      </div>
+      <ul class="flex w-full flex-wrap justify-center gap-4">
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="a"><a href="https://nuviewtreatment.com/php-in-apple-valley" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Apple Valley (13.9 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="a"><a href="https://nuviewtreatment.com/php-in-arcadia" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Arcadia (47.1 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="a"><a href="https://nuviewtreatment.com/php-in-azusa" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Azusa (42.2 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="b"><a href="https://nuviewtreatment.com/php-in-baldwin-park" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Baldwin Park (46.7 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="b"><a href="https://nuviewtreatment.com/php-in-barstow" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Barstow (31.1 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="b"><a href="https://nuviewtreatment.com/php-in-bloomington-california" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Bloomington (35.5 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="c"><a href="https://nuviewtreatment.com/php-in-california-city" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">California City (49.8 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="c"><a href="https://nuviewtreatment.com/php-in-chino" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Chino (42.6 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="c"><a href="https://nuviewtreatment.com/php-in-claremont" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Claremont (38.0 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="c"><a href="https://nuviewtreatment.com/php-in-colton" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Colton (35.6 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="c"><a href="https://nuviewtreatment.com/php-in-corona" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Corona (49.8 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="c"><a href="https://nuviewtreatment.com/php-in-covina" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Covina (43.8 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="d"><a href="https://nuviewtreatment.com/php-in-diamond-bar" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Diamond Bar (46.3 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="d"><a href="https://nuviewtreatment.com/php-in-duarte" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Duarte (44.6 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="f"><a href="https://nuviewtreatment.com/php-in-fontana" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Fontana (34.0 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="g"><a href="https://nuviewtreatment.com/php-in-glendora" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Glendora (40.4 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="h"><a href="https://nuviewtreatment.com/php-in-helendale" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Helendale (11.9 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="h"><a href="https://nuviewtreatment.com/php-in-hesperia" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Hesperia (12.4 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="h"><a href="https://nuviewtreatment.com/php-in-highland-california" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Highland (34.0 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="l"><a href="https://nuviewtreatment.com/php-in-la-puente" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">La Puente (49.7 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="l"><a href="https://nuviewtreatment.com/php-in-la-verne" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">La Verne (39.1 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="l"><a href="https://nuviewtreatment.com/php-in-lancaster" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Lancaster (42.9 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="l"><a href="https://nuviewtreatment.com/php-in-loma-linda" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Loma Linda (37.9 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="m"><a href="https://nuviewtreatment.com/php-in-mentone" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Mentone (38.8 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="m"><a href="https://nuviewtreatment.com/php-in-monrovia" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Monrovia (45.5 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="m"><a href="https://nuviewtreatment.com/php-in-moreno-valley" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Moreno Valley (45.5 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="n"><a href="https://nuviewtreatment.com/php-in-norco" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Norco (45.8 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="o"><a href="https://nuviewtreatment.com/php-in-ontario-california" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Ontario (38.5 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="p"><a href="https://nuviewtreatment.com/php-in-palmdale" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Palmdale (40.3 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="p"><a href="https://nuviewtreatment.com/php-in-phelan" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Phelan (14.3 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="p"><a href="https://nuviewtreatment.com/php-in-pomona" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Pomona (41.4 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="r"><a href="https://nuviewtreatment.com/php-in-rancho-cucamonga" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Rancho Cucamonga (34.6 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="r"><a href="https://nuviewtreatment.com/php-in-redlands" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Redlands (38.7 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="r"><a href="https://nuviewtreatment.com/php-in-rialto" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Rialto (33.0 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="r"><a href="https://nuviewtreatment.com/php-in-riverside" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Riverside (41.7 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="r"><a href="https://nuviewtreatment.com/php-in-running-springs" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Running Springs (31.1 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="s"><a href="https://nuviewtreatment.com/php-in-san-bernardino" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">San Bernardino (33.5 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="s"><a href="https://nuviewtreatment.com/php-in-san-dimas" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">San Dimas (40.0 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="s"><a href="https://nuviewtreatment.com/php-in-sierra-madre" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Sierra Madre (46.9 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="t"><a href="https://nuviewtreatment.com/php-in-temple-city" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Temple City (49.6 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="u"><a href="https://nuviewtreatment.com/php-in-upland" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Upland (36.2 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="v"><a href="https://nuviewtreatment.com/php-in-victorville" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Victorville (7.4 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="w"><a href="https://nuviewtreatment.com/php-in-walnut-california" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Walnut (46.8 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="y"><a href="https://nuviewtreatment.com/php-in-yucaipa" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-[15px] font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Yucaipa (43.4 Miles Away)<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="areas-empty hidden body-text text-muted">No cities listed for this letter yet.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative bg-ink text-white">
+    <div class="mx-auto flex max-w-[1440px] flex-col gap-12 px-5 pb-12 pt-16 sm:px-8 lg:pt-24 xl:px-12 xl:pt-[120px]">
+      <div class="grid gap-12 md:grid-cols-2 xl:flex xl:items-start">
+        <div class="flex flex-col gap-4 xl:flex-1">
+          <img src="assets/nuview-logo-white.svg" alt="NuView Treatment Center" width="131" height="32" class="h-8 w-[131px]" />
+          <p class="body-text">NuView Treatment Center offers evidence-based, personalized care for persons facing substance use and mental health challenges. Our licensed clinicians deliver personalized services, grounded in scientific, ethical, and privacy standards to ensure your safety and lasting recovery.</p>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-4">
+              <img src="assets/badge-legitscript.png" alt="LegitScript Certified" class="h-24 w-[89px] object-cover" loading="lazy" />
+              <img src="assets/badge-jointcommission.png" alt="The Joint Commission National Quality Approval" class="size-24 object-cover" loading="lazy" />
+            </div>
+            <img src="assets/badge-recovery.png" alt="Recovery.com" class="h-auto w-full max-w-[298px] object-cover" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-6 whitespace-nowrap">
+          <p class="text-[18px] font-semibold capitalize leading-7">Explore</p>
+          <ul class="flex flex-col gap-5 text-[18px] leading-7">
+            <li><a href="index.html" class="underline hover:text-[#8fd6cf]">Home</a></li>
+            <li><a href="about-us.html" class="underline hover:text-[#8fd6cf]">About Us</a></li>
+            <li><a href="our-facility.html" class="underline hover:text-[#8fd6cf]">Our Facility</a></li>
+            <li><a href="https://nuviewtreatment.com/what-we-treat" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">What We Treat</a></li>
+            <li><a href="https://nuviewtreatment.com/php-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">PHP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/iop-in-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">IOP Los Angeles</a></li>
+            <li><a href="https://nuviewtreatment.com/aa-meetings-los-angeles" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">AA Meetings</a></li>
+            <li><a href="https://nuviewtreatment.com/admission-process" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Admission</a></li>
+            <li><a href="contact-us.html" class="underline hover:text-[#8fd6cf]">Contact Us</a></li>
+            <li><a href="https://nuviewtreatment.com/blog" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-5 xl:w-[305px]">
+          <p class="text-[18px] font-semibold capitalize leading-7">Quick Contact</p>
+          <div class="flex flex-col gap-4 text-[18px] leading-8">
+            <div class="flex items-center gap-4"><img src="assets/footer-phone.svg" alt="" class="size-5 shrink-0" /><a href="tel:3233077997" class="underline hover:text-[#8fd6cf]">(323) 307-7997</a></div>
+            <div class="flex items-center gap-4"><img src="assets/footer-mail.svg" alt="" class="size-5 shrink-0" /><a href="mailto:info@nuviewtreatment.com" class="break-all underline hover:text-[#8fd6cf]">info@nuviewtreatment.com</a></div>
+            <div class="flex items-start gap-4">
+              <span class="relative mt-1.5 size-5 shrink-0 overflow-hidden"><span class="absolute" style="inset:8.33% 12.5% 0.78% 12.5%"><img src="assets/footer-location.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span></span>
+              <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="underline hover:text-[#8fd6cf]">2370 S Robertson Blvd Los Angeles, CA 90034</a>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="block overflow-hidden rounded-xl">
+            <img src="assets/footer-map.jpg" alt="Map showing NuView Treatment Center location" class="h-[193px] w-full object-cover" loading="lazy" />
+          </a>
+        </div>
+
+        <div class="xl:w-[330px]">
+          <div class="flex flex-col items-center gap-5 rounded-2xl bg-mint p-6">
+            <p class="text-center font-serif text-2xl capitalize leading-8 text-[#101111]">Are you covered for behavioral health treatment? Check your insurance.</p>
+            <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Check My Insurance</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-white/10 p-4 text-xs capitalize leading-4">
+        <p class="mb-4">Disclaimer: The information on this website is provided for general informational purposes only and describes services offered by NuView Treatment Center. It is not a substitute for professional medical advice, diagnosis, or treatment, or for a comprehensive psychiatric and physical evaluation by a licensed clinician. Do not disregard or delay seeking professional advice because of something you read on this site. Treatment plans and outcomes vary, and no specific results are guaranteed.</p>
+        <p class="mb-4">If you are experiencing an emergency, call 911 or go to the nearest emergency room. If you or someone you know is in crisis, call or text 988 (U.S. Suicide &amp; Crisis Lifeline).</p>
+        <p>See our <a href="privacy-policy.html" class="underline">Privacy Policy</a> for more information.</p>
+      </div>
+
+      <img src="assets/line-footer.svg" alt="" class="h-px w-full" />
+
+      <p class="text-center text-xs capitalize leading-6">
+        <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="font-bold underline">Certified by the State Department of Health Care Services 190093AP 11/30/2028</a><br />
+        ©2026 NuView Treatment Center. All Rights Reserved |
+        <a href="https://nuviewtreatment.com/hippa-policy" target="_blank" rel="noopener" class="font-bold underline">HIPAA Policy</a> |
+        <a href="#" class="font-bold underline">Editorial Policy</a> |
+        <a href="#" class="font-bold underline">Cookie Settings</a>
+      </p>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I know if a partial hospitalization program in Adelanto is the right level of care for me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you live in Adelanto, and substance use or mental health symptoms interfere with daily functioning despite receiving outpatient care, but you do not need 24/7 medical supervision or hospitalization, PHP can be the right level of care for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I maintain my education or job while participating in a PHP in Adelanto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PHPs run for 6 hours a day from Monday to Friday, so you can maintain certain aspects of your daily responsibilities while participating in PHPs in Adelanto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is PHP covered by insurance in Adelanto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, many private insurance plans cover partial hospitalization programs, though benefits vary by plan. NuView Treatment Center works with most private insurance plans. Contact us to check your plan’s benefits for PHP before you begin."
+      }
+    }
+  ]
+}
+  </script>
+  <script src="js/sliders.js"></script>
+</body>
+</html>

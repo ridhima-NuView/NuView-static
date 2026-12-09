@@ -153,6 +153,14 @@ details > summary::-webkit-details-marker { display: none; }
 .sud:has(input[value="somatic"]:checked) [data-sud="somatic"],
 .sud:has(input[value="brainspotting"]:checked) [data-sud="brainspotting"],
 .sud:has(input[value="mindfulness"]:checked) [data-sud="mindfulness"],
+.sud:has(input[value="pharmacy"]:checked) [data-sud="pharmacy"],
+.sud:has(input[value="police"]:checked) [data-sud="police"],
+.sud:has(input[value="anxiety"]:checked) [data-sud="anxiety"],
+.sud:has(input[value="depression"]:checked) [data-sud="depression"],
+.sud:has(input[value="bipolar"]:checked) [data-sud="bipolar"],
+.sud:has(input[value="ocd"]:checked) [data-sud="ocd"],
+.sud:has(input[value="psychosis"]:checked) [data-sud="psychosis"],
+.sud:has(input[value="dual"]:checked) [data-sud="dual"],
 .sud:has(input[value="evening"]:checked) [data-sud="evening"],
 .sud:has(input[value="trauma"]:checked) [data-sud="trauma"],
 .sud:has(input[value="gender"]:checked) [data-sud="gender"],
@@ -181,4 +189,5 @@ details > summary::-webkit-details-marker { display: none; }
 .sud:has(input[value="costeffective"]:checked) [data-sud="costeffective"],
 .sud:has(input[value="step1"]:checked) [data-sud="step1"],
 .sud:has(input[value="step2"]:checked) [data-sud="step2"],
-.sud:has(input[value="step3"]:checked) [data-sud="step3"] { display: flex; }
+.sud:has(input[value="step3"]:checked) [data-sud="step3"],
+.sud:has(input[value="hospital"]:checked) [data-sud="hospital"] { display: flex; }
