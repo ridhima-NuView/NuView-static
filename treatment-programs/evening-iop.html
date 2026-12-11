@@ -190,6 +190,9 @@
           <img src="../assets/hero-mark.svg" alt="" class="block size-full max-w-none" />
         </div>
       </div>
+      <nav aria-label="Breadcrumb" class="mt-4 w-fit rounded-2xl border border-brand/15 bg-white/80 px-4 py-2 text-[13px] leading-5 text-[#212321]/70 sm:rounded-full">
+        <a href="../index.html" class="underline hover:text-brand">Home</a><span class="px-1.5" aria-hidden="true">/</span><a href="../treatment-programs.html" class="hover:text-brand">Treatment Programs</a><span class="px-1.5" aria-hidden="true">/</span><span aria-current="page" class="text-[#212321]">Evening IOP</span>
+      </nav>
     </section>
 
     <!-- ============ BUILT AROUND YOUR LIFE (white card: heading + photo | quote + text) ============ -->
@@ -222,7 +225,7 @@
         <div class="flex flex-col gap-6 sm:overflow-hidden sm:rounded-[32px] sm:px-8 lg:rounded-[48px] xl:px-12">
           <div class="flex flex-col items-center gap-5 text-center text-[#212321]">
             <h2 class="font-serif text-[28px] leading-[38px] tracking-[-0.56px] sm:text-[40px] sm:leading-[50px] xl:text-[48px] xl:leading-[54px] xl:tracking-[-0.96px]">Need Someone To <span class="italic">Talk To</span>?</h2>
-            <p class="body-text">A simple, confidential conversation can be the beginning of healing.</p>
+            <p class="body-text">No matter what you are going through, we are here for you. Reach out today.</p>
           </div>
 
           <div class="flex flex-col gap-8 lg:flex-row lg:items-stretch lg:gap-10 xl:gap-14">
@@ -281,7 +284,7 @@
 
     <!-- ============ EVENING IOP HIGHLIGHTS (numbered icon cards) ============ -->
     <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
-      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <div class="grid gap-6 md:grid-cols-2">
         <div class="relative flex flex-col gap-8 overflow-hidden rounded-2xl bg-white p-6 text-[#262323] drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] sm:gap-12">
           <img src="../assets/dd-heart-tint.svg" alt="" class="size-[60px] max-w-none" />
           <span class="pointer-events-none absolute right-6 top-3.5 text-[64px] font-light leading-[64px] tracking-[-2.5px] text-brand/20 sm:text-[88px] sm:leading-[88px] sm:tracking-[-3.52px]" aria-hidden="true">01</span>
@@ -296,14 +299,6 @@
           <div class="flex flex-col gap-4">
             <h3 class="font-serif text-2xl font-medium capitalize leading-8">Convenient Scheduling</h3>
             <p class="body-text">NuView’s evening IOPs run between <span class="font-semibold">6 PM and 9 PM</span> from <span class="font-semibold">Monday to Friday</span>. Our services are built around your life for real outcomes.</p>
-          </div>
-        </div>
-        <div class="relative flex flex-col gap-8 overflow-hidden rounded-2xl bg-white p-6 text-[#262323] drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] sm:gap-12 md:col-span-2 lg:col-span-1">
-          <img src="../assets/eiop-trend-tint.svg" alt="" class="size-[60px] max-w-none" />
-          <span class="pointer-events-none absolute right-6 top-3.5 text-[64px] font-light leading-[64px] tracking-[-2.5px] text-brand/20 sm:text-[88px] sm:leading-[88px] sm:tracking-[-3.52px]" aria-hidden="true">03</span>
-          <div class="flex flex-col gap-4">
-            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Tangible Outcomes</h3>
-            <p class="body-text">Our evening IOPs boast of an <span class="font-semibold">89%</span> treatment adherence rate, and more than <span class="font-semibold">90%</span> of our clients report meaningful improvements in severe substance use and mental health symptoms after completing our programs.</p>
           </div>
         </div>
       </div>
@@ -439,30 +434,37 @@
       </div>
     </section>
 
-    <!-- ============ ADD-ON SERVICES (mint icon cards) ============ -->
+    <!-- ============ ADD-ON SERVICES (standard icon cards; mobile slider) ============ -->
     <section class="wrap flex flex-col items-center gap-10 pb-16 lg:gap-20 lg:pb-24 xl:pb-[120px]">
       <h2 class="h2 italic text-center text-[#212321] xl:leading-[54px]">Add-On Services</h2>
-      <div class="grid w-full gap-4 md:grid-cols-2">
-        <article class="flex flex-col gap-6 rounded-3xl bg-[#e6f9f7] p-6 sm:flex-row sm:gap-7 sm:p-8">
-          <span class="flex size-[88px] shrink-0 items-center justify-center rounded-[20px] bg-white" aria-hidden="true"><span class="relative block size-16 shrink-0">
+      <!-- Mobile: swipeable full-width cards with arrows (js/sliders.js [data-mobile-slider]). sm and up: grid. -->
+      <div class="flex w-full flex-col items-center gap-8" data-mobile-slider>
+      <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 lg:gap-6" data-track>
+        <article class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
               <img src="../assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:14.58% 9.58% 18.75% 25%"><span class="absolute" style="inset:-2.34% -2.39%"><img src="../assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></span></span></span>
-            </span></span>
-          <div class="flex flex-col gap-2 text-[#262323]">
-            <h3 class="font-serif text-2xl font-medium leading-8">Medication-Assisted Treatment (MAT)</h3>
-            <p class="body-text">MAT uses medications and therapeutic techniques to treat <a href="https://nuviewtreatment.com/blog/alcohol-use-disorder" target="_blank" rel="noopener" class="underline hover:text-brand">alcohol</a> and opioid use disorders and co-occurring mental health conditions.</p>
+            </span>
+          <div class="flex flex-col gap-4">
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Medication-Assisted Treatment (MAT)</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">MAT uses medications and therapeutic techniques to treat <a href="https://nuviewtreatment.com/blog/alcohol-use-disorder" target="_blank" rel="noopener" class="underline hover:text-brand">alcohol</a> and opioid use disorders and co-occurring mental health conditions.</p>
           </div>
         </article>
-        <article class="flex flex-col gap-6 rounded-3xl bg-[#e6f9f7] p-6 sm:flex-row sm:gap-7 sm:p-8">
-          <span class="flex size-[88px] shrink-0 items-center justify-center rounded-[20px] bg-white" aria-hidden="true"><span class="relative block size-16 shrink-0">
+        <article class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
               <img src="../assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:14.58% 8.33% 18.99% 25%"><span class="absolute" style="inset:-1.01%"><img src="../assets/icon-psychiatry.svg" alt="" class="block size-full max-w-none" /></span></span></span>
-            </span></span>
-          <div class="flex flex-col gap-2 text-[#262323]">
-            <h3 class="font-serif text-2xl font-medium leading-8">Psychiatry and Medication Management</h3>
-            <p class="body-text">We offer psychiatry and medication management services for those enrolled in our evening IOPs. You can consult with our board-certified physicians and psychiatric practitioners for a personalized <a href="https://nuviewtreatment.com/group-therapy/medication-management" target="_blank" rel="noopener" class="underline hover:text-brand">medication management plan</a>.</p>
+            </span>
+          <div class="flex flex-col gap-4">
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Psychiatry and Medication Management</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">We offer psychiatry and medication management services for those enrolled in our evening IOPs. You can consult with our board-certified physicians and psychiatric practitioners for a personalized <a href="https://nuviewtreatment.com/group-therapy/medication-management" target="_blank" rel="noopener" class="underline hover:text-brand">medication management plan</a>.</p>
           </div>
         </article>
+      </div>
+        <div class="flex gap-4 sm:hidden">
+          <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="../assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+          <button type="button" class="arrow-next" data-next aria-label="Next"><img src="../assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
+        </div>
       </div>
     </section>
 
@@ -488,28 +490,6 @@
       <p class="body-text w-full rounded-[20px] bg-[#e6f9f7] px-5 py-6 text-center font-light text-[#262323] sm:px-8">Evening IOPs can be ideal for you if you need intensive care and structure but cannot commit to full-time residential treatment, given your daily responsibilities. These programs provide you with the flexibility you need to attend scheduled sessions during the evening while living at home.</p>
     </section>
 
-    <!-- ============ WHY CHOOSE NUVIEW'S EVENING IOP (stats) ============ -->
-    <section class="wrap flex flex-col items-center gap-10 pb-16 text-center lg:gap-12 lg:pb-24 xl:pb-[120px]">
-      <div class="flex flex-col items-center gap-6 text-[#212321]">
-        <h2 class="h2 italic xl:leading-[54px]">Why Choose NuView’s Evening Intensive Outpatient Programs?</h2>
-        <p class="body-text">We surveyed over 300 participants of our evening IOP, and this is what they have to say about why we stand out:</p>
-      </div>
-      <div class="grid w-full gap-4 md:grid-cols-3 lg:gap-6">
-        <div class="flex flex-col items-center gap-2 rounded-2xl bg-white px-6 py-8 sm:px-8 sm:py-10">
-          <p class="text-[36px] leading-[1.2] text-brand sm:text-[44px]">85%</p>
-          <p class="body-text text-ink">Clients reported meaningful improvements in severe substance use and mental health symptoms by week 6 of the program.</p>
-        </div>
-        <div class="flex flex-col items-center gap-2 rounded-2xl bg-white px-6 py-8 sm:px-8 sm:py-10">
-          <p class="text-[36px] leading-[1.2] text-brand sm:text-[44px]">8 out of 10</p>
-          <p class="body-text text-ink">Clients were able to maintain full-time employment without needing scheduling changes, indicating our evening program’s suitability for jobholders or working professionals.</p>
-        </div>
-        <div class="flex flex-col items-center gap-2 rounded-2xl bg-white px-6 py-8 sm:px-8 sm:py-10">
-          <p class="text-[36px] leading-[1.2] text-brand sm:text-[44px]">95%</p>
-          <p class="body-text text-ink">95% of our clients said that they were likely to recommend our evening programs to a family member or a friend because of high satisfaction rates.</p>
-        </div>
-      </div>
-    </section>
-
     <!-- ============ HOW WE PERSONALIZE (mint block + checklist) ============ -->
     <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
       <div class="flex flex-col gap-8 rounded-[32px] bg-[#e6f9f7] px-5 py-10 sm:p-12 lg:flex-row lg:items-center lg:gap-10 xl:p-14">
@@ -532,7 +512,7 @@
     <section class="mx-auto w-full max-w-[1440px] px-5 pb-16 sm:px-8 lg:pb-24 xl:px-12 xl:pb-[120px]">
       <div class="flex flex-col items-center gap-12 xl:px-[120px]">
         <div class="flex w-full flex-col gap-6">
-          <h2 class="h2 text-center">NuView is <span class="italic">Fully Accredited</span> and Trusted By</h2>
+          <h2 class="h2 text-center">NuView Treatment Center is <span class="italic">Fully Accredited and Trusted By</span></h2>
           <img src="../assets/line-accr.svg" alt="" class="h-px w-full" />
         </div>
         <!-- Accreditation slider: to add a logo, copy one data-slide block -->
@@ -568,21 +548,21 @@
         <li class="relative flex gap-5 max-md:pb-2 max-md:[&:not(:last-child)]:before:absolute max-md:[&:not(:last-child)]:before:-bottom-8 max-md:[&:not(:last-child)]:before:left-[31px] max-md:[&:not(:last-child)]:before:top-16 max-md:[&:not(:last-child)]:before:w-0.5 max-md:[&:not(:last-child)]:before:bg-brand/25 max-md:[&:not(:last-child)]:before:content-[''] md:flex-col md:items-center md:text-center">
           <span class="relative flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">01</span>
           <div class="flex flex-col gap-2 pt-3 md:gap-5 md:pt-0">
-            <h3 class="font-serif text-[22px] font-medium leading-8 text-[#212321] sm:text-2xl">Reach Out</h3>
+            <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Reach Out</h3>
             <p class="text-base leading-7 text-[#212321]/80 sm:text-[18px]">Reach out to us at <a href="tel:3233077997" class="whitespace-nowrap font-semibold underline hover:text-brand">(323) 307-7997</a>. We are available for you 24/7.</p>
           </div>
         </li>
         <li class="relative flex gap-5 max-md:pb-2 max-md:[&:not(:last-child)]:before:absolute max-md:[&:not(:last-child)]:before:-bottom-8 max-md:[&:not(:last-child)]:before:left-[31px] max-md:[&:not(:last-child)]:before:top-16 max-md:[&:not(:last-child)]:before:w-0.5 max-md:[&:not(:last-child)]:before:bg-brand/25 max-md:[&:not(:last-child)]:before:content-[''] md:flex-col md:items-center md:text-center">
           <span class="relative flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">02</span>
           <div class="flex flex-col gap-2 pt-3 md:gap-5 md:pt-0">
-            <h3 class="font-serif text-[22px] font-medium leading-8 text-[#212321] sm:text-2xl">Psychiatric Evaluation</h3>
+            <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Psychiatric Evaluation</h3>
             <p class="text-base leading-7 text-[#212321]/80 sm:text-[18px]">We conduct a comprehensive psych eval to understand the diagnosis and your needs/goals and refer you to IOP if you need this level of care.</p>
           </div>
         </li>
         <li class="relative flex gap-5 max-md:pb-2 max-md:[&:not(:last-child)]:before:absolute max-md:[&:not(:last-child)]:before:-bottom-8 max-md:[&:not(:last-child)]:before:left-[31px] max-md:[&:not(:last-child)]:before:top-16 max-md:[&:not(:last-child)]:before:w-0.5 max-md:[&:not(:last-child)]:before:bg-brand/25 max-md:[&:not(:last-child)]:before:content-[''] md:flex-col md:items-center md:text-center">
           <span class="relative flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">03</span>
           <div class="flex flex-col gap-2 pt-3 md:gap-5 md:pt-0">
-            <h3 class="font-serif text-[22px] font-medium leading-8 text-[#212321] sm:text-2xl">Begin Healing</h3>
+            <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321]">Begin Healing</h3>
             <p class="text-base leading-7 text-[#212321]/80 sm:text-[18px]">Meet with your clinical team and peers as you begin your journey toward recovery.</p>
           </div>
         </li>

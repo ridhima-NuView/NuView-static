@@ -181,6 +181,9 @@
     <section class="wrap pb-16 pt-4 sm:pt-6 lg:pb-24 xl:pb-[120px] xl:pt-8">
       <div class="relative overflow-hidden rounded-3xl border border-brand/[0.12] bg-gradient-to-r from-[#e2f6f4] to-[#f6fdfc] px-5 py-12 sm:px-10 sm:py-16 lg:rounded-[32px] xl:pl-16 xl:pr-14">
         <div class="relative z-10 mx-auto flex flex-col items-center justify-center gap-6 text-center">
+          <nav aria-label="Breadcrumb" class="rounded-2xl border border-brand/15 bg-white/80 px-4 py-2 text-[13px] leading-5 text-[#212321]/70 sm:rounded-full">
+            <a href="index.html" class="underline hover:text-brand">Home</a><span class="px-1.5" aria-hidden="true">/</span><span aria-current="page">Refer a Veteran</span>
+          </nav>
           <h1 class="font-serif text-[36px] font-normal leading-[46px] text-[#212321] sm:text-5xl sm:leading-[60px] xl:text-[56px] xl:leading-[1.12]"><span class="italic">Refer a Veteran</span> or Service Member</h1>
           <div class="flex max-w-[976px] flex-col gap-3 text-base leading-[1.65] text-[#212321]/85">
             <p>NuView accepts referrals from healthcare professionals for veterans who need outpatient mental health or substance use treatment in Los Angeles.</p>
@@ -235,7 +238,7 @@
           </label>
           <label class="flex items-start gap-3">
             <input type="checkbox" name="sms_consent" class="mt-[3px] size-4 shrink-0 appearance-none rounded border border-ink/30 bg-white checked:border-brand checked:bg-brand checked:bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22><path d=%22M5 10.5l3 3 7-7%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>')] focus:ring-2 focus:ring-brand/20" />
-            <span class="text-xs leading-[18px] text-ink/70">I agree to receive recurring automated text messages at the phone number provided. Msg &amp; data rates may apply. Msg frequency varies. Reply HELP for help and STOP to cancel. View our <a href="https://nuviewtreatment.com/hipaa-policy" target="_blank" rel="noopener" class="font-semibold underline">HIPAA Policy</a> and <a href="privacy-policy.html" class="font-semibold underline">Privacy Policy</a>.</span>
+            <span class="text-xs leading-[18px] text-ink/70">I agree to receive recurring automated text messages at the phone number provided. Msg &amp; data rates may apply. Msg frequency varies. Reply HELP for help and STOP to cancel. View our <a href="hipaa-policy.html" class="font-semibold underline">HIPAA Policy</a> and <a href="privacy-policy.html" class="font-semibold underline">Privacy Policy</a>.</span>
           </label>
           <div class="btn-pair"><button type="submit" class="btn-primary">Submit</button></div>
         </form>
@@ -266,48 +269,45 @@
 
     <!-- ============ WHAT WE ACCEPT (icon cards) ============ -->
     <section class="wrap flex flex-col gap-10 pb-16 lg:pb-24 xl:pb-[120px]">
-      <div class="flex flex-col gap-6">
-        <h2 class="h2 text-[#212321] xl:leading-[1.2]">What We Accept and What We Don’t</h2>
-        <p class="text-base leading-[1.65] text-[#212321]/85">NuView provides outpatient treatment for adults aged 18 and older. Acceptance depends on clinical suitability, applicable authorization, and program availability.</p>
-      </div>
-      <div class="grid gap-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] lg:grid-cols-3">
-        <article class="flex flex-col gap-12 rounded-2xl bg-white p-6">
-          <div class="relative size-12 shrink-0">
-              <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-              <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 9.59% 18.75% 25%"><div class="absolute" style="inset:-2.34% -2.39%"><img src="assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></div></div></div>
-            </div>
-          <div class="flex flex-col gap-4">
-            <h3 class="font-serif text-2xl font-medium leading-8 text-[#262323]">Conditions treated</h3>
-            <p class="body-text text-[#212321]/85 sm:leading-[1.65]">NuView provides outpatient treatment for adults aged 18 and older experiencing mental health conditions, including PTSD, depression, and anxiety; substance use disorders; and co-occurring mental health and substance use concerns. Medication-assisted treatment is available for alcohol and opioid use disorders.</p>
-          </div>
-        </article>
-        <article class="flex flex-col gap-12 rounded-2xl bg-white p-6">
-          <div class="relative size-12 shrink-0">
-              <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-              <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 8.33% 18.99% 25%"><div class="absolute" style="inset:-1.01%"><img src="assets/icon-psychiatry.svg" alt="" class="block size-full max-w-none" /></div></div></div>
-            </div>
-          <div class="flex flex-1 flex-col gap-4">
-            <h3 class="font-serif text-2xl font-medium leading-8 text-[#262323]">Insurance and network participation</h3>
-            <div class="body-text text-[#212321]/85 sm:leading-[1.65] flex flex-col gap-5">
+      <h2 class="h2 text-[#212321] xl:leading-[1.2]">What We Accept and What We Don’t</h2>
+      <div class="flex flex-col items-center gap-8" data-mobile-slider>
+        <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 lg:grid-cols-3 lg:gap-6" data-track>
+          <article class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:14.58% 9.59% 18.75% 25%"><span class="absolute" style="inset:-2.34% -2.39%"><img src="assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Conditions treated</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">NuView provides outpatient treatment for adults aged 18 and older experiencing mental health conditions, including PTSD, depression, and anxiety; substance use disorders; and co-occurring mental health and substance use concerns. Medication-assisted treatment is available for alcohol and opioid use disorders.</p>
+          </article>
+          <article class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:14.58% 8.33% 18.99% 25%"><span class="absolute" style="inset:-1.01%"><img src="assets/icon-psychiatry.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Insurance and network participation</h3>
+            <div class="flex flex-col gap-3 text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">
               <p>NuView is in network with:</p>
               <p>VA Community Care Network through TriWest</p>
               <p>TRICARE West Region</p>
               <p>We also work with commercial insurance plans, subject to verification.</p>
               <p>For VA Community Care, the VA determines eligibility and approves referrals.</p>
             </div>
-            <a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" target="_blank" rel="noopener" class="mt-auto pt-8 text-base font-semibold leading-7 text-brand underline hover:text-brand-dark sm:text-[18px]">Learn more about VA Community Care at NuView</a>
-          </div>
-        </article>
-        <article class="flex flex-col gap-12 rounded-2xl bg-white p-6">
-          <div class="relative size-12 shrink-0">
-              <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-              <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 10.42% 12.5% 14.58%"><div class="absolute" style="inset:-2.14% -2.08%"><img src="assets/principle-dedication.svg" alt="" class="block size-full max-w-none" /></div></div></div>
-            </div>
-          <div class="flex flex-col gap-4">
-            <h3 class="font-serif text-2xl font-medium leading-8 text-[#262323]">When NuView may not be the right fit</h3>
-            <p class="body-text text-[#212321]/85 sm:leading-[1.65]">NuView provides outpatient care and cannot accommodate patients who require residential, inpatient, or 24-hour care. Acceptance depends on clinical suitability, applicable authorization, and program availability.</p>
-          </div>
-        </article>
+            <a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" target="_blank" rel="noopener" class="mt-auto pt-2 text-base font-semibold leading-7 text-brand underline hover:text-brand-dark">Learn more about VA Community Care at NuView</a>
+          </article>
+          <article class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:14.58% 10.42% 12.5% 14.58%"><span class="absolute" style="inset:-2.14% -2.08%"><img src="assets/principle-dedication.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">When NuView may not be the right fit</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">NuView provides outpatient care and cannot accommodate patients who require residential, inpatient, or 24-hour care. Acceptance depends on clinical suitability, applicable authorization, and program availability.</p>
+          </article>
+        </div>
+        <div class="flex gap-4 sm:hidden">
+          <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+          <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
+        </div>
       </div>
     </section>
 
@@ -370,28 +370,28 @@
     <section class="bg-[#f6fdfc] py-16 lg:py-24 xl:py-[120px]">
       <div class="wrap flex flex-col items-center gap-12">
         <div class="flex max-w-[760px] flex-col items-center gap-6 text-center text-[#212321]">
-          <h2 class="h2">Levels of Care We Provide at NuView</h2>
+          <h2 class="h2">Levels of Care We Provide At NuView</h2>
           <p class="body-text">Recommendations are based on the patient’s clinical assessment, treatment needs, and appropriate level of care.</p>
         </div>
         <div class="flex w-full max-w-[1040px] flex-col gap-8">
           <div class="grid gap-6 sm:grid-cols-2">
             <article class="flex flex-col justify-between gap-6 rounded-2xl bg-white p-6 shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-7">
               <div class="flex flex-col gap-4">
-                <h3 class="font-serif text-xl font-medium leading-[1.25] text-[#212321]">Partial Hospitalization Program (PHP)</h3>
-                <p class="text-[15px] leading-[1.5] text-[#212321]/75">A structured, full-day program for those who need intensive support but don’t require 24-hour residential care.</p>
+                <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Partial Hospitalization Program (PHP)</h3>
+                <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">A structured, full-day program for those who need intensive support but don’t require 24-hour residential care.</p>
               </div>
-              <a href="https://nuviewtreatment.com/treatment-programs/partial-hospitalization-program" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more about Partial Hospitalization Program (PHP)</a>
+              <a href="treatment-programs/partial-hospitalization-program.html" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more about Partial Hospitalization Program (PHP)</a>
             </article>
             <article class="flex flex-col justify-between gap-6 rounded-2xl bg-white p-6 shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-7">
               <div class="flex flex-col gap-4">
-                <h3 class="font-serif text-xl font-medium leading-[1.25] text-[#212321]">Intensive Outpatient Program (IOP)</h3>
-                <p class="text-[15px] leading-[1.5] text-[#212321]/75">Structured outpatient treatment with a less intensive schedule than PHP, allowing more flexibility for daily responsibilities.</p>
+                <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Intensive Outpatient Program (IOP)</h3>
+                <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Structured outpatient treatment with a less intensive schedule than PHP, allowing more flexibility for daily responsibilities.</p>
               </div>
-              <a href="https://nuviewtreatment.com/treatment-programs/intensive-outpatient-program" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more about Intensive Outpatient Program (IOP)</a>
+              <a href="treatment-programs/intensive-outpatient-program.html" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more about Intensive Outpatient Program (IOP)</a>
             </article>
           </div>
           <div class="grid gap-6 text-base leading-[1.65] text-[#212321]/85 sm:grid-cols-2 sm:gap-12 sm:text-[17px]">
-            <p>Telehealth is available for eligible California residents, depending on the service and individual circumstances. <a href="https://nuviewtreatment.com/treatment-programs" target="_blank" rel="noopener" class="font-medium text-brand hover:underline">Explore NuView’s treatment programs for additional information</a>.</p>
+            <p>Telehealth is available for eligible California residents, depending on the service and individual circumstances. <a href="treatment-programs.html" class="font-medium text-brand hover:underline">Explore NuView’s treatment programs for additional information</a>.</p>
             <p>If a patient’s needs fall outside the levels of care NuView provides, the team can clarify the limitations so the referring professional can consider appropriate next steps.</p>
           </div>
         </div>
@@ -406,8 +406,8 @@
           <p class="body-text">For questions about referral documentation, insurance, or clinical fit, contact the admissions team.</p>
         </div>
         <div class="btn-pair relative z-10 sm:justify-center">
-          <a href="tel:3233077997" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" />Call Admissions</a>
-          <a href="#referral-form" class="btn-outline-white"><img src="assets/icon-send-white.svg" alt="" class="size-4 -scale-x-100" />Submit a Referral</a>
+          <a href="#referral-form" class="btn-white"><img src="assets/icon-send-dark.svg" alt="" class="size-4 -scale-x-100" />Submit a Referral</a>
+          <a href="tel:3233077997" class="btn-outline-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100 brightness-0 invert" />Call Admissions</a>
         </div>
         <!-- Decorative brand mark + glow -->
         <div class="pointer-events-none absolute right-[80px] top-[70px] size-[300px] -translate-y-1/2 translate-x-1/2 rotate-[21.29deg] sm:right-[130px] sm:top-[100px] sm:h-[461px] sm:w-[460px]" aria-hidden="true">

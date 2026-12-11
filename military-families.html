@@ -181,7 +181,10 @@
     <section class="wrap pb-16 pt-4 sm:pt-6 lg:pb-24 xl:pb-[120px] xl:pt-8">
       <div class="relative overflow-hidden rounded-3xl border border-brand/[0.12] bg-gradient-to-r from-[#e2f6f4] to-[#f6fdfc] px-5 py-12 sm:px-10 sm:py-16 lg:rounded-[32px] xl:pl-16 xl:pr-14">
         <div class="relative z-10 mx-auto flex max-w-[1160px] flex-col items-center gap-6 text-center">
-          <h1 class="font-serif text-[36px] font-normal leading-[1.2] text-[#212321] sm:text-5xl xl:text-[56px] xl:leading-[1.12]">Mental Health &amp; Addiction Treatment for <span class="italic">Military Spouses and Families</span></h1>
+          <nav aria-label="Breadcrumb" class="rounded-2xl sm:rounded-full border border-brand/15 bg-white/80 px-4 py-2 text-[13px] leading-5 text-[#212321]/70">
+            <a href="index.html" class="underline hover:text-brand">Home</a><span class="px-1.5" aria-hidden="true">/</span><span aria-current="page">Mental Health &amp; Addiction Treatment</span>
+          </nav>
+          <h1 class="font-serif text-[36px] font-normal leading-[46px] text-[#212321] sm:text-5xl sm:leading-[1.2] xl:text-[56px] xl:leading-[1.12]">Mental Health &amp; Addiction Treatment for <span class="italic">Military Spouses and Families</span></h1>
           <div class="flex flex-col gap-3 text-base leading-[1.65] text-[#212321]/85">
             <p>Military life can affect the entire family, from managing time apart and frequent moves to navigating relationship changes and personal stress. If you're a military spouse or adult family member looking for support, NuView offers outpatient mental health and substance use treatment in Los Angeles.</p>
             <p>NuView is in network for the TRICARE West Region through TriWest, subject to your specific plan and any applicable referral or authorization requirements. You can reach out for yourself or explore treatment options for a family member.</p>
@@ -211,7 +214,7 @@
       <div class="wrap flex flex-col items-start gap-6 py-12 sm:flex-row sm:items-center sm:gap-10 sm:py-16 xl:py-20">
         <span class="flex size-[72px] shrink-0 items-center justify-center rounded-full bg-white sm:size-[88px]"><img src="assets/vet-crisis-shield.svg" alt="" class="size-[34px] sm:size-[41px]" /></span>
         <div class="flex flex-1 flex-col gap-3.5 text-white/80">
-          <h2 class="font-serif text-[28px] leading-[1.15] sm:text-[32px]">Need <span class="italic">Immediate Help?</span></h2>
+          <h2 class="font-serif text-[28px] leading-[38px] sm:text-[32px] sm:leading-[1.15]">Need <span class="italic">Immediate Help?</span></h2>
           <p class="text-base leading-[26px] sm:text-[18px] sm:leading-[30px]">Call the Veterans Crisis Line: dial <a href="tel:988" class="text-white underline">988, then press 1</a>, or text <a href="sms:838255" class="text-white underline">838255</a>. Free, confidential, 24/7. In an emergency, call <a href="tel:911" class="text-white underline">911</a>.</p>
         </div>
       </div>
@@ -226,46 +229,44 @@
           <p>The relationships that may qualify include:</p>
         </div>
       </div>
-      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12">
-          <div class="relative size-12 shrink-0">
-            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 9.58% 18.75% 25%"><div class="absolute" style="inset:-2.34% -2.39%"><img src="assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+      <div class="flex flex-col items-center gap-8" data-mobile-slider>
+        <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 lg:grid-cols-4 lg:gap-6" data-track>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:14.58% 9.58% 18.75% 25%"><span class="absolute" style="inset:-2.34% -2.39%"><img src="assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Spouses</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Married spouses who meet TRICARE eligibility requirements.</p>
           </div>
-          <div class="flex flex-col gap-4 text-[#262323]">
-            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Spouses</h3>
-            <p class="text-base leading-[1.6] sm:text-[18px] sm:leading-7">Married spouses who meet TRICARE eligibility requirements.</p>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:14.58% 8.33% 18.99% 25%"><span class="absolute" style="inset:-1.01%"><img src="assets/icon-psychiatry.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Children and adult dependents</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Eligible biological children, adopted children, stepchildren, and other dependents who meet the program's eligibility criteria.</p>
+          </div>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:20.83% 10.42%"><span class="absolute" style="inset:-2.68% -1.97%"><img src="assets/ins-who-member.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Families of military retirees</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Eligible spouses and dependent children of retired service members.</p>
+          </div>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><span class="absolute" style="inset:14.58% 10.42% 12.5% 14.58%"><span class="absolute" style="inset:-2.14% -2.08%"><img src="assets/dd-self-confidence.svg" alt="" class="block size-full max-w-none" /></span></span></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">National Guard and Reserve families</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Eligible spouses and dependent children of qualifying Guard and Reserve members.</p>
           </div>
         </div>
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12">
-          <div class="relative size-12 shrink-0">
-            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 8.33% 18.99% 25%"><div class="absolute" style="inset:-1.01%"><img src="assets/icon-psychiatry.svg" alt="" class="block size-full max-w-none" /></div></div></div>
-          </div>
-          <div class="flex flex-col gap-4 text-[#262323]">
-            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Children and adult dependents</h3>
-            <p class="text-base leading-[1.6] sm:text-[18px] sm:leading-7">Eligible biological children, adopted children, stepchildren, and other dependents who meet the program's eligibility criteria.</p>
-          </div>
-        </div>
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12">
-          <div class="relative size-12 shrink-0">
-            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:20.83% 10.42%"><div class="absolute" style="inset:-2.68% -1.97%"><img src="assets/ins-who-member.svg" alt="" class="block size-full max-w-none" /></div></div></div>
-          </div>
-          <div class="flex flex-col gap-4 text-[#262323]">
-            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Families of military retirees</h3>
-            <p class="text-base leading-[1.6] sm:text-[18px] sm:leading-7">Eligible spouses and dependent children of retired service members.</p>
-          </div>
-        </div>
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12">
-          <div class="relative size-12 shrink-0">
-            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 10.42% 12.5% 14.58%"><div class="absolute" style="inset:-2.14% -2.08%"><img src="assets/dd-self-confidence.svg" alt="" class="block size-full max-w-none" /></div></div></div>
-          </div>
-          <div class="flex flex-col gap-4 text-[#262323]">
-            <h3 class="font-serif text-2xl font-medium capitalize leading-8">National Guard and Reserve families</h3>
-            <p class="text-base leading-[1.6] sm:text-[18px] sm:leading-7">Eligible spouses and dependent children of qualifying Guard and Reserve members.</p>
-          </div>
+        <div class="flex gap-4 sm:hidden">
+          <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+          <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
         </div>
       </div>
       <div class="flex flex-col items-center gap-6">
@@ -273,7 +274,7 @@
         <div class="flex w-full flex-col items-start gap-6 rounded-2xl bg-[#284244] px-5 py-8 sm:flex-row sm:items-center sm:gap-10 sm:px-12 sm:py-10">
           <span class="flex size-[72px] shrink-0 items-center justify-center rounded-full bg-white sm:size-[88px]"><img src="assets/mf-help-circle.svg" alt="" class="size-[34px] sm:size-[41px]" /></span>
           <div class="flex flex-1 flex-col gap-3.5 text-white/80">
-            <h3 class="font-serif text-[28px] leading-[1.15] sm:text-[32px]">Not sure if you're <span class="italic">eligible?</span></h3>
+            <h3 class="font-serif text-[28px] leading-[38px] sm:text-[32px] sm:leading-[1.15]">Not sure if you're <span class="italic">eligible?</span></h3>
             <p class="text-base leading-[26px] sm:text-[18px] sm:leading-[30px]">Check your status through <a href="https://www.tricare.mil/Plans/Eligibility" target="_blank" rel="noopener" class="underline hover:text-white">TRICARE's eligibility information</a> or contact our admissions team to learn more about using your benefits at NuView.</p>
           </div>
         </div>
@@ -293,10 +294,10 @@
             <li><a href="https://nuviewtreatment.com/group-therapy/family-systems-therapy" target="_blank" rel="noopener" class="font-semibold underline hover:text-brand">Family Therapy:</a> Support for family relationships and communication.</li>
             <li><a href="group-therapy.html" class="font-semibold underline hover:text-brand">Group Therapy:</a> Peer support facilitated by a clinician.</li>
             <li><a href="medical-services.html" class="font-semibold underline hover:text-brand">Medical Services:</a> Oversight from a psychiatric provider and clinical team as part of your care.</li>
-            <li><a href="https://nuviewtreatment.com/case-management" target="_blank" rel="noopener" class="font-semibold underline hover:text-brand">Case Management:</a> Help coordinating treatment and accessing resources.</li>
+            <li><a href="case-management.html" class="font-semibold underline hover:text-brand">Case Management:</a> Help coordinating treatment and accessing resources.</li>
           </ul>
-          <p>Therapy and substance use treatment at NuView is provided through our structured outpatient programs, <a href="https://nuviewtreatment.com/treatment-programs/partial-hospitalization-program" target="_blank" rel="noopener" class="underline hover:text-brand">Partial Hospitalization Programs (PHP)</a> and <a href="https://nuviewtreatment.com/treatment-programs/intensive-outpatient-program" target="_blank" rel="noopener" class="underline hover:text-brand">Intensive Outpatient Program (IOP)</a>, with <a href="https://nuviewtreatment.com/treatment-programs/telehealth" target="_blank" rel="noopener" class="underline hover:text-brand">telehealth</a> for eligible California residents.</p>
-          <p class="pt-3">If you're seeking care specifically for yourself, explore <a href="https://nuviewtreatment.com/tricare-mental-health-treatment" target="_blank" rel="noopener" class="underline hover:text-brand">TRICARE mental health treatment</a> or <a href="https://nuviewtreatment.com/tricare-rehab" target="_blank" rel="noopener" class="underline hover:text-brand">TRICARE drug and alcohol treatment</a> options at NuView.</p>
+          <p>Therapy and substance use treatment at NuView is provided through our structured outpatient programs, <a href="treatment-programs/partial-hospitalization-program.html" class="underline hover:text-brand">Partial Hospitalization Programs (PHP)</a> and <a href="treatment-programs/intensive-outpatient-program.html" class="underline hover:text-brand">Intensive Outpatient Program (IOP)</a>, with <a href="treatment-programs/telehealth.html" class="underline hover:text-brand">telehealth</a> for eligible California residents.</p>
+          <p class="pt-3">If you're seeking care specifically for yourself, explore <a href="tricare-mental-health-treatment.html" class="underline hover:text-brand">TRICARE mental health treatment</a> or <a href="tricare-rehab.html" class="underline hover:text-brand">TRICARE drug and alcohol treatment</a> options at NuView.</p>
         </div>
       </div>
       <img src="assets/military-family.jpg" alt="Smiling man with a woman behind him outdoors" class="aspect-[560/710] w-full shrink-0 rounded-3xl object-cover sm:aspect-[4/3] lg:aspect-auto lg:w-[42%] xl:w-[560px]" loading="lazy" />
@@ -308,29 +309,28 @@
         <h2 class="h2">Relationship and Family Challenges <span class="italic">During Military Life</span></h2>
         <p class="body-text">Military transitions can change how families communicate, divide responsibilities, and stay connected. Some common challenges include:</p>
       </div>
-      <div class="flex flex-col gap-6">
-        <h3 class="text-sm font-medium uppercase leading-[1.5] tracking-[1.4px] text-brand">Common challenges</h3>
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
-          <div class="flex flex-col gap-4 rounded-2xl bg-white p-5 sm:p-7">
-            <span class="block size-12 sm:size-14"><img src="assets/mf-clock.svg" alt="" class="m-1 size-10" /></span>
-            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Time apart</h3>
-            <p class="text-[15px] leading-[1.5] text-[#212321]/75">Deployment or extended separations can make it harder for couples to maintain closeness and adjust to being together again.</p>
+      <div class="flex flex-col items-center gap-8" data-mobile-slider>
+        <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 lg:grid-cols-4 lg:gap-6" data-track>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Time apart</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Deployment or extended separations can make it harder for couples to maintain closeness and adjust to being together again.</p>
           </div>
-          <div class="flex flex-col gap-4 rounded-2xl bg-white p-5 sm:p-7">
-            <span class="block size-12 sm:size-14"><img src="assets/mf-truck.svg" alt="" class="m-1 size-10" /></span>
-            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Frequent relocations</h3>
-            <p class="text-[15px] leading-[1.5] text-[#212321]/75">PCS moves can disrupt support networks, routines, and family stability.</p>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Frequent relocations</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">PCS moves can disrupt support networks, routines, and family stability.</p>
           </div>
-          <div class="flex flex-col gap-4 rounded-2xl bg-white p-5 sm:p-7">
-            <span class="block size-12 sm:size-14"><img src="assets/mf-roles.svg" alt="" class="m-1 size-10" /></span>
-            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Changing family roles</h3>
-            <p class="text-[15px] leading-[1.5] text-[#212321]/75">A spouse or family member may take on additional responsibilities during a deployment, creating tension when routines change again.</p>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Changing family roles</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">A spouse or family member may take on additional responsibilities during a deployment, creating tension when routines change again.</p>
           </div>
-          <div class="flex flex-col gap-4 rounded-2xl bg-white p-5 sm:p-7">
-            <span class="block size-12 sm:size-14"><img src="assets/mf-chat.svg" alt="" class="m-1 size-10" /></span>
-            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Communication difficulties</h3>
-            <p class="text-[15px] leading-[1.5] text-[#212321]/75">Stress and different expectations can lead to recurring arguments or make it harder to discuss emotional needs.</p>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Communication difficulties</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Stress and different expectations can lead to recurring arguments or make it harder to discuss emotional needs.</p>
           </div>
+        </div>
+        <div class="flex gap-4 sm:hidden">
+          <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+          <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
         </div>
       </div>
       <div class="flex flex-col gap-7 text-base leading-[1.6] text-[#212321] sm:text-[18px]">
@@ -344,7 +344,7 @@
       <div class="wrap flex flex-col items-start gap-6 py-12 sm:flex-row sm:items-center sm:gap-10 sm:py-16 xl:py-20">
         <span class="flex size-[72px] shrink-0 items-center justify-center rounded-full bg-white sm:size-[88px]"><img src="assets/mf-receipt.svg" alt="" class="size-[34px] sm:size-[41px]" /></span>
         <div class="flex flex-1 flex-col gap-3.5 text-white/80">
-          <h2 class="font-serif text-[28px] leading-[1.15] sm:text-[32px]">What to Expect: <span class="italic">Costs &amp; Copays</span></h2>
+          <h2 class="font-serif text-[28px] leading-[38px] sm:text-[32px] sm:leading-[1.15]">What to Expect: <span class="italic">Costs &amp; Copays</span></h2>
           <div class="flex flex-col gap-3 text-base leading-[26px] sm:text-[18px] sm:leading-[30px]">
             <p>Your out-of-pocket costs depend on your TRICARE plan, beneficiary status, network requirements, and the type of treatment you receive. Deductibles, copays, and other cost-sharing requirements may differ between beneficiaries.</p>
             <p>Our admissions team can verify your benefits and explain the costs that may apply before treatment begins, so you have a clearer understanding of your options.</p>

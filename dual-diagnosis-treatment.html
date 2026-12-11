@@ -192,6 +192,9 @@
           <img src="assets/hero-mark.svg" alt="" class="block size-full max-w-none" />
         </div>
       </div>
+      <nav aria-label="Breadcrumb" class="mt-4 w-fit rounded-2xl border border-brand/15 bg-white/80 px-4 py-2 text-[13px] leading-5 text-[#212321]/70 sm:rounded-full">
+        <a href="index.html" class="underline hover:text-brand">Home</a><span class="px-1.5" aria-hidden="true">/</span><span aria-current="page" class="text-[#212321]">Dual Diagnosis Treatment</span>
+      </nav>
     </section>
 
     <!-- ============ RECLAIM YOUR WHOLE SELF (image + text) ============ -->
@@ -200,7 +203,7 @@
         <img src="assets/medical-benefits.jpg" alt="Smiling couple celebrating together in a bright room" class="aspect-[480/512] w-full shrink-0 rounded-2xl object-cover sm:aspect-[4/3] lg:aspect-[480/512] lg:w-[42%] xl:w-[480px]" />
         <div class="flex flex-col gap-5 sm:gap-6">
           <h2 class="h2 text-[#212321]">Reclaim Your <span class="italic">Whole Self</span></h2>
-          <p class="font-serif text-2xl font-medium italic leading-[1.35] text-brand sm:text-[32px] sm:leading-[42px]">“Healing begins when we understand that we are more than the challenges we face</p>
+          <p class="font-serif text-2xl font-medium italic leading-[1.35] text-brand sm:text-[32px] sm:leading-[42px]">“Healing begins when we understand that we are more than the challenges we face.”</p>
           <div class="flex flex-col gap-4 text-base leading-[1.65] text-[#212321]/85 sm:text-[17px]">
             <p>When mental health challenges and substance use occur together, it can feel difficult to understand what is really going on.</p>
             <p>Anxiety, depression, trauma, or other mental health symptoms may influence substance use, while ongoing substance use can also make mental health symptoms more difficult to manage. You may feel caught between the two, unsure of which concern to address first.</p>
@@ -218,7 +221,7 @@
         <div class="flex flex-col gap-6 sm:overflow-hidden sm:rounded-[32px] sm:px-8 lg:rounded-[48px] xl:px-12">
           <div class="flex flex-col items-center gap-5 text-center text-[#212321]">
             <h2 class="font-serif text-[28px] leading-[38px] tracking-[-0.56px] sm:text-[40px] sm:leading-[50px] xl:text-[48px] xl:leading-[54px] xl:tracking-[-0.96px]">Need Someone To <span class="italic">Talk To</span>?</h2>
-            <p class="body-text">A simple, confidential conversation can be the beginning of healing.</p>
+            <p class="body-text">No matter what you are going through, we are here for you. Reach out today.</p>
           </div>
 
           <div class="flex flex-col gap-8 lg:flex-row lg:items-stretch lg:gap-10 xl:gap-14">
@@ -298,29 +301,37 @@
       </div>
     </section>
 
-    <!-- ============ WHY NUVIEW (feature cards) ============ -->
+    <!-- ============ WHY NUVIEW (standard icon cards; mobile slider) ============ -->
     <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
-      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
-        <div class="flex flex-col gap-4 rounded-2xl bg-white p-5 sm:p-7">
-          <span class="block size-12 sm:size-14"><img src="assets/dd-heart.svg" alt="" class="m-1 size-10" /></span>
-          <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Whole Person Care</h3>
-          <p class="text-[15px] leading-[1.5] text-[#212321]/75">We use holistic, evidence-based interventions to heal you from mind, body, and spirit - the whole you.</p>
+      <!-- Mobile: swipeable full-width cards with arrows (js/sliders.js [data-mobile-slider]). sm and up: grid. -->
+      <div class="flex w-full flex-col items-center gap-8" data-mobile-slider>
+      <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 md:grid-cols-3 lg:gap-6" data-track>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/dd-heart-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Whole Person Care</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">We use holistic, evidence-based interventions to heal you from mind, body, and spirit - the whole you.</p>
         </div>
-        <div class="flex flex-col gap-4 rounded-2xl bg-white p-5 sm:p-7">
-          <span class="block size-12 sm:size-14"><img src="assets/prog-tele.svg" alt="" class="m-1 size-10" /></span>
-          <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Cutting-Edge Technology</h3>
-          <p class="text-[15px] leading-[1.5] text-[#212321]/75">We complement traditional approaches with the cutting-edge advancements in the field of mental health for a well-rounded recovery.</p>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/prog-tele-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Cutting-Edge Technology</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">We complement traditional approaches with the cutting-edge advancements in the field of mental health for a well-rounded recovery.</p>
         </div>
-        <div class="flex flex-col gap-4 rounded-2xl bg-white p-5 sm:p-7">
-          <span class="block size-12 sm:size-14"><img src="assets/svc-group.svg" alt="" class="m-1 size-10" /></span>
-          <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Expert Care Team</h3>
-          <p class="text-[15px] leading-[1.5] text-[#212321]/75">Our expert team brings years of training and experience to your care - we have carefully selected the best of the best for you.</p>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9 sm:col-span-2 md:col-span-1">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/svc-group-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Expert Care Team</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Our expert team brings years of training and experience to your care - we have carefully selected the best of the best for you.</p>
         </div>
-        <div class="flex flex-col gap-4 rounded-2xl bg-white p-5 sm:p-7">
-          <span class="block size-12 sm:size-14"><img src="assets/dd-trend.svg" alt="" class="m-1 size-10" /></span>
-          <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Tangible Outcomes</h3>
-          <p class="text-[15px] leading-[1.5] text-[#212321]/75">More than <span class="font-semibold">90%</span> of our clients report meaningful improvements in their most severe mental health symptoms after completing our outpatient mental health programs.</p>
-        </div>
+      </div>
+      <div class="flex gap-4 sm:hidden"><button class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button><button class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button></div>
       </div>
     </section>
 
@@ -408,7 +419,7 @@
               <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/dd-sud-alcohol.svg" alt="" class="block size-full max-w-none" /></div>
             </div>
-          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Alcohol Use Disorder</h3>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321] sm:text-[32px] sm:leading-10">Alcohol Use Disorder</h3>
           <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">Alcohol use disorder can make it difficult to control drinking even when it begins affecting your health, relationships, or daily life. In 2024, an estimated <a href="https://www.niaaa.nih.gov/alcohols-effects-health/alcohol-topics/alcohol-facts-and-statistics/alcohol-use-disorder-aud-united-states-age-groups-and-demographic-characteristics" target="_blank" rel="noopener" class="underline hover:text-brand">27.1 million U.S. adults</a> had alcohol use disorder in the past year.</p>
         </div>
         <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
@@ -422,7 +433,7 @@
               <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/dd-sud-opioid.svg" alt="" class="block size-full max-w-none" /></div>
             </div>
-          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Opioid Use Disorder</h3>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321] sm:text-[32px] sm:leading-10">Opioid Use Disorder</h3>
           <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">Opioid use disorder can develop with prescription opioids, heroin, fentanyl, and other opioids. At NuView, we address opioid use alongside co-occurring mental health concerns when both are present.</p>
         </div>
         <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
@@ -436,7 +447,7 @@
               <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/dd-sud-cannabis.svg" alt="" class="block size-full max-w-none" /></div>
             </div>
-          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Cannabis Use Disorder</h3>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321] sm:text-[32px] sm:leading-10">Cannabis Use Disorder</h3>
           <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">Cannabis use disorder can make it difficult to control cannabis use even when it begins affecting daily life. The CDC estimates that <a href="https://www.cdc.gov/cannabis/health-effects/cannabis-use-disorder.html" target="_blank" rel="noopener" class="underline hover:text-brand">about 3 in 10 people who use cannabis</a> develop cannabis use disorder.</p>
         </div>
         <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
@@ -450,7 +461,7 @@
               <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/dd-sud-stimulant.svg" alt="" class="block size-full max-w-none" /></div>
             </div>
-          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Stimulant Use Disorder</h3>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321] sm:text-[32px] sm:leading-10">Stimulant Use Disorder</h3>
           <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">Stimulants such as cocaine and methamphetamine can affect mood, sleep, energy, and mental health. At NuView, we address stimulant use alongside co-occurring mental health concerns as part of a personalized treatment plan.</p>
         </div>
         <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
@@ -464,7 +475,7 @@
               <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/dd-sud-benzo.svg" alt="" class="block size-full max-w-none" /></div>
             </div>
-          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Benzodiazepine Use Disorder</h3>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321] sm:text-[32px] sm:leading-10">Benzodiazepine Use Disorder</h3>
           <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">Benzodiazepines such as Xanax and Valium can become difficult to control or stop for some people. At NuView, treatment considers both substance use and co-occurring mental health needs.</p>
         </div>
         <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
@@ -478,7 +489,7 @@
               <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:11.67% 13.33% 13.33% 18.75%"><div class="absolute" style="inset:-2.08% -2.3%"><img src="assets/icon-assessment.svg" alt="" class="block size-full max-w-none" /></div></div></div>
             </div>
-          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Other Substance Use Concerns</h3>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321] sm:text-[32px] sm:leading-10">Other Substance Use Concerns</h3>
           <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">Substance use does not always fit neatly into one category. Our team can evaluate your substance use and mental health concerns to determine an appropriate approach to care.</p>
         </div>
       </div>
@@ -562,79 +573,83 @@
           <p>Here’s what you can actually expect when you begin dual diagnosis treatment at NuView.</p>
         </div>
       </div>
-      <div class="flex w-full flex-col gap-6">
-        <h3 class="text-sm font-medium uppercase leading-[1.5] tracking-[1.4px] text-brand">Our Behavioral Health Programs</h3>
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
-          <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
-            <div class="flex flex-col gap-4">
-              <span class="block size-12 sm:size-14"><img src="assets/prog-php.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Partial Hospitalization Program</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">A structured, full-day program for people who need intensive support but not 24-hour residential care.</p>
-            </div>
-            <a href="https://nuviewtreatment.com/treatment-programs/partial-hospitalization-program" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
-          </div>
-          <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
-            <div class="flex flex-col gap-4">
-              <span class="block size-12 sm:size-14"><img src="assets/prog-iop.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Intensive Outpatient Program</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">Fewer weekly hours than PHP, designed to fit around work, school or family obligations.</p>
-            </div>
-            <a href="https://nuviewtreatment.com/treatment-programs/intensive-outpatient-program" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
-          </div>
-          <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
-            <div class="flex flex-col gap-4">
-              <span class="block size-12 sm:size-14"><img src="assets/prog-evening.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Evening Track</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">Structured evening care that supports recovery while allowing you to maintain your daily routine.</p>
-            </div>
-            <a href="https://nuviewtreatment.com/treatment-programs/evening-iop" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
-          </div>
-          <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
-            <div class="flex flex-col gap-4">
-              <span class="block size-12 sm:size-14"><img src="assets/prog-tele.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Telehealth Services</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">Virtual sessions for eligible California residents, for added flexibility and access.</p>
-            </div>
-            <a href="https://nuviewtreatment.com/treatment-programs/telehealth" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
-          </div>
+      <!-- Mobile: swipeable full-width cards with arrows (js/sliders.js [data-mobile-slider]). sm and up: grid. -->
+      <div class="flex w-full flex-col items-center gap-8" data-mobile-slider>
+      <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 lg:grid-cols-4 lg:gap-6" data-track>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/prog-php-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Partial Hospitalization Program</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">A structured, full-day program for people who need intensive support but not 24-hour residential care.</p>
+          <a href="treatment-programs/partial-hospitalization-program.html" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+        </div>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/prog-iop-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Intensive Outpatient Program</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Fewer weekly hours than PHP, designed to fit around work, school or family obligations.</p>
+          <a href="treatment-programs/intensive-outpatient-program.html" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+        </div>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/prog-evening-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Evening Track</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Structured evening care that supports recovery while allowing you to maintain your daily routine.</p>
+          <a href="treatment-programs/evening-iop.html" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+        </div>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/prog-tele-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Telehealth Services</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Virtual sessions for eligible California residents, for added flexibility and access.</p>
+          <a href="treatment-programs/telehealth.html" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+        </div>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/svc-individual-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Individual Therapy</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">One-on-one sessions with a licensed therapist.</p>
+          <a href="https://nuviewtreatment.com/individual-therapy" target="_blank" rel="noopener" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+        </div>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/svc-group-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Group Therapy</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Peer support facilitated by a clinician.</p>
+          <a href="group-therapy.html" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+        </div>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/svc-case-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Case Management</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Coordinated support connecting you with the right resources throughout treatment.</p>
+          <a href="case-management.html" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+        </div>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/svc-medical-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Medical Services</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Oversight from a psychiatric provider and clinical team as part of your care.</p>
+          <a href="medical-services.html" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
         </div>
       </div>
-      <div class="flex w-full flex-col gap-6">
-        <h3 class="text-sm font-medium uppercase leading-[1.5] tracking-[1.4px] text-brand">Our Core Services</h3>
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
-          <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
-            <div class="flex flex-col gap-4">
-              <span class="block size-12 sm:size-14"><img src="assets/svc-individual.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Individual Therapy</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">One-on-one sessions with a licensed therapist.</p>
-            </div>
-            <a href="https://nuviewtreatment.com/individual-therapy" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
-          </div>
-          <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
-            <div class="flex flex-col gap-4">
-              <span class="block size-12 sm:size-14"><img src="assets/svc-group.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Group Therapy</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">Peer support facilitated by a clinician.</p>
-            </div>
-            <a href="https://nuviewtreatment.com/group-therapy" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
-          </div>
-          <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
-            <div class="flex flex-col gap-4">
-              <span class="block size-12 sm:size-14"><img src="assets/svc-case.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Case Management</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">Coordinated support connecting you with the right resources throughout treatment.</p>
-            </div>
-            <a href="https://nuviewtreatment.com/case-management" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
-          </div>
-          <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
-            <div class="flex flex-col gap-4">
-              <span class="block size-12 sm:size-14"><img src="assets/svc-medical.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Medical Services</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">Oversight from a psychiatric provider and clinical team as part of your care.</p>
-            </div>
-            <a href="medical-services.html" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
-          </div>
-        </div>
+      <div class="flex gap-4 sm:hidden"><button class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button><button class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button></div>
       </div>
       <div class="flex flex-col items-center gap-6 text-center">
         <p class="body-text text-[#212321]">All of NuView’s treatment options are covered by your insurance.</p>
@@ -685,21 +700,21 @@
         <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
           <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">01</span>
           <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
-            <h3 class="font-serif text-[26px] leading-[1.25] text-[#212321]">Reach Out</h3>
+            <h3 class="font-serif text-2xl leading-[1.25] text-[#212321] sm:text-[26px]">Reach Out</h3>
             <p class="text-base leading-[1.6] text-[#212321]/80 sm:text-[18px]">Reach out to us at <a href="tel:3233077997" class="font-semibold underline hover:text-brand">(323) 307-7997</a>. We are available for you 24/7.</p>
           </div>
         </li>
         <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
           <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">02</span>
           <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
-            <h3 class="font-serif text-[26px] leading-[1.25] text-[#212321]">Personalized Treatment Plan</h3>
+            <h3 class="font-serif text-2xl leading-[1.25] text-[#212321] sm:text-[26px]">Personalized Treatment Plan</h3>
             <p class="text-base leading-[1.6] text-[#212321]/80 sm:text-[18px]">After conducting a comprehensive psych eval and understanding your recovery needs/goals, we create your personalized treatment plan in collaboration with you.</p>
           </div>
         </li>
         <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
           <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">03</span>
           <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
-            <h3 class="font-serif text-[26px] leading-[1.25] text-[#212321]">Begin Healing</h3>
+            <h3 class="font-serif text-2xl leading-[1.25] text-[#212321] sm:text-[26px]">Begin Healing</h3>
             <p class="text-base leading-[1.6] text-[#212321]/80 sm:text-[18px]">Meet with your clinical team and peers within just 24 hours to begin your journey toward recovery and a brighter future.</p>
           </div>
         </li>
@@ -711,7 +726,6 @@
       <div class="relative flex flex-col items-center gap-10 overflow-hidden rounded-2xl bg-brand px-6 py-12 sm:p-12 xl:gap-12 xl:px-12 xl:py-20">
         <div class="flex max-w-[1184px] flex-col items-center gap-6 text-center text-white">
           <h2 class="h2">Ready to Begin Your <span class="italic">Recovery Journey?</span></h2>
-          <p class="body-text">Your healing begins with a simple call. Our admissions team is available 24/7 to help you understand your options.</p>
         </div>
         <div class="btn-pair relative z-10 sm:justify-center">
           <a href="tel:3233077997" class="btn-white"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" />Speak To Us Today!</a>

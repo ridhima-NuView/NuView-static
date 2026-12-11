@@ -182,7 +182,7 @@
       <div class="relative overflow-hidden rounded-3xl border border-brand/[0.12] bg-gradient-to-r from-[#e2f6f4] to-[#f6fdfc] px-5 py-12 sm:px-10 sm:py-16 lg:rounded-[32px] xl:pl-16 xl:pr-14">
         <div class="relative z-10 mx-auto flex flex-col items-center justify-center gap-6 text-center xl:min-h-[452px]">
           <h1 class="font-serif text-[36px] font-normal leading-[46px] text-ink sm:text-5xl sm:leading-[60px] xl:text-[60px] xl:leading-[76px]">Medical <span class="italic">Services</span></h1>
-          <p class="body-text max-w-[1040px] text-ink">Recovery begins with the right care. NuView’s comprehensive medical services ensure your healing at every step of the way - whether you are just beginning treatment or continuing with your recovery, our team is here to provide the medical advice and care you need, all in one place.</p>
+          <p class="body-text max-w-[1040px] text-ink">Recovery begins with the right care. NuView’s comprehensive medical services ensure your healing at every step of the way.</p>
           <div class="btn-pair pt-5 sm:justify-center sm:gap-4">
             <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a>
             <a href="insurance.html#verify-insurance" class="btn-outline"><img src="assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a>
@@ -221,56 +221,63 @@
         <a href="https://nuviewtreatment.com/medical-services/preventive-medicine" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full border border-brand/[0.18] bg-brand/[0.06] px-3.5 py-2 text-sm leading-normal text-[#212321] transition-colors hover:border-brand hover:bg-brand/10 sm:px-[18px] sm:py-2.5 sm:text-[15px]">Preventive medicine<img src="assets/ins-pill-arrow.svg" alt="" class="size-3.5" /></a>
       </div>
       <p class="text-center text-base leading-[1.65] text-[#212321]/85 sm:text-[17px]">We offer new standards of medicine for optimal mental and behavioral health. Our medical services are specialized and personalized for your recovery and well-being. Some of these services are discussed below:</p>
-      <div class="grid w-full gap-4 sm:grid-cols-2 lg:grid-cols-6 lg:gap-6">
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12 lg:col-span-2">
-          <div class="relative size-12 shrink-0">
-              <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-              <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 9.58% 18.75% 25%"><div class="absolute" style="inset:-2.34% -2.39%"><img src="assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+      <!-- Mobile: swipeable full-width cards with arrows (js/sliders.js [data-mobile-slider]). sm and up: grid. -->
+      <div class="flex w-full flex-col items-center gap-8" data-mobile-slider>
+      <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 lg:grid-cols-6 lg:gap-6" data-track>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9 lg:col-span-2">
+          <div class="relative size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:14.58% 9.58% 18.75% 25%"><div class="absolute" style="inset:-2.34% -2.39%"><img src="assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></div></div></div>
             </div>
           <div class="flex flex-col gap-4">
-            <h3 class="font-serif text-2xl font-medium leading-8 text-ink">Primary Care: Your Trusted Healthcare Partner</h3>
-            <p class="text-base leading-[1.6] text-[#262323] sm:text-[18px] sm:leading-7">Primary care serves as your first point of contact when seeking medical services. Our primary care specialists provide effective medical care and build the foundation for your comprehensive healing journey.</p>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Primary Care: Your Trusted Healthcare Partner</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Primary care serves as your first point of contact when seeking medical services. Our primary care specialists provide effective medical care and build the foundation for your comprehensive healing journey.</p>
           </div>
         </div>
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12 lg:col-span-2">
-          <div class="relative size-12 shrink-0">
-              <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-              <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 8.33% 18.99% 25%"><div class="absolute" style="inset:-1.01%"><img src="assets/ins-plan-ppo.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9 lg:col-span-2">
+          <div class="relative size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:14.58% 8.33% 18.99% 25%"><div class="absolute" style="inset:-1.01%"><img src="assets/ins-plan-ppo.svg" alt="" class="block size-full max-w-none" /></div></div></div>
             </div>
           <div class="flex flex-col gap-4">
-            <h3 class="font-serif text-2xl font-medium leading-8 text-ink">Psychiatry: Expert Mental Health Support</h3>
-            <p class="text-base leading-[1.6] text-[#262323] sm:text-[18px] sm:leading-7">Psychiatry plays a pivotal role in mental and behavioral health. Our board-certified psychiatrists are committed to providing <a href="https://nuviewtreatment.com/group-therapy/medication-management" target="_blank" rel="noopener" class="underline hover:text-brand">effective medication management</a> for <a href="https://nuviewtreatment.com/mental-health-disorders" target="_blank" rel="noopener" class="underline hover:text-brand">mental health conditions</a> like <a href="https://nuviewtreatment.com/blog/anxiety-disorder" target="_blank" rel="noopener" class="underline hover:text-brand">anxiety</a>, <a href="https://nuviewtreatment.com/blog/depression-treatment" target="_blank" rel="noopener" class="underline hover:text-brand">depression</a>, <a href="https://nuviewtreatment.com/blog/schizophrenia" target="_blank" rel="noopener" class="underline hover:text-brand">psychosis</a>, or <a href="https://nuviewtreatment.com/substance-use-disorder" target="_blank" rel="noopener" class="underline hover:text-brand">substance use disorders</a>.</p>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Psychiatry: Expert Mental Health Support</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Psychiatry plays a pivotal role in mental and behavioral health. Our board-certified psychiatrists are committed to providing <a href="https://nuviewtreatment.com/group-therapy/medication-management" target="_blank" rel="noopener" class="underline hover:text-brand">effective medication management</a> for <a href="https://nuviewtreatment.com/mental-health-disorders" target="_blank" rel="noopener" class="underline hover:text-brand">mental health conditions</a> like <a href="https://nuviewtreatment.com/blog/anxiety-disorder" target="_blank" rel="noopener" class="underline hover:text-brand">anxiety</a>, <a href="https://nuviewtreatment.com/blog/depression-treatment" target="_blank" rel="noopener" class="underline hover:text-brand">depression</a>, <a href="https://nuviewtreatment.com/blog/schizophrenia" target="_blank" rel="noopener" class="underline hover:text-brand">psychosis</a>, or <a href="https://nuviewtreatment.com/substance-use-disorder" target="_blank" rel="noopener" class="underline hover:text-brand">substance use disorders</a>.</p>
           </div>
         </div>
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12 lg:col-span-2">
-          <div class="relative size-12 shrink-0">
-              <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-              <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:13.19% 14.58% 20.84% 14.58%"><div class="absolute" style="inset:-2.37% -2.21%"><img src="assets/icon-support.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9 lg:col-span-2">
+          <div class="relative size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:13.19% 14.58% 20.84% 14.58%"><div class="absolute" style="inset:-2.37% -2.21%"><img src="assets/icon-support.svg" alt="" class="block size-full max-w-none" /></div></div></div>
             </div>
           <div class="flex flex-col gap-4">
-            <h3 class="font-serif text-2xl font-medium leading-8 text-ink">Addiction Medicine: Expert Care for Substance Use Disorders</h3>
-            <p class="text-base leading-[1.6] text-[#262323] sm:text-[18px] sm:leading-7">Addiction can have a profound effect on your life. Evidence-backed addiction medicine programs become pivotal to recovery and lasting sobriety. Our addiction medicine specialists provide personalized treatment pathways for successful healing journeys.</p>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Addiction Medicine: Expert Care for Substance Use Disorders</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Addiction can have a profound effect on your life. Evidence-backed addiction medicine programs become pivotal to recovery and lasting sobriety. Our addiction medicine specialists provide personalized treatment pathways for successful healing journeys.</p>
           </div>
         </div>
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12 lg:col-span-3">
-          <div class="relative size-12 shrink-0">
-              <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-              <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:12.5% 25%"><div class="absolute" style="inset:-2.08% -3.13%"><img src="assets/ins-plan-pos.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9 lg:col-span-3">
+          <div class="relative size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:12.5% 25%"><div class="absolute" style="inset:-2.08% -3.13%"><img src="assets/ins-plan-pos.svg" alt="" class="block size-full max-w-none" /></div></div></div>
             </div>
           <div class="flex flex-col gap-4">
-            <h3 class="font-serif text-2xl font-medium leading-8 text-ink">Integrative Medicine: Holistic Healing for Mind and Body</h3>
-            <p class="text-base leading-[1.6] text-[#262323] sm:text-[18px] sm:leading-7">Integrative medicine is a best-of-both-worlds approach. It combines traditional medicine with complementary practices of meditation, <a href="https://nuviewtreatment.com/blog/mindfulness-therapy" target="_blank" rel="noopener" class="underline hover:text-brand">mindfulness</a>, yoga, and more. Our integrative medicine specialists facilitate balance and wellness alongside healing and recovery.</p>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Integrative Medicine: Holistic Healing for Mind and Body</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Integrative medicine is a best-of-both-worlds approach. It combines traditional medicine with complementary practices of meditation, <a href="https://nuviewtreatment.com/blog/mindfulness-therapy" target="_blank" rel="noopener" class="underline hover:text-brand">mindfulness</a>, yoga, and more. Our integrative medicine specialists facilitate balance and wellness alongside healing and recovery.</p>
           </div>
         </div>
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12 lg:col-span-3 sm:col-span-2">
-          <div class="relative size-12 shrink-0">
-              <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-              <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:12.5% 20.83%"><div class="absolute" style="inset:-2.08% -2.68%"><img src="assets/icon-advocacy.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9 lg:col-span-3 sm:col-span-2">
+          <div class="relative size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:12.5% 20.83%"><div class="absolute" style="inset:-2.08% -2.68%"><img src="assets/icon-advocacy.svg" alt="" class="block size-full max-w-none" /></div></div></div>
             </div>
           <div class="flex flex-col gap-4">
-            <h3 class="font-serif text-2xl font-medium leading-8 text-ink">Preventive Medicine: Stay Ahead of Health Issues</h3>
-            <p class="text-base leading-[1.6] text-[#262323] sm:text-[18px] sm:leading-7">Prevention is better than cure, it is often said. With our preventive medicine services, you can stay ahead of potential <a href="https://nuviewtreatment.com/mental-health-disorders" target="_blank" rel="noopener" class="underline hover:text-brand">mental and behavioral health conditions</a> while maintaining optimal health and well-being.</p>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Preventive Medicine: Stay Ahead of Health Issues</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Prevention is better than cure, it is often said. With our preventive medicine services, you can stay ahead of potential <a href="https://nuviewtreatment.com/mental-health-disorders" target="_blank" rel="noopener" class="underline hover:text-brand">mental and behavioral health conditions</a> while maintaining optimal health and well-being.</p>
           </div>
+        </div>
+      </div>
+        <div class="flex gap-4 sm:hidden">
+          <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+          <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
         </div>
       </div>
     </section>
@@ -288,10 +295,10 @@
         <div class="flex flex-col gap-8 lg:flex-row lg:items-stretch lg:gap-16">
           <img src="assets/medical-benefits.jpg" alt="Happy couple celebrating together in a bright room" class="aspect-[3/2] w-full shrink-0 rounded-2xl object-cover lg:aspect-auto lg:w-[40%] xl:w-[480px]" loading="lazy" />
           <ol class="flex flex-1 flex-col">
-            <li class="flex items-center gap-8 border-brand py-6 sm:gap-12 [&:not(:first-child)]:border-t"><span class="w-7 shrink-0 font-serif text-[20px] leading-6 text-brand/[0.56]">01</span><span class="font-serif text-2xl font-medium leading-8 text-[#262323]">Holistic Approach</span></li>
-            <li class="flex items-center gap-8 border-brand py-6 sm:gap-12 [&:not(:first-child)]:border-t"><span class="w-7 shrink-0 font-serif text-[20px] leading-6 text-brand/[0.56]">02</span><span class="font-serif text-2xl font-medium leading-8 text-[#262323]">Personalized Care</span></li>
-            <li class="flex items-center gap-8 border-brand py-6 sm:gap-12 [&:not(:first-child)]:border-t"><span class="w-7 shrink-0 font-serif text-[20px] leading-6 text-brand/[0.56]">03</span><span class="font-serif text-2xl font-medium leading-8 text-[#262323]">Empathetic Environment</span></li>
-            <li class="flex items-center gap-8 border-brand py-6 sm:gap-12 [&:not(:first-child)]:border-t"><span class="w-7 shrink-0 font-serif text-[20px] leading-6 text-brand/[0.56]">04</span><span class="font-serif text-2xl font-medium leading-8 text-[#262323]">Expert Team</span></li>
+            <li class="flex items-center gap-8 border-brand py-6 sm:gap-12 [&:not(:first-child)]:border-t"><span class="w-7 shrink-0 font-serif text-[20px] leading-6 text-brand/[0.56]">01</span><span class="font-serif text-2xl font-medium leading-8 text-[#262323]">Holistic approach</span></li>
+            <li class="flex items-center gap-8 border-brand py-6 sm:gap-12 [&:not(:first-child)]:border-t"><span class="w-7 shrink-0 font-serif text-[20px] leading-6 text-brand/[0.56]">02</span><span class="font-serif text-2xl font-medium leading-8 text-[#262323]">Personalized care</span></li>
+            <li class="flex items-center gap-8 border-brand py-6 sm:gap-12 [&:not(:first-child)]:border-t"><span class="w-7 shrink-0 font-serif text-[20px] leading-6 text-brand/[0.56]">03</span><span class="font-serif text-2xl font-medium leading-8 text-[#262323]">Empathetic environment</span></li>
+            <li class="flex items-center gap-8 border-brand py-6 sm:gap-12 [&:not(:first-child)]:border-t"><span class="w-7 shrink-0 font-serif text-[20px] leading-6 text-brand/[0.56]">04</span><span class="font-serif text-2xl font-medium leading-8 text-[#262323]">Expert team</span></li>
           </ol>
         </div>
       </div>
@@ -311,7 +318,7 @@
         <div class="flex max-w-[1184px] flex-col items-center gap-6 text-center text-white">
           <h2 class="h2">Get Started with <span class="italic">Medical Services</span></h2>
           <div class="body-text flex flex-col gap-2.5">
-            <p>Reach out to NuView Treatment Center today and schedule your initial session, as our expert team is ready to guiding you through the complexities of your unique situation.</p>
+            <p>Reach out to NuView Treatment Center today and schedule your initial session, as our expert team is ready to guide you through the complexities of your unique situation.</p>
             <p class="font-semibold">Are you ready to take the first step towards better mental health?</p>
           </div>
         </div>
@@ -333,7 +340,6 @@
     <section class="areas wrap flex flex-col items-center gap-10 pb-16 lg:pb-24 xl:pb-[120px]">
       <div class="flex flex-col items-center gap-6 text-center text-[#212321]">
         <h2 class="h2">Find <span class="italic">Medication Management</span> Near You</h2>
-        <p class="body-text">Browse by city to find medication management options in your area.</p>
       </div>
       <div class="w-full border-b border-ink/10">
         <div class="no-scrollbar mx-auto flex w-max max-w-full gap-2 overflow-x-auto" role="radiogroup" aria-label="Filter cities by first letter">

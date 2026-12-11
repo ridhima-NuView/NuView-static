@@ -181,7 +181,7 @@
     <section class="wrap pb-16 pt-4 sm:pt-6 lg:pb-24 xl:pb-[120px] xl:pt-8">
       <div class="relative overflow-hidden rounded-3xl border border-brand/[0.12] bg-gradient-to-r from-[#e2f6f4] to-[#f6fdfc] px-5 py-12 sm:px-10 sm:py-16 lg:rounded-[32px] xl:pl-16 xl:pr-14">
         <div class="relative z-10 mx-auto flex max-w-[1040px] flex-col items-center gap-6 text-center">
-          <h1 class="font-serif text-[36px] font-normal leading-[1.2] text-[#212321] sm:text-5xl xl:text-[56px] xl:leading-[1.12]"><span class="italic">Veteran Mental Health</span> &amp; Substance Use Treatment in Los Angeles</h1>
+          <h1 class="font-serif text-[36px] font-normal leading-[46px] text-[#212321] sm:text-5xl sm:leading-[1.2] xl:text-[56px] xl:leading-[1.12]"><span class="italic">Veteran Mental Health</span> &amp; Substance Use Treatment in Los Angeles</h1>
           <div class="flex flex-col gap-3 text-base leading-[1.65] text-[#212321]/85">
             <p>Coming home doesn't always mean the hardest part is over. If you're a Veteran struggling with your mental health or substance use, VA Community Care may be able to connect you with treatment, wherever you are in that journey.</p>
             <p>NuView offers outpatient rehab for veterans in Los Angeles, including partial hospitalization (PHP), intensive outpatient (IOP), evening, and telehealth programs for PTSD, depression, anxiety, and substance use.</p>
@@ -212,38 +212,39 @@
         <h2 class="h2 text-[#212321]">Mental Health &amp; Substance Use <span class="italic">Care for Veterans</span></h2>
         <p class="text-base leading-[1.65] text-[#212321]/85">Service can leave marks that don't show up right away, and they rarely look the same from one veteran to the next. Trauma, anxiety, depression, and substance use can affect veterans in different ways, and finding the right support starts with care that understands your experiences.</p>
       </div>
-      <div class="grid gap-4 md:grid-cols-3 lg:gap-6">
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12">
-          <div class="relative size-12 shrink-0">
-            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 9.58% 18.75% 25%"><div class="absolute" style="inset:-2.34% -2.39%"><img src="assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+      <!-- Mobile: swipeable full-width cards with arrows (js/sliders.js [data-mobile-slider]). sm and up: grid. -->
+      <div class="flex w-full flex-col items-center gap-8" data-mobile-slider>
+        <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 md:grid-cols-3 lg:gap-6" data-track>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:14.58% 9.58% 18.75% 25%"><div class="absolute" style="inset:-2.34% -2.39%"><img src="assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></div></div></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">PTSD and trauma</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Nightmares, feeling constantly on edge, or memories that won't let go, long after service ended.</p>
+            <a href="https://nuviewtreatment.com/veterans/ptsd-and-trauma-treatment" target="_blank" rel="noopener" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark sm:text-base">Learn more about PTSD and Trauma Treatment for Veterans&nbsp; →</a>
           </div>
-          <div class="flex flex-col gap-4 text-[#262323]">
-            <h3 class="font-serif text-2xl font-medium capitalize leading-8">PTSD and trauma</h3>
-            <p class="text-base leading-[1.6] sm:text-[18px] sm:leading-7">Nightmares, feeling constantly on edge, or memories that won't let go, long after service ended.</p>
-            <a href="https://nuviewtreatment.com/veterans/ptsd-and-trauma-treatment" target="_blank" rel="noopener" class="mt-1 text-base leading-[1.6] underline hover:text-brand sm:text-[18px] sm:leading-7">Learn more about PTSD and Trauma Treatment for Veterans</a>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:14.58% 8.33% 18.99% 25%"><div class="absolute" style="inset:-1.01%"><img src="assets/ins-plan-ppo.svg" alt="" class="block size-full max-w-none" /></div></div></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Depression and anxiety</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Low mood, constant worry, or trouble sleeping that started in service or after the transition home.</p>
+          </div>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:14.58% 10.42% 12.5% 14.58%"><div class="absolute" style="inset:-2.14% -2.08%"><img src="assets/ins-plan-epo.svg" alt="" class="block size-full max-w-none" /></div></div></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Alcohol and drug use</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Treatment for substance use, with a plan that fits your situation.</p>
+            <a href="veterans/addiction-treatment.html" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark sm:text-base">Learn more about Addiction Treatment for Veterans&nbsp; →</a>
           </div>
         </div>
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12">
-          <div class="relative size-12 shrink-0">
-            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 8.33% 18.99% 25%"><div class="absolute" style="inset:-1.01%"><img src="assets/ins-plan-ppo.svg" alt="" class="block size-full max-w-none" /></div></div></div>
-          </div>
-          <div class="flex flex-col gap-4 text-[#262323]">
-            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Depression and anxiety</h3>
-            <p class="text-base leading-[1.6] sm:text-[18px] sm:leading-7">Low mood, constant worry, or trouble sleeping that started in service or after the transition home.</p>
-          </div>
-        </div>
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12">
-          <div class="relative size-12 shrink-0">
-            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 10.42% 12.5% 14.58%"><div class="absolute" style="inset:-2.14% -2.08%"><img src="assets/ins-plan-epo.svg" alt="" class="block size-full max-w-none" /></div></div></div>
-          </div>
-          <div class="flex flex-col gap-4 text-[#262323]">
-            <h3 class="font-serif text-2xl font-medium capitalize leading-8">Alcohol and drug use</h3>
-            <p class="text-base leading-[1.6] sm:text-[18px] sm:leading-7">Treatment for substance use, with a plan that fits your situation.</p>
-            <a href="veterans/addiction-treatment.html" class="mt-1 text-base leading-[1.6] underline hover:text-brand sm:text-[18px] sm:leading-7">Learn more about Addiction Treatment for Veterans</a>
-          </div>
+        <div class="flex gap-4 sm:hidden">
+          <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+          <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
         </div>
       </div>
     </section>
@@ -253,7 +254,7 @@
       <div class="wrap flex flex-col items-start gap-6 py-12 sm:flex-row sm:items-center sm:gap-10 sm:py-16 xl:py-20">
         <span class="flex size-[72px] shrink-0 items-center justify-center rounded-full bg-white sm:size-[88px]"><img src="assets/vet-crisis-shield.svg" alt="" class="size-[34px] sm:size-[41px]" /></span>
         <div class="flex flex-1 flex-col gap-3.5 text-white/80">
-          <h2 class="font-serif text-[28px] leading-[1.15] sm:text-[32px]">In crisis? <span class="italic">Help is available now.</span></h2>
+          <h2 class="font-serif text-[28px] leading-[38px] sm:text-[32px] sm:leading-[1.15]">In crisis? <span class="italic">Help is available now.</span></h2>
           <p class="text-base leading-[26px] sm:text-[18px] sm:leading-[30px]">If you're in crisis, call the Veterans Crisis Line at <a href="tel:988" class="text-white underline">988 and press 1</a> for free, confidential support, available 24/7 to Veterans, service members, and their loved ones.</p>
         </div>
       </div>
@@ -284,28 +285,28 @@
         <li class="relative flex gap-5 max-md:pb-2 max-md:[&:not(:last-child)]:before:absolute max-md:[&:not(:last-child)]:before:-bottom-8 max-md:[&:not(:last-child)]:before:left-[31px] max-md:[&:not(:last-child)]:before:top-16 max-md:[&:not(:last-child)]:before:w-0.5 max-md:[&:not(:last-child)]:before:bg-brand/25 max-md:[&:not(:last-child)]:before:content-[''] md:flex-col md:items-center md:text-center">
           <span class="relative flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">01</span>
           <div class="flex flex-col gap-2 pt-3 md:gap-5 md:pt-0">
-            <h3 class="font-serif text-[22px] font-medium leading-8 text-[#212321] sm:text-2xl">Talk to your VA provider</h3>
+            <h3 class="font-serif text-[24px] font-medium leading-8 text-[#212321] sm:text-2xl">Talk to your VA provider</h3>
             <p class="text-base leading-7 text-[#212321]/80 sm:text-[18px]">Tell them you're interested in community care, and ask about NuView.</p>
           </div>
         </li>
         <li class="relative flex gap-5 max-md:pb-2 max-md:[&:not(:last-child)]:before:absolute max-md:[&:not(:last-child)]:before:-bottom-8 max-md:[&:not(:last-child)]:before:left-[31px] max-md:[&:not(:last-child)]:before:top-16 max-md:[&:not(:last-child)]:before:w-0.5 max-md:[&:not(:last-child)]:before:bg-brand/25 max-md:[&:not(:last-child)]:before:content-[''] md:flex-col md:items-center md:text-center">
           <span class="relative flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">02</span>
           <div class="flex flex-col gap-2 pt-3 md:gap-5 md:pt-0">
-            <h3 class="font-serif text-[22px] font-medium leading-8 text-[#212321] sm:text-2xl">Your VA provider submits the referral</h3>
+            <h3 class="font-serif text-[24px] font-medium leading-8 text-[#212321] sm:text-2xl">Your VA provider submits the referral</h3>
             <p class="text-base leading-7 text-[#212321]/80 sm:text-[18px]">This confirms you meet the eligibility criteria for VA Community Care.</p>
           </div>
         </li>
         <li class="relative flex gap-5 max-md:pb-2 max-md:[&:not(:last-child)]:before:absolute max-md:[&:not(:last-child)]:before:-bottom-8 max-md:[&:not(:last-child)]:before:left-[31px] max-md:[&:not(:last-child)]:before:top-16 max-md:[&:not(:last-child)]:before:w-0.5 max-md:[&:not(:last-child)]:before:bg-brand/25 max-md:[&:not(:last-child)]:before:content-[''] md:flex-col md:items-center md:text-center">
           <span class="relative flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">03</span>
           <div class="flex flex-col gap-2 pt-3 md:gap-5 md:pt-0">
-            <h3 class="font-serif text-[22px] font-medium leading-8 text-[#212321] sm:text-2xl">The VA approves the referral</h3>
+            <h3 class="font-serif text-[24px] font-medium leading-8 text-[#212321] sm:text-2xl">The VA approves the referral</h3>
             <p class="text-base leading-7 text-[#212321]/80 sm:text-[18px]">Once approved, it's routed to the appropriate community care administrator.</p>
           </div>
         </li>
         <li class="relative flex gap-5 max-md:pb-2 max-md:[&:not(:last-child)]:before:absolute max-md:[&:not(:last-child)]:before:-bottom-8 max-md:[&:not(:last-child)]:before:left-[31px] max-md:[&:not(:last-child)]:before:top-16 max-md:[&:not(:last-child)]:before:w-0.5 max-md:[&:not(:last-child)]:before:bg-brand/25 max-md:[&:not(:last-child)]:before:content-[''] md:flex-col md:items-center md:text-center">
           <span class="relative flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">04</span>
           <div class="flex flex-col gap-2 pt-3 md:gap-5 md:pt-0">
-            <h3 class="font-serif text-[22px] font-medium leading-8 text-[#212321] sm:text-2xl">Begin treatment</h3>
+            <h3 class="font-serif text-[24px] font-medium leading-8 text-[#212321] sm:text-2xl">Begin treatment</h3>
             <p class="text-base leading-7 text-[#212321]/80 sm:text-[18px]">Once everything is confirmed, we coordinate the remaining details so you can get started.</p>
           </div>
         </li>
@@ -316,28 +317,31 @@
     <!-- ============ WHICH BENEFIT DO YOU HAVE ============ -->
     <section class="wrap flex flex-col items-center gap-10 pb-12 lg:pb-12">
       <h2 class="h2 text-center text-[#212321]">Which <span class="italic">benefit</span> do you have?</h2>
-      <div class="grid w-full gap-4 lg:grid-cols-2 lg:gap-6">
-        <div class="flex flex-col gap-5 rounded-[20px] bg-white px-6 py-7 sm:flex-row sm:gap-6 sm:px-8 sm:py-9">
-          <div class="relative size-16 shrink-0">
-            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:20.83% 10.42%"><div class="absolute" style="inset:-2.68% -1.97%"><img src="assets/ins-who-member.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+      <!-- Mobile: swipeable full-width cards with arrows (js/sliders.js [data-mobile-slider]). sm and up: grid. -->
+      <div class="flex w-full flex-col items-center gap-8" data-mobile-slider>
+        <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 lg:gap-6" data-track>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:20.83% 10.42%"><div class="absolute" style="inset:-2.68% -1.97%"><img src="assets/ins-who-member.svg" alt="" class="block size-full max-w-none" /></div></div></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">VA Community Care Network</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">For Veterans who get their health care through the VA. NuView is an in-network provider within the VA Community Care Network (CCN), administered by TriWest.</p>
+            <a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" target="_blank" rel="noopener" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark sm:text-base">How VA Community Care works&nbsp; →</a>
           </div>
-          <div class="flex flex-col gap-2">
-            <h3 class="font-serif text-[24px] leading-[1.25] text-[#212321] sm:text-[26px]">VA Community Care Network</h3>
-            <p class="text-base leading-[1.65] text-[#212321]/85">For Veterans who get their health care through the VA. NuView is an in-network provider within the VA Community Care Network (CCN), administered by TriWest.</p>
-            <a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" target="_blank" rel="noopener" class="mt-6 self-start text-base font-semibold leading-[1.65] text-[#212321]/85 hover:text-brand"><span class="underline">How VA Community Care works</span>&nbsp; →</a>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:12.08% 15.83% 14.58% 10.42%"><div class="absolute" style="inset:-2.13% -2.12%"><img src="assets/ins-who-family.svg" alt="" class="block size-full max-w-none" /></div></div></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">TRICARE</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">For military families and retirees with TRICARE, including spouses and children. In-network for TRICARE West Region through TriWest, subject to your plan.</p>
+            <a href="https://nuviewtreatment.com/insurance/tricare" target="_blank" rel="noopener" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark sm:text-base">TRICARE coverage&nbsp; →</a>
           </div>
         </div>
-        <div class="flex flex-col gap-5 rounded-[20px] bg-white px-6 py-7 sm:flex-row sm:gap-6 sm:px-8 sm:py-9">
-          <div class="relative size-16 shrink-0">
-            <img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:12.08% 15.83% 14.58% 10.42%"><div class="absolute" style="inset:-2.13% -2.12%"><img src="assets/ins-who-family.svg" alt="" class="block size-full max-w-none" /></div></div></div>
-          </div>
-          <div class="flex flex-col gap-2">
-            <h3 class="font-serif text-[24px] leading-[1.25] text-[#212321] sm:text-[26px]">TRICARE</h3>
-            <p class="text-base leading-[1.65] text-[#212321]/85">For military families and retirees with TRICARE, including spouses and children. In-network for TRICARE West Region through TriWest, subject to your plan.</p>
-            <a href="https://nuviewtreatment.com/insurance/tricare" target="_blank" rel="noopener" class="mt-6 self-start text-base font-semibold leading-[1.65] text-[#212321]/85 hover:text-brand"><span class="underline">TRICARE coverage</span>&nbsp; →</a>
-          </div>
+        <div class="flex gap-4 sm:hidden">
+          <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+          <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
         </div>
       </div>
     </section>
@@ -347,7 +351,7 @@
       <div class="wrap flex flex-col items-start gap-6 py-12 sm:flex-row sm:items-center sm:gap-10 sm:py-16 xl:py-20">
         <span class="flex size-[72px] shrink-0 items-center justify-center rounded-full bg-white sm:size-[88px]"><img src="assets/vet-crisis-shield.svg" alt="" class="size-[34px] sm:size-[41px]" /></span>
         <div class="flex flex-1 flex-col gap-3.5 text-white/80">
-          <h2 class="font-serif text-[28px] leading-[1.15] sm:text-[32px]">Have private insurance or paying on your own?</h2>
+          <h2 class="font-serif text-[28px] leading-[38px] sm:text-[32px] sm:leading-[1.15]">Have private insurance or paying on your own?</h2>
           <p class="text-base leading-[26px] sm:text-[18px] sm:leading-[30px]">We treat veterans with all types of coverage. Call admissions at <a href="tel:3233077997" class="whitespace-nowrap font-bold text-white underline">(323) 307-7997</a>, and we'll help sort out your insurance benefits.</p>
         </div>
       </div>
@@ -362,7 +366,7 @@
             <p>Treatment isn't only for the Veteran. Spouses, children, and other family members covered by TRICARE may also be able to get mental health and substance use care at NuView.</p>
             <p>We can check your benefits and talk through what applies to your family.</p>
           </div>
-          <a href="https://nuviewtreatment.com/military-families" target="_blank" rel="noopener" class="btn-white max-sm:w-full max-sm:whitespace-normal max-sm:px-5 max-sm:text-center max-sm:leading-5">Coverage and treatment for military families</a>
+          <a href="military-families.html" class="btn-white max-sm:w-full max-sm:whitespace-normal max-sm:px-5 max-sm:text-center max-sm:leading-5">Coverage and treatment for military families</a>
         </div>
       </div>
     </section>
@@ -385,7 +389,7 @@
               <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Partial Hospitalization Program</h4>
               <p class="text-[15px] leading-[1.5] text-[#212321]/75">A structured, full-day program for people who need intensive support but not 24-hour residential care.</p>
             </div>
-            <a href="https://nuviewtreatment.com/treatment-programs/partial-hospitalization-program" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="treatment-programs/partial-hospitalization-program.html" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
           <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
             <div class="flex flex-col gap-4">
@@ -393,7 +397,7 @@
               <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Intensive Outpatient Program</h4>
               <p class="text-[15px] leading-[1.5] text-[#212321]/75">Fewer weekly hours than PHP, designed to fit around work, school or family obligations.</p>
             </div>
-            <a href="https://nuviewtreatment.com/treatment-programs/intensive-outpatient-program" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="treatment-programs/intensive-outpatient-program.html" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
           <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
             <div class="flex flex-col gap-4">
@@ -401,7 +405,7 @@
               <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Evening Track</h4>
               <p class="text-[15px] leading-[1.5] text-[#212321]/75">Structured evening care that supports recovery while allowing you to maintain your daily routine.</p>
             </div>
-            <a href="https://nuviewtreatment.com/treatment-programs/evening-iop" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="treatment-programs/evening-iop.html" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
           <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
             <div class="flex flex-col gap-4">
@@ -409,7 +413,7 @@
               <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Telehealth Services</h4>
               <p class="text-[15px] leading-[1.5] text-[#212321]/75">Virtual sessions for eligible California residents, for added flexibility and access.</p>
             </div>
-            <a href="https://nuviewtreatment.com/treatment-programs/telehealth" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="treatment-programs/telehealth.html" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
         </div>
       </div>
@@ -430,7 +434,7 @@
               <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Group Therapy</h4>
               <p class="text-[15px] leading-[1.5] text-[#212321]/75">Peer support facilitated by a clinician.</p>
             </div>
-            <a href="https://nuviewtreatment.com/group-therapy" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="group-therapy.html" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
           <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
             <div class="flex flex-col gap-4">
@@ -438,7 +442,7 @@
               <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Case Management</h4>
               <p class="text-[15px] leading-[1.5] text-[#212321]/75">Coordinated support connecting you with the right resources throughout treatment.</p>
             </div>
-            <a href="https://nuviewtreatment.com/case-management" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="case-management.html" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
           <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
             <div class="flex flex-col gap-4">
@@ -457,7 +461,7 @@
       <div class="wrap flex flex-col items-start gap-6 py-12 sm:py-16 lg:flex-row lg:items-center lg:gap-10 xl:py-20">
         <span class="flex size-[72px] shrink-0 items-center justify-center rounded-full bg-white"><img src="assets/ins-cost-wallet.svg" alt="" class="size-[34px]" /></span>
         <div class="flex flex-1 flex-col gap-3">
-          <h2 class="font-serif text-[28px] leading-[40px] sm:text-[40px] sm:leading-[46px] xl:text-[48px]">Do You Already Have a <span class="italic">VA Authorization?</span></h2>
+          <h2 class="font-serif text-[28px] leading-[38px] sm:text-[40px] sm:leading-[46px] xl:text-[48px]">Do You Already Have a <span class="italic">VA Authorization?</span></h2>
           <div class="flex flex-col gap-3 text-base leading-[26px] text-white/80 sm:text-[18px] sm:leading-[30px]">
             <p>If you've already been approved for VA Community Care and have your authorization in hand, you're closer to starting treatment than you might think.</p>
             <p>Call us directly at <a href="tel:3233077997" class="whitespace-nowrap text-white underline">(323) 307-7997</a>, and our admissions team will confirm your authorization details and walk you through the next steps to begin care at NuView.</p>
@@ -550,7 +554,7 @@
               </span>
             </summary>
             <div class="overflow-hidden">
-              <p class="body-text pb-6 text-[#212321]">Spouses and dependents are generally covered through TRICARE rather than VA Community Care. See <a href="https://nuviewtreatment.com/military-families" target="_blank" rel="noopener" class="underline hover:text-brand">coverage and treatment for military families</a>.</p>
+              <p class="body-text pb-6 text-[#212321]">Spouses and dependents are generally covered through TRICARE rather than VA Community Care. See <a href="military-families.html" class="underline hover:text-brand">coverage and treatment for military families</a>.</p>
             </div>
           </details>
           <details class="group border-b border-muted" name="faq">
@@ -629,7 +633,7 @@
         </div>
         <div class="btn-pair relative z-10 sm:justify-center">
           <a href="#verify-insurance" class="btn-white"><img src="assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify Benefits</a>
-          <a href="https://nuviewtreatment.com/refer-a-veteran" target="_blank" rel="noopener" class="btn-outline-white"><img src="assets/icon-refer-white.svg" alt="" class="size-4" />Refer a Veteran</a>
+          <a href="refer-a-veteran.html" class="btn-outline-white"><img src="assets/icon-refer-white.svg" alt="" class="size-4" />Refer a Veteran</a>
         </div>
         <!-- Decorative brand mark + glow -->
         <div class="pointer-events-none absolute right-[80px] top-[70px] size-[300px] -translate-y-1/2 translate-x-1/2 rotate-[21.29deg] sm:right-[130px] sm:top-[100px] sm:h-[461px] sm:w-[460px]" aria-hidden="true">

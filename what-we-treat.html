@@ -309,24 +309,31 @@
       </div>
     </section>
 
-    <!-- ============ WHY CHOOSE NUVIEW (3 cards) ============ -->
+    <!-- ============ WHY CHOOSE NUVIEW (standard icon cards; mobile slider) ============ -->
     <section class="wrap flex flex-col items-center gap-10 py-16 lg:gap-12 lg:py-24 xl:py-[120px]">
       <h2 class="h2 text-center text-[#212321] xl:tracking-[-0.96px]">Why Choose NuView For Your <span class="italic">Recovery Journey?</span></h2>
-      <div class="grid w-full gap-6 lg:grid-cols-3">
-        <div class="flex flex-col items-center gap-6 rounded-2xl bg-white p-8 text-center shadow-[0_0_50px_rgba(0,0,0,0.05)] xl:p-12">
-          <span aria-hidden="true"><img src="assets/principle-compassion.svg" alt="" class="size-16" /></span>
-          <h3 class="font-serif text-2xl font-medium capitalize leading-8 text-[#141515]">Experienced and Compassionate Staff</h3>
-          <p class="body-text text-[#141515]">We uphold integrity, compassion, and professionalism in everything we do. Our team is dedicated to these values, ensuring high-quality care at every stage of your recovery.</p>
+      <!-- Mobile: swipeable full-width cards with arrows (js/sliders.js [data-mobile-slider]). sm and up: grid. -->
+      <div class="flex w-full flex-col items-center gap-8" data-mobile-slider>
+      <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 lg:grid-cols-3 lg:gap-6" data-track>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true"><img src="assets/principle-compassion.svg" alt="" class="size-16 max-w-none" /></span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Experienced and Compassionate Staff</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">We uphold integrity, compassion, and professionalism in everything we do. Our team is dedicated to these values, ensuring high-quality care at every stage of your recovery.</p>
         </div>
-        <div class="flex flex-col items-center gap-6 rounded-2xl bg-white p-8 text-center shadow-[0_0_50px_rgba(0,0,0,0.05)] xl:p-12">
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
           <span aria-hidden="true"><span class="relative block size-16"><img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" /><span class="absolute left-0 top-0 size-[52px] overflow-hidden"><span class="absolute" style="inset:12.5% 14.58% 16.67% 14.58%"><span class="absolute" style="inset:-2.21%"><img src="assets/wwt-planning.svg" alt="" class="block size-full max-w-none" /></span></span></span></span></span>
-          <h3 class="font-serif text-2xl font-medium capitalize leading-8 text-[#141515]">Personalized Treatment Plans</h3>
-          <p class="body-text text-[#141515]">At NuView, we provide personalized, whole-person care, guiding you toward self-discovery and holistic well-being.</p>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Personalized Treatment Plans</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">At NuView, we provide personalized, whole-person care, guiding you toward self-discovery and holistic well-being.</p>
         </div>
-        <div class="flex flex-col items-center gap-6 rounded-2xl bg-white p-8 text-center shadow-[0_0_50px_rgba(0,0,0,0.05)] xl:p-12">
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9 sm:col-span-2 lg:col-span-1">
           <span aria-hidden="true"><span class="relative block size-16"><img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" /><img src="assets/tp-networking.svg" alt="" class="absolute left-0 top-0 size-[52px] max-w-none" /></span></span>
-          <h3 class="font-serif text-2xl font-medium capitalize leading-8 text-[#141515]">Supportive Community</h3>
-          <p class="body-text text-[#141515]">We believe in healing together, building strong, supportive bonds for a better life. When you arrive at NuView, you become a member of a family. The connections you build here are meaningful and lasting.</p>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Supportive Community</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">We believe in healing together, building strong, supportive bonds for a better life. When you arrive at NuView, you become a member of a family. The connections you build here are meaningful and lasting.</p>
+        </div>
+      </div>
+        <div class="flex gap-4 sm:hidden">
+          <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+          <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
         </div>
       </div>
       <div class="btn-pair sm:justify-center"><a href="about-us.html" class="btn-primary">Learn More About Us</a></div>
@@ -356,7 +363,6 @@
           <span class="h-2 w-[72px] rounded-full bg-[#212321]"></span>
           <img src="assets/dot-grey.svg" alt="" class="size-2" />
         </div>
-        <p class="body-text max-w-[959px] text-center">We are a fully accredited treatment center in Los Angeles - which means you are working with a healthcare provider who meets U.S. rigorous standards, and your insurance is more likely to cover substance use treatment services with us.</p>
       </div>
     </section>
 
@@ -364,7 +370,7 @@
     <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
       <div class="flex flex-col gap-8 border-t border-brand/20 pt-10 lg:flex-row lg:items-center lg:gap-16">
         <div class="flex flex-1 flex-col gap-4">
-          <h2 class="font-serif text-[28px] font-normal leading-[1.2] text-[#212321] sm:text-[40px] xl:text-5xl">If Not Today, Then When? <span class="italic">Now is the Time to Reclaim Your Life</span></h2>
+          <h2 class="font-serif text-[28px] font-normal leading-[38px] text-[#212321] sm:text-[40px] sm:leading-[1.2] xl:text-5xl">If Not Today, Then When? <span class="italic">Now is the Time to Reclaim Your Life</span></h2>
           <div class="flex flex-col gap-4 text-base leading-[1.65] text-ink/85">
             <p>What’s better than the feeling of true freedom? By becoming unburdened of your fears and anxieties, you become open to letting in feelings of joy and peace.</p>
             <p>At <span class="font-semibold">NuView,</span> we recognize your potential. We recognize your strengths and are committed to you as you reclaim and rebuild your life free from the grip of substances and other <a href="https://nuviewtreatment.com/mental-health-disorders" target="_blank" rel="noopener" class="underline hover:text-brand">mental health challenges</a>. We will enable you to engage with every aspect of your life, from mental health and well-being to physical fitness to spiritual enrichment to relationships and careers.</p>

@@ -242,8 +242,8 @@
             </div>
           </div>
           <div class="h-px w-full bg-brand/[0.12]"></div>
-          <div class="flex flex-col items-center gap-10 sm:flex-row sm:justify-between sm:gap-8">
-            <div class="flex flex-col items-center gap-6 sm:flex-1">
+          <div class="flex flex-col items-center gap-10">
+            <div class="flex flex-col items-center gap-6">
               <h3 class="text-center text-[18px] font-medium leading-[1.25] text-[#212321]">Your Total Days Sober Is</h3>
               <div class="relative size-[170px]">
                 <!-- Ring: track + arc; the arc's dashoffset (100 = empty, 0 = full) shows progress through the current sober year -->
@@ -257,15 +257,35 @@
                 </div>
               </div>
             </div>
-            <div class="flex w-full flex-col items-center gap-6 sm:max-w-[299px] sm:flex-1">
+            <div class="flex w-full flex-col items-center gap-6">
               <h3 class="text-[18px] font-medium leading-[1.25] text-[#212321]">Additional <span class="italic">Stats</span></h3>
-              <div class="flex w-full items-center justify-center gap-4 rounded-2xl bg-[#e6f9f7] px-5 py-[18px]">
-                <p class="font-serif text-[40px] leading-none text-brand sm:text-[48px]" data-out="money">0</p>
-                <p class="whitespace-nowrap text-[15px] font-medium leading-[1.4] text-[#212321]/80">Money Saved ($)</p>
+              <div class="grid w-full gap-4 sm:grid-cols-2">
+              <!-- Flip card (as on live): number on the front; hover, or tap/focus on touch, shows how it is calculated -->
+              <div class="group w-full cursor-pointer rounded-2xl outline-none [perspective:1000px] focus-visible:ring-2 focus-visible:ring-brand/40" tabindex="0" aria-label="Money Saved ($): Money Saved = Total Days Sober × Daily Spending. The money saved is calculated by multiplying the total number of days you have been sober by the amount you typically spend on drinks each day since you stopped drinking.">
+                <div class="relative h-[190px] transition-transform duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)] group-focus:[transform:rotateY(180deg)] motion-reduce:transition-none">
+                  <div class="absolute inset-0 flex items-center justify-center gap-4 rounded-2xl bg-[#e6f9f7] px-5 [backface-visibility:hidden]">
+                    <p class="font-serif text-[40px] leading-none text-brand sm:text-[48px]" data-out="money">0</p>
+                    <p class="whitespace-nowrap text-[15px] font-medium leading-[1.4] text-[#212321]/80">Money Saved ($)</p>
+                  </div>
+                  <div class="absolute inset-0 flex flex-col justify-center gap-1.5 rounded-2xl bg-brand px-5 py-4 text-left text-[14px] leading-[1.5] text-white [backface-visibility:hidden] [transform:rotateY(180deg)]" aria-hidden="true">
+                    <p class="font-semibold">Money Saved = Total Days Sober × Daily Spending</p>
+                    <p class="text-white/90">The money saved is calculated by multiplying the total number of days you have been sober by the amount you typically spend on drinks each day since you stopped drinking.</p>
+                  </div>
+                </div>
               </div>
-              <div class="flex w-full items-center justify-center gap-4 rounded-2xl bg-[#e6f9f7] px-5 py-[18px]">
-                <p class="font-serif text-[40px] leading-none text-brand sm:text-[48px]" data-out="drinks">0</p>
-                <p class="whitespace-nowrap text-[15px] font-medium leading-[1.4] text-[#212321]/80">Drinks Passed</p>
+              <!-- Flip card (as on live): number on the front; hover, or tap/focus on touch, shows how it is calculated -->
+              <div class="group w-full cursor-pointer rounded-2xl outline-none [perspective:1000px] focus-visible:ring-2 focus-visible:ring-brand/40" tabindex="0" aria-label="Drinks Passed: Drinks Passed = Total Days Sober × Drinks Per Day. Drinks avoided are calculated by multiplying total sober days by average daily drinks, showing the total drinks you haven’t consumed since stopping.">
+                <div class="relative h-[190px] transition-transform duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)] group-focus:[transform:rotateY(180deg)] motion-reduce:transition-none">
+                  <div class="absolute inset-0 flex items-center justify-center gap-4 rounded-2xl bg-[#e6f9f7] px-5 [backface-visibility:hidden]">
+                    <p class="font-serif text-[40px] leading-none text-brand sm:text-[48px]" data-out="drinks">0</p>
+                    <p class="whitespace-nowrap text-[15px] font-medium leading-[1.4] text-[#212321]/80">Drinks Passed</p>
+                  </div>
+                  <div class="absolute inset-0 flex flex-col justify-center gap-1.5 rounded-2xl bg-brand px-5 py-4 text-left text-[14px] leading-[1.5] text-white [backface-visibility:hidden] [transform:rotateY(180deg)]" aria-hidden="true">
+                    <p class="font-semibold">Drinks Passed = Total Days Sober × Drinks Per Day</p>
+                    <p class="text-white/90">Drinks avoided are calculated by multiplying total sober days by average daily drinks, showing the total drinks you haven’t consumed since stopping.</p>
+                  </div>
+                </div>
+              </div>
               </div>
             </div>
           </div>

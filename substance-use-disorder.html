@@ -220,7 +220,7 @@
         <div class="flex flex-col gap-6 sm:overflow-hidden sm:rounded-[32px] sm:px-8 lg:rounded-[48px] xl:px-12">
           <div class="flex flex-col items-center gap-5 text-center text-[#212321]">
             <h2 class="font-serif text-[28px] leading-[38px] tracking-[-0.56px] sm:text-[40px] sm:leading-[50px] xl:text-[48px] xl:leading-[54px] xl:tracking-[-0.96px]">Need Someone To <span class="italic">Talk To</span>?</h2>
-            <p class="body-text">A simple, confidential conversation can be the beginning of healing.</p>
+            <p class="body-text">No matter what you are going through, we are here for you. Reach out today.</p>
           </div>
 
           <div class="flex flex-col gap-8 lg:flex-row lg:items-stretch lg:gap-10 xl:gap-14">
@@ -299,23 +299,39 @@
       </div>
     </section>
 
-    <!-- ============ WHY NUVIEW (feature cards) ============ -->
+    <!-- ============ WHY NUVIEW (standard icon cards; mobile slider) ============ -->
     <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
-      <div class="grid gap-4 md:grid-cols-3 lg:gap-6">
-        <div class="flex flex-col gap-4 rounded-2xl bg-white p-5 sm:p-7">
-          <span class="block size-12 sm:size-14"><img src="assets/dd-heart.svg" alt="" class="m-1 size-10" /></span>
-          <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Whole Person Care</h3>
-          <p class="text-[15px] leading-[1.5] text-[#212321]/75">We combine traditional with the holistic to provide care that enables you to heal from mind, body, and spirit - the whole you.</p>
+      <!-- Mobile: swipeable full-width cards with arrows (js/sliders.js [data-mobile-slider]). sm and up: grid. -->
+      <div class="flex w-full flex-col items-center gap-8" data-mobile-slider>
+      <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 md:grid-cols-3 lg:gap-6" data-track>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/dd-heart-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Whole Person Care</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">We combine traditional with the holistic to provide care that enables you to heal from mind, body, and spirit - the whole you.</p>
         </div>
-        <div class="flex flex-col gap-4 rounded-2xl bg-white p-5 sm:p-7">
-          <span class="block size-12 sm:size-14"><img src="assets/prog-tele.svg" alt="" class="m-1 size-10" /></span>
-          <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Cutting-Edge Technology</h3>
-          <p class="text-[15px] leading-[1.5] text-[#212321]/75">We use cutting-edge technology and advancements in the behavioral health field to ensure your healing.</p>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/prog-tele-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Cutting-Edge Technology</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">We use cutting-edge technology and advancements in the behavioral health field to ensure your healing.</p>
         </div>
-        <div class="flex flex-col gap-4 rounded-2xl bg-white p-5 sm:p-7">
-          <span class="block size-12 sm:size-14"><img src="assets/svc-group.svg" alt="" class="m-1 size-10" /></span>
-          <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Expert Team</h3>
-          <p class="text-[15px] leading-[1.5] text-[#212321]/75">Our team brings a wealth of training and experience to your care; we have carefully enlisted the best of the best for your recovery.</p>
+        <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9 sm:col-span-2 md:col-span-1">
+          <span class="relative block size-16 shrink-0" aria-hidden="true">
+            <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+            <img src="assets/svc-group-teal.svg" alt="" class="absolute left-0 top-0 size-[81.25%] max-w-none" />
+          </span>
+          <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Expert Team</h3>
+          <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Our team brings a wealth of training and experience to your care; we have carefully enlisted the best of the best for your recovery.</p>
+        </div>
+      </div>
+        <div class="flex gap-4 sm:hidden">
+          <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+          <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
         </div>
       </div>
     </section>
@@ -356,7 +372,7 @@
               <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/dd-sud-alcohol.svg" alt="" class="block size-full max-w-none" /></div>
             </div>
-          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Alcohol Use Disorder</h3>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321] sm:text-[32px] sm:leading-10">Alcohol Use Disorder</h3>
           <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">Alcohol use begins with one drink, and then one more, and then some more. Before you realize it, alcohol misuse can damage your life, health, and relationships when left untreated. Nearly <a href="https://www.niaaa.nih.gov/alcohols-effects-health/alcohol-topics/alcohol-facts-and-statistics/alcohol-use-disorder-aud-united-states-age-groups-and-demographic-characteristics" target="_blank" rel="noopener" class="underline hover:text-brand">9.7%</a> aged 12 and older struggle with <a href="https://nuviewtreatment.com/blog/alcohol-use-disorder" target="_blank" rel="noopener" class="underline hover:text-brand">alcohol use disorder</a> in the U.S.</p>
         </div>
         <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
@@ -370,7 +386,7 @@
               <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/dd-sud-opioid.svg" alt="" class="block size-full max-w-none" /></div>
             </div>
-          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Opioid Use Disorder</h3>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321] sm:text-[32px] sm:leading-10">Opioid Use Disorder</h3>
           <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">Opioids are among the most addictive substances; the U.S. is in the midst of the third wave of the opioid crisis, as we speak. Nearly <a href="https://www.ncbi.nlm.nih.gov/books/NBK553166" target="_blank" rel="noopener" class="underline hover:text-brand">2.1 million</a> struggle with opioid use disorder in the U.S. At NuView, we treat different kinds of opioid use disorders, including heroin and fentanyl use.</p>
         </div>
         <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
@@ -384,7 +400,7 @@
               <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/dd-sud-cannabis.svg" alt="" class="block size-full max-w-none" /></div>
             </div>
-          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Cannabis Use Disorder</h3>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321] sm:text-[32px] sm:leading-10">Cannabis Use Disorder</h3>
           <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">Cannabis has been in the midst of a legalization debate in the U.S. and the rest of the world. With the substance even being legalized in many states, it is easily available and has a high potential for misuse. An estimated <a href="https://www.cdc.gov/cannabis/data-research/facts-stats/index.html" target="_blank" rel="noopener" class="underline hover:text-brand">3 in 10</a> struggle with cannabis use disorder in the U.S.</p>
         </div>
         <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
@@ -398,7 +414,7 @@
               <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/dd-sud-stimulant.svg" alt="" class="block size-full max-w-none" /></div>
             </div>
-          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Stimulant Use Disorder</h3>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321] sm:text-[32px] sm:leading-10">Stimulant Use Disorder</h3>
           <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">Stimulants can boost your focus and energy, and hence can be highly appealing to use. Nearly <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6070393" target="_blank" rel="noopener" class="underline hover:text-brand">16 million</a> misuse prescription <a href="https://nuviewtreatment.com/blog/stimulant-use-disorder" target="_blank" rel="noopener" class="underline hover:text-brand">stimulants</a> in the U.S., while <a href="https://drugabusestatistics.org" target="_blank" rel="noopener" class="underline hover:text-brand">1.8%</a> and <a href="https://drugabusestatistics.org" target="_blank" rel="noopener" class="underline hover:text-brand">0.9%</a> misuse other stimulants like cocaine and meth, respectively.</p>
         </div>
         <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
@@ -412,7 +428,7 @@
               <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/dd-sud-benzo.svg" alt="" class="block size-full max-w-none" /></div>
             </div>
-          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Benzodiazepine Use Disorder</h3>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321] sm:text-[32px] sm:leading-10">Benzodiazepine Use Disorder</h3>
           <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">It may indeed be the case that <a href="https://nuviewtreatment.com/blog/benzodiazepines" target="_blank" rel="noopener" class="underline hover:text-brand">benzodiazepines</a> like Valium and Xanax are not as frequently prescribed today. However, nearly <a href="https://pubmed.ncbi.nlm.nih.gov/30554562" target="_blank" rel="noopener" class="underline hover:text-brand">20%</a> of all benzodiazepine use in the U.S. counts as misuse.</p>
         </div>
         <label class="group flex cursor-pointer items-center gap-3.5 rounded-2xl border border-brand/[0.12] bg-white px-5 py-4 transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 lg:col-start-1">
@@ -426,7 +442,7 @@
               <img src="assets/dd-tint-white.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
               <div class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/sud-kratom.svg" alt="" class="block size-full max-w-none" /></div>
             </div>
-          <h3 class="font-serif text-[26px] font-medium leading-9 text-[#212321] sm:text-[32px] sm:leading-10">Kratom Use Disorder</h3>
+          <h3 class="font-serif text-2xl font-medium leading-8 text-[#212321] sm:text-[32px] sm:leading-10">Kratom Use Disorder</h3>
           <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[18px] sm:leading-[30px]">While <a href="https://nuviewtreatment.com/blog/kratom-addiction-treatment" target="_blank" rel="noopener" class="underline hover:text-brand">kratom</a> is often said to have medical and healing properties, it can easily turn into misuse. Kratom use is still rare, and an estimated <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8319032" target="_blank" rel="noopener" class="underline hover:text-brand">0.7%</a> have used kratom in a year in the U.S.</p>
         </div>
       </div>
@@ -514,7 +530,7 @@
     <!-- ============ INSURANCE PARTNERS (logo marquee) ============ -->
     <section class="mx-auto flex w-full max-w-[1440px] flex-col items-center gap-6 px-5 pb-16 sm:px-8 lg:px-[120px] lg:pb-24 xl:pb-[120px]">
       <div class="flex w-full flex-col items-center gap-6 text-center">
-        <h2 class="h2 max-w-[1184px] text-ink">We Proudly Partner With Major <span class="italic">Insurance Policies</span> for Quality Care</h2>
+        <h2 class="h2 max-w-[1184px] text-ink">We Proudly Partner With <span class="italic">Major Private Insurance Policies</span> for Quality Care</h2>
         <img src="assets/line-insurance.svg" alt="" class="h-px w-full" />
       </div>
         <div class="insurance-mask h-9 w-full overflow-hidden" aria-label="Accepted insurance providers">
@@ -543,7 +559,7 @@
     <section class="mx-auto w-full max-w-[1440px] px-5 pb-16 sm:px-8 lg:pb-24 xl:px-12 xl:pb-[120px]">
       <div class="flex flex-col items-center gap-12 xl:px-[120px]">
         <div class="flex w-full flex-col gap-6">
-          <h2 class="h2 text-center">NuView Treatment Center is <span class="italic">Fully Accredited</span> and Trusted By</h2>
+          <h2 class="h2 text-center">NuView Treatment Center is <span class="italic">Fully Accredited and Trusted By</span></h2>
           <img src="assets/line-accr.svg" alt="" class="h-px w-full" />
         </div>
         <!-- Accreditation slider: to add a logo, copy one data-slide block -->
@@ -583,21 +599,21 @@
         <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
           <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">01</span>
           <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
-            <h3 class="font-serif text-[26px] leading-[1.25] text-[#212321]">Reach Out</h3>
+            <h3 class="font-serif text-2xl leading-[1.25] text-[#212321] sm:text-[26px]">Reach Out</h3>
             <p class="text-base leading-[1.6] text-[#212321]/80 sm:text-[18px]">Reach out to us at <a href="tel:3233077997" class="font-semibold underline hover:text-brand">(323) 307-7997</a>. We are available for you 24/7.</p>
           </div>
         </li>
         <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
           <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">02</span>
           <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
-            <h3 class="font-serif text-[26px] leading-[1.25] text-[#212321]">Personalized Treatment Plan</h3>
+            <h3 class="font-serif text-2xl leading-[1.25] text-[#212321] sm:text-[26px]">Personalized Treatment Plan</h3>
             <p class="text-base leading-[1.6] text-[#212321]/80 sm:text-[18px]">After conducting a comprehensive psych eval and understanding your recovery needs/goals, we create your personalized treatment plan in collaboration with you.</p>
           </div>
         </li>
         <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
           <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">03</span>
           <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
-            <h3 class="font-serif text-[26px] leading-[1.25] text-[#212321]">Begin Healing</h3>
+            <h3 class="font-serif text-2xl leading-[1.25] text-[#212321] sm:text-[26px]">Begin Healing</h3>
             <p class="text-base leading-[1.6] text-[#212321]/80 sm:text-[18px]">Meet with your clinical team and peers within just 24 hours to begin your journey toward recovery and a brighter future.</p>
           </div>
         </li>

@@ -192,29 +192,34 @@
       </div>
     </section>
 
-    <!-- ============ FEATURED ARTICLE ============ -->
-    <section class="wrap">
-      <div class="flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0_0_25px_rgba(0,0,0,0.05)] lg:flex-row lg:gap-12">
-        <div class="order-2 flex flex-1 flex-col items-center justify-center gap-6 p-6 text-center sm:p-12 lg:order-1">
-          <h2 class="h2 text-[#212321] xl:tracking-[-0.96px]">PTSD and Anger: Why Outbursts Happen and How to Manage Them</h2>
-          <div class="btn-pair sm:justify-center"><a href="https://nuviewtreatment.com/blog/ptsd-and-anger" target="_blank" rel="noopener" class="btn-primary">Read Full Article</a></div>
-        </div>
-        <div class="relative order-1 h-56 sm:h-80 lg:order-2 lg:h-auto lg:min-h-[368px] lg:flex-1"><img src="assets/blog-ptsd-anger.jpg" alt="Man showing anger, illustrating PTSD-related outbursts" class="absolute inset-0 size-full object-cover" /></div>
-      </div>
-    </section>
-
-    <!-- ============ LATEST BLOG POSTS (search + grid) ============ -->
+    <!-- ============ LATEST BLOG POST (search + featured article + grid) ============ -->
     <!-- Search filters the cards below (js/sliders.js); without JavaScript it searches the live blog. -->
-    <section class="wrap flex flex-col gap-10 py-16 lg:gap-12 lg:py-24 xl:py-[120px]" data-blog>
+    <section class="wrap flex flex-col gap-10 pb-16 lg:gap-12 lg:pb-24 xl:pb-[120px]" data-blog>
       <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-        <h2 class="h2 text-[#212321] xl:tracking-[-0.96px]">Latest Blog Posts</h2>
+        <h2 class="h2 text-center text-[#212321] md:text-left xl:tracking-[-0.96px]">Latest <span class="italic">Blog Post</span></h2>
         <form action="https://nuviewtreatment.com/blog" method="get" role="search" class="flex w-full items-center gap-4 rounded-full border border-ink/[0.12] bg-white py-2 pl-6 pr-2 focus-within:border-brand md:w-[420px]" data-blog-search>
           <label for="blog-q" class="sr-only">Search the blog</label>
           <input id="blog-q" type="search" name="search" placeholder="Search the blog…" class="min-w-0 flex-1 bg-transparent text-base text-ink outline-none placeholder:text-ink/50" />
           <button type="submit" class="shrink-0 rounded-full bg-brand px-6 py-3 text-base font-medium text-white transition-colors hover:bg-brand-dark">Search</button>
         </form>
       </div>
+      <!-- Featured article -->
+      <div class="flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0_0_25px_rgba(0,0,0,0.05)] lg:flex-row lg:gap-12">
+        <div class="order-2 flex flex-1 flex-col items-center justify-center gap-6 p-6 text-center sm:p-12 lg:order-1">
+          <h2 class="font-serif text-[24px] font-normal leading-[32px] text-[#212321] sm:text-[30px] sm:leading-[40px] xl:text-[36px] xl:leading-[46px] xl:tracking-[-0.72px]">Does PTSD Ever Go Away? Recovery, Flare-Ups, and Chronic PTSD</h2>
+          <div class="btn-pair sm:justify-center"><a href="https://nuviewtreatment.com/blog/does-ptsd-go-away" target="_blank" rel="noopener" class="btn-primary">Read Full Article</a></div>
+        </div>
+        <div class="relative order-1 h-56 sm:h-80 lg:order-2 lg:h-auto lg:min-h-[368px] lg:flex-1"><img src="assets/blog-does-ptsd-go-away.jpg" alt="Man standing by a bright window with arms crossed, looking ahead" class="absolute inset-0 size-full object-cover" /></div>
+      </div>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-12">
+        <a href="https://nuviewtreatment.com/blog/ptsd-and-anger" target="_blank" rel="noopener" class="group relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-shadow hover:shadow-[0_8px_40px_rgba(28,131,122,0.15)]" data-post>
+          <span class="block h-[220px] overflow-hidden"><img src="assets/blog-ptsd-anger.jpg" alt="" class="size-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" /></span>
+          <span class="flex flex-col gap-4 p-6">
+            <time class="text-[10px] uppercase leading-none tracking-[2px] text-[#7b7d7b]">November 27, 2026</time>
+            <span class="font-serif text-2xl font-medium capitalize leading-8 text-[#212321] group-hover:text-brand">PTSD and Anger: Why Outbursts Happen and How to Manage Them</span>
+          </span>
+          <img src="assets/blog-arrow.svg" alt="" class="pointer-events-none absolute right-3 top-3 size-[50px]" />
+        </a>
         <a href="https://nuviewtreatment.com/blog/how-to-stop-ptsd-nightmares" target="_blank" rel="noopener" class="group relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0_0_50px_rgba(0,0,0,0.05)] transition-shadow hover:shadow-[0_8px_40px_rgba(28,131,122,0.15)]" data-post>
           <span class="block h-[220px] overflow-hidden"><img src="assets/blog-ptsd-nightmares.jpg" alt="" class="size-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" /></span>
           <span class="flex flex-col gap-4 p-6">

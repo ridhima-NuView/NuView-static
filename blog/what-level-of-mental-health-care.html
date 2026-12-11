@@ -180,6 +180,9 @@
     <!-- ============ BLOG HERO (teal band + featured image) ============ -->
     <section class="relative overflow-hidden">
       <div class="wrap flex flex-col items-center gap-5 pt-12 text-center sm:pt-16 xl:pt-24">
+        <nav aria-label="Breadcrumb" class="rounded-full border border-brand/15 bg-white/80 px-4 py-2 text-[13px] leading-5 text-[#212321]/70">
+          <a href="../index.html" class="underline hover:text-brand">Home</a><span class="px-1.5" aria-hidden="true">/</span><a href="../blog.html" class="underline hover:text-brand">Blog</a><span class="px-1.5" aria-hidden="true">/</span><a href="https://nuviewtreatment.com/blog/tag/mental-health" target="_blank" rel="noopener" class="underline hover:text-brand">Mental Health</a><span class="px-1.5" aria-hidden="true">/</span><span aria-current="page">What Level of Mental Health Care Do You Need?</span>
+        </nav>
         <h1 class="max-w-[1040px] font-serif text-[36px] font-normal leading-[46px] text-ink sm:text-5xl sm:leading-[60px] xl:text-[56px] xl:leading-[70px]">What Level of <span class="italic">Mental Health Care</span> Do You Need?</h1>
         <ul class="flex flex-wrap items-center justify-center gap-3 text-[13px] leading-5 text-ink/90">
           <li class="rounded-full border border-brand/35 bg-white/[0.12] px-3.5 py-1.5">Author: <a href="https://nuviewtreatment.com/editorial-policy#who-reviews-our-content" target="_blank" rel="noopener" class="font-semibold underline hover:text-brand">Editorial Team</a></li>
@@ -194,13 +197,7 @@
       </div>
     </section>
 
-    <!-- ============ EDITORIAL NOTE ============ -->
-    <div class="wrap pb-10 pt-10 sm:pb-12 sm:pt-12 xl:pb-16 xl:pt-20">
-      <p class="flex items-start justify-center gap-3 rounded-xl bg-brand/[0.08] px-5 py-3.5 text-[15px] leading-6 text-ink/75 sm:items-center">
-        <img src="../assets/icon-shield-check.svg" alt="" class="mt-0.5 size-5 shrink-0 sm:mt-0" />
-        <span>This content has been reviewed and edited in accordance with our editorial policy. <a href="https://nuviewtreatment.com/editorial-policy" target="_blank" rel="noopener" class="text-ink underline hover:text-brand">Read our editorial policy</a></span>
-      </p>
-    </div>
+    <div class="pt-10 sm:pt-12 xl:pt-20" aria-hidden="true"></div>
 
     <!-- ============ ARTICLE + SIDEBAR ============ -->
     <div class="wrap flex flex-col gap-10 pb-16 lg:grid lg:grid-cols-[minmax(0,1fr)_340px] lg:items-start lg:gap-10 lg:pb-24 xl:grid-cols-[minmax(0,1fr)_382px] xl:gap-12 xl:pb-[120px]">
@@ -376,6 +373,27 @@
       </aside>
     </div>
 
+    <!-- ============ CLINICALLY REVIEWED BY ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-6 rounded-[20px] border border-brand/[0.12] bg-white p-6 shadow-[0_12px_32px_rgba(28,131,122,0.06)] sm:p-10">
+        <div class="flex flex-col gap-6 sm:flex-row sm:items-start sm:gap-8">
+          <div class="flex items-center gap-5 sm:w-[300px] sm:shrink-0">
+            <img src="../assets/team-joseph-mwangi.jpg" alt="Joseph Mwangi, PMHNP-BC" class="size-20 shrink-0 rounded-full object-cover object-top" loading="lazy" />
+            <div class="flex flex-col gap-1">
+              <h2 class="text-[13px] font-medium uppercase leading-5 tracking-[1.3px] text-brand">Clinically Reviewed By</h2>
+              <h3 class="font-serif text-[22px] font-medium leading-[30px] text-ink"><a href="https://nuviewtreatment.com/our-staff/joseph-mwangi" target="_blank" rel="noopener" class="hover:text-brand">Joseph Mwangi, PMHNP-BC</a></h3>
+              <p class="text-[15px] font-semibold leading-6 text-ink/80">Psychiatric Practitioner</p>
+            </div>
+          </div>
+          <p class="body-text flex-1 text-ink">Joseph is a Board-Certified Psychiatric Mental Health Nurse Practitioner with 21 years of overall healthcare experience, including 3 years specializing in psychiatric care. He holds a Master's degree in Psychiatric Mental Health Nurse Practitioner from Walden University. His clinical focus includes mood disorders, anxiety disorders, PTSD, and ADHD, with a holistic approach combining medication management and evidence-based therapy.</p>
+        </div>
+        <p class="flex items-start gap-3 rounded-xl bg-brand/[0.08] px-5 py-3.5 text-[15px] leading-6 text-ink/75 sm:items-center">
+          <img src="../assets/icon-shield-check.svg" alt="" class="mt-0.5 size-5 shrink-0 sm:mt-0" />
+          <span>This content has been reviewed and edited in accordance with our editorial policy. <a href="../editorial-policy.html" class="text-ink underline hover:text-brand">Read our editorial policy</a></span>
+        </p>
+      </div>
+    </section>
+
     <!-- ============ HELPFUL READINGS ============ -->
     <section class="wrap flex flex-col gap-8 pb-16 lg:pb-24 xl:pb-[120px]">
       <h2 class="h2 text-ink">Helpful <span class="italic">Readings</span></h2>
@@ -385,20 +403,6 @@
           <div class="flex flex-col gap-2.5 p-6">
             <time datetime="2026-11-20" class="text-[13px] font-medium leading-5 text-brand">November 20, 2026</time>
             <h3 class="font-serif text-[22px] font-medium leading-[30px] text-ink"><a href="https://nuviewtreatment.com/blog/how-to-stop-ptsd-nightmares" target="_blank" rel="noopener" class="after:absolute after:inset-0 group-hover:text-brand">PTSD Nightmares: Why They Happen and How to Stop Them</a></h3>
-          </div>
-        </article>
-        <article class="group relative flex flex-col overflow-hidden rounded-[20px] border border-brand/[0.12] bg-white">
-          <img src="../assets/blog-read-2.jpg" alt="Paper speech bubbles with question marks" class="h-[220px] w-full object-cover" loading="lazy" />
-          <div class="flex flex-col gap-2.5 p-6">
-            <time datetime="2026-11-05" class="text-[13px] font-medium leading-5 text-brand">November 5, 2026</time>
-            <h3 class="font-serif text-[22px] font-medium leading-[30px] text-ink"><a href="https://nuviewtreatment.com/blog/military-drug-test" target="_blank" rel="noopener" class="after:absolute after:inset-0 group-hover:text-brand">Military Drug Test: What’s Tested, Detection Windows, and Consequences</a></h3>
-          </div>
-        </article>
-        <article class="group relative flex flex-col overflow-hidden rounded-[20px] border border-brand/[0.12] bg-white">
-          <img src="../assets/blog-read-3.jpg" alt="Road signs pointing “This way” and “That way”" class="h-[220px] w-full object-cover" loading="lazy" />
-          <div class="flex flex-col gap-2.5 p-6">
-            <time datetime="2026-11-03" class="text-[13px] font-medium leading-5 text-brand">November 3, 2026</time>
-            <h3 class="font-serif text-[22px] font-medium leading-[30px] text-ink"><a href="https://nuviewtreatment.com/blog/weight-loss-medications-and-alcohol" target="_blank" rel="noopener" class="after:absolute after:inset-0 group-hover:text-brand">Can Weight-Loss Medications Change Your Relationship With Alcohol?</a></h3>
           </div>
         </article>
       </div>

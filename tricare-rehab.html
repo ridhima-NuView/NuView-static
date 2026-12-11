@@ -211,7 +211,7 @@
       <div class="wrap flex flex-col items-start gap-6 py-12 sm:py-16 lg:flex-row lg:items-center lg:gap-10 xl:py-20">
         <span class="flex size-[72px] shrink-0 items-center justify-center rounded-full bg-white xl:size-[88px]"><img src="assets/icon-crisis-shield.svg" alt="" class="size-[34px] xl:size-[41px]" /></span>
         <div class="flex flex-1 flex-col gap-3 text-white/80">
-          <h2 class="font-serif text-[28px] leading-[36px] sm:text-[32px] sm:leading-[40px]">Need <span class="italic">Immediate Help?</span></h2>
+          <h2 class="font-serif text-[28px] leading-[38px] sm:text-[32px] sm:leading-[40px]">Need <span class="italic">Immediate Help?</span></h2>
           <p class="text-base leading-[26px] sm:text-[18px] sm:leading-[30px]">Call the Veterans Crisis Line: dial <a href="tel:988" class="font-medium text-white underline">988, then press 1</a>, or text <a href="sms:838255" class="font-medium text-white underline">838255</a>. Free, confidential, 24/7. In an emergency, call <a href="tel:911" class="font-medium text-white underline">911</a>.</p>
         </div>
       </div>
@@ -247,31 +247,41 @@
         <h2 class="h2">Levels <span class="italic">of Care</span></h2>
         <p class="body-text text-[#212321]/85">NuView provides structured outpatient treatment for individuals who need support addressing substance use while continuing to live at home.</p>
       </div>
-      <div class="grid gap-4 md:grid-cols-3 lg:gap-6">
-        <article class="flex flex-col justify-between gap-6 rounded-2xl bg-white p-5 shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-7">
-          <div class="flex flex-col gap-4">
-            <span class="block size-12 sm:size-14"><img src="assets/prog-php.svg" alt="" class="m-1 size-10" /></span>
-            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Partial Hospitalization Program (PHP)</h3>
-            <p class="text-base leading-[1.5] text-[#212321]/75 sm:text-[18px]">PHP provides a structured level of outpatient care for substance use concerns, with treatment delivered throughout the day. It offers more support than traditional outpatient care while allowing you to return home outside of treatment hours.</p>
+      <!-- Mobile: swipeable full-width cards with arrows (js/sliders.js [data-mobile-slider]). md and up: grid. -->
+      <div class="flex w-full flex-col items-center gap-8" data-mobile-slider>
+        <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 md:grid-cols-3 lg:gap-6" data-track>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/prog-php-teal.svg" alt="" class="block size-full max-w-none" /></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Partial Hospitalization Program (PHP)</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">PHP provides a structured level of outpatient care for substance use concerns, with treatment delivered throughout the day. It offers more support than traditional outpatient care while allowing you to return home outside of treatment hours.</p>
+            <a href="treatment-programs/partial-hospitalization-program.html" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark sm:text-base">Learn more about PHP&nbsp; →</a>
           </div>
-          <a href="https://nuviewtreatment.com/treatment-programs/partial-hospitalization-program" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark sm:text-base">Learn more about PHP&nbsp; →</a>
-        </article>
-        <article class="flex flex-col justify-between gap-6 rounded-2xl bg-white p-5 shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-7">
-          <div class="flex flex-col gap-4">
-            <span class="block size-12 sm:size-14"><img src="assets/prog-iop.svg" alt="" class="m-1 size-10" /></span>
-            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Intensive Outpatient Program (IOP)</h3>
-            <p class="text-base leading-[1.5] text-[#212321]/75 sm:text-[18px]">IOP provides structured treatment for substance use while allowing participants to maintain more of their regular daily responsibilities. The frequency and intensity of care are designed around clinical needs.</p>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/prog-iop-teal.svg" alt="" class="block size-full max-w-none" /></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Intensive Outpatient Program (IOP)</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">IOP provides structured treatment for substance use while allowing participants to maintain more of their regular daily responsibilities. The frequency and intensity of care are designed around clinical needs.</p>
+            <a href="treatment-programs/intensive-outpatient-program.html" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark sm:text-base">Learn more about IOP&nbsp; →</a>
           </div>
-          <a href="https://nuviewtreatment.com/treatment-programs/intensive-outpatient-program" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark sm:text-base">Learn more about IOP&nbsp; →</a>
-        </article>
-        <article class="flex flex-col justify-between gap-6 rounded-2xl bg-white p-5 shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-7">
-          <div class="flex flex-col gap-4">
-            <span class="block size-12 sm:size-14"><img src="assets/prog-tele.svg" alt="" class="m-1 size-10" /></span>
-            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Telehealth</h3>
-            <p class="text-base leading-[1.5] text-[#212321]/75 sm:text-[18px]">For eligible California residents, telehealth can provide access to substance use treatment through secure virtual services.</p>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/prog-tele-teal.svg" alt="" class="block size-full max-w-none" /></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Telehealth</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">For eligible California residents, telehealth can provide access to substance use treatment through secure virtual services.</p>
+            <a href="treatment-programs/telehealth.html" class="mt-auto self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark sm:text-base">Learn more about Telehealth Treatment&nbsp; →</a>
           </div>
-          <a href="https://nuviewtreatment.com/treatment-programs/telehealth" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark sm:text-base">Learn more about Telehealth Treatment&nbsp; →</a>
-        </article>
+        </div>
+        <div class="flex gap-4 sm:hidden">
+          <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+          <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
+        </div>
       </div>
     </section>
 
@@ -293,10 +303,10 @@
               </ul>
               <p>We provide <a href="https://nuviewtreatment.com/medical-services/addiction-medicine" target="_blank" rel="noopener" class="font-medium text-brand underline hover:text-brand-dark">medication-assisted treatment (MAT)</a> for alcohol use and opioid use disorders, and offer medication management services, if needed.</p>
             </div>
-            <div class="btn-pair"><a href="https://nuviewtreatment.com/substance-use-disorder" target="_blank" rel="noopener" class="btn-primary" aria-label="Learn more about Substance Use Disorder Treatment">Learn more</a></div>
+            <div class="btn-pair"><a href="substance-use-disorder.html" class="btn-primary" aria-label="Learn more about Substance Use Disorder Treatment">Learn more</a></div>
           </div>
           <div class="flex flex-col items-start gap-6">
-            <h3 class="font-serif text-[28px] leading-[1.25] text-[#212321] sm:text-[32px]">Dual Diagnosis <span class="italic">Treatment</span></h3>
+            <h3 class="font-serif text-[24px] leading-[1.25] text-[#212321] sm:text-[32px]">Dual Diagnosis <span class="italic">Treatment</span></h3>
             <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[17px]">Substance use concerns can occur alongside mental health conditions such as depression, anxiety, PTSD, or trauma-related symptoms. When both are present, addressing them together can be an important part of treatment.</p>
             <div class="btn-pair"><a href="dual-diagnosis-treatment.html" class="btn-primary" aria-label="Explore Dual Diagnosis Treatment in Los Angeles">Explore more</a></div>
           </div>
@@ -321,17 +331,29 @@
           <h2 class="h2">Referrals and Authorizations <span class="italic">for Substance Use Treatment</span></h2>
           <p class="body-text text-[#212321]/85">Referral and authorization requirements depend on your TRICARE plan, beneficiary status, and the type of care you need.</p>
         </div>
-        <div class="grid w-full gap-4 sm:grid-cols-2 lg:gap-6">
-          <article class="flex flex-col gap-4 rounded-2xl bg-white p-5 shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-7">
-            <span class="block size-12 sm:size-14"><img src="assets/prog-php.svg" alt="" class="m-1 size-10" /></span>
-            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">Substance use treatment</h3>
-            <p class="text-[15px] leading-[1.5] text-[#212321]/75">Care for drug and alcohol use may require a referral or authorization, depending on your TRICARE plan and how TriWest, the West Region contractor, handles it.</p>
-          </article>
-          <article class="flex flex-col gap-4 rounded-2xl bg-white p-5 shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-7">
-            <span class="block size-12 sm:size-14"><img src="assets/prog-iop.svg" alt="" class="m-1 size-10" /></span>
-            <h3 class="text-xl font-medium leading-[1.25] text-[#212321]">PHP and IOP</h3>
-            <p class="text-[15px] leading-[1.5] text-[#212321]/75">These structured outpatient levels of care may also have their own requirements, depending on your plan and TriWest.</p>
-          </article>
+        <div class="flex w-full flex-col items-center gap-8" data-mobile-slider>
+          <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 lg:gap-6" data-track>
+            <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+              <span class="relative block size-16 shrink-0" aria-hidden="true">
+                <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+                <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/prog-php-teal.svg" alt="" class="block size-full max-w-none" /></span>
+              </span>
+              <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">Substance use treatment</h3>
+              <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Care for drug and alcohol use may require a referral or authorization, depending on your TRICARE plan and how TriWest, the West Region contractor, handles it.</p>
+            </div>
+            <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+              <span class="relative block size-16 shrink-0" aria-hidden="true">
+                <img src="assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+                <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><img src="assets/prog-iop-teal.svg" alt="" class="block size-full max-w-none" /></span>
+              </span>
+              <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">PHP and IOP</h3>
+              <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">These structured outpatient levels of care may also have their own requirements, depending on your plan and TriWest.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 sm:hidden">
+            <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+            <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
+          </div>
         </div>
         <p class="max-w-[900px] text-center text-base leading-[1.65] text-[#212321]/85">Our admissions team verifies what applies to your coverage and helps you through any required steps before treatment begins.</p>
       </div>
@@ -342,7 +364,7 @@
       <div class="wrap flex flex-col items-start gap-6 py-12 sm:py-16 lg:flex-row lg:items-center lg:gap-10 xl:py-20">
         <span class="flex size-[72px] shrink-0 items-center justify-center rounded-full bg-white xl:size-[88px]"><img src="assets/icon-receipt.svg" alt="" class="size-[34px] xl:size-[41px]" /></span>
         <div class="flex flex-1 flex-col gap-3">
-          <h2 class="font-serif text-[28px] leading-[40px] sm:text-[40px] sm:leading-[46px] xl:text-[48px]">What to Expect: <span class="italic">Costs &amp; Copays</span></h2>
+          <h2 class="font-serif text-[28px] leading-[38px] sm:text-[40px] sm:leading-[46px] xl:text-[48px]">What to Expect: <span class="italic">Costs &amp; Copays</span></h2>
           <div class="flex flex-col gap-3 text-base leading-[26px] text-white/80 sm:text-[18px] sm:leading-[30px]">
             <p>Your out-of-pocket costs for TRICARE drug and alcohol treatment depend on your specific plan, beneficiary status, network requirements, and the type of care you receive.</p>
             <p>Rather than estimate a cost that may not apply to you, our admissions team can verify your benefits and help you understand any applicable deductible, copay, or coinsurance before treatment begins.</p>

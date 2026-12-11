@@ -186,7 +186,7 @@
             <nav aria-label="Breadcrumb" class="rounded-full border border-brand/15 bg-white/80 px-4 py-2 text-[13px] leading-5 text-[#212321]/70">
               <a href="../index.html" class="underline hover:text-brand">Home</a><span class="px-1.5" aria-hidden="true">/</span><a href="../insurance.html" class="hover:text-brand">Insurance</a><span class="px-1.5" aria-hidden="true">/</span><span aria-current="page" class="text-[#212321]">Aetna</span>
             </nav>
-            <h1 class="font-serif text-[36px] font-normal leading-[1.15] text-ink sm:text-5xl xl:text-[56px] xl:leading-[1.12]"><span class="italic">Aetna Coverage</span> at NuView Treatment Center</h1>
+            <h1 class="font-serif text-[36px] font-normal leading-[46px] text-ink sm:text-5xl sm:leading-[1.15] xl:text-[56px] xl:leading-[1.12]"><span class="italic">Aetna Coverage</span> at NuView Treatment Center</h1>
             <div class="flex flex-col gap-3 text-base leading-[1.65] text-[#212321]/85">
               <p>If you carry Aetna insurance, NuView can help you explore what your specific plan covers and what treatment could look like from here.</p>
               <p>Coverage can vary by plan, but our admissions team confirms the details directly with Aetna before you begin treatment, so you know exactly what to expect.</p>
@@ -231,46 +231,45 @@
         <h2 class="h2 text-ink lg:w-[440px] lg:shrink-0">Understanding Your <span class="italic">Aetna Plan Type</span></h2>
         <p class="text-base leading-[1.65] text-[#212321]/85">Aetna offers several different plan structures, and which one you have affects how you'll access treatment.</p>
       </div>
-      <div class="grid gap-4 sm:grid-cols-2 lg:gap-6 xl:grid-cols-4">
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12">
-          <div class="relative size-12 shrink-0">
-            <img src="../assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 9.58% 18.75% 25%"><div class="absolute" style="inset:-2.34% -2.39%"><img src="../assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></div></div></div>
+      <!-- Mobile: swipeable full-width cards with arrows (js/sliders.js [data-mobile-slider]). sm and up: grid. -->
+      <div class="flex w-full flex-col items-center gap-8" data-mobile-slider>
+        <div class="no-scrollbar -mx-5 -my-6 flex w-[calc(100%+40px)] snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 py-6 sm:m-0 sm:grid sm:w-full sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:p-0 lg:gap-6 xl:grid-cols-4" data-track>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="../assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:14.58% 9.58% 18.75% 25%"><div class="absolute" style="inset:-2.34% -2.39%"><img src="../assets/icon-primary-care.svg" alt="" class="block size-full max-w-none" /></div></div></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">HMO</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Requires a primary care physician and a referral to see a specialist, but many Aetna HMOs allow direct access to behavioral health without a referral.</p>
           </div>
-          <div class="flex flex-col gap-4">
-            <h3 class="font-serif text-2xl font-medium leading-8 text-[#262323]">HMO</h3>
-          <p class="text-base leading-[1.6] text-[#262323] sm:text-[18px] sm:leading-7">Requires a primary care physician and a referral to see a specialist, but many Aetna HMOs allow direct access to behavioral health without a referral.</p>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="../assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:14.58% 8.33% 18.99% 25%"><div class="absolute" style="inset:-1.01%"><img src="../assets/ins-plan-ppo.svg" alt="" class="block size-full max-w-none" /></div></div></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">PPO</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">The most flexible option, no referral needed to see a specialist, including for behavioral health.</p>
+          </div>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="../assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:14.58% 10.42% 12.5% 14.58%"><div class="absolute" style="inset:-2.14% -2.08%"><img src="../assets/ins-plan-epo.svg" alt="" class="block size-full max-w-none" /></div></div></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">EPO</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">No referral required in most cases, but covers in-network care only, except in emergencies.</p>
+          </div>
+          <div class="flex w-full shrink-0 snap-start flex-col gap-4 rounded-3xl border border-brand/[0.12] bg-white px-5 py-7 sm:w-auto sm:px-8 sm:py-9">
+            <span class="relative block size-16 shrink-0" aria-hidden="true">
+              <img src="../assets/icon-tint.svg" alt="" class="absolute left-[37.5%] top-[37.5%] size-[56.25%]" />
+              <span class="absolute left-0 top-0 size-[81.25%] overflow-hidden"><div class="absolute" style="inset:12.5% 25%"><div class="absolute" style="inset:-2.08% -3.13%"><img src="../assets/ins-plan-pos.svg" alt="" class="block size-full max-w-none" /></div></div></span>
+            </span>
+            <h3 class="font-serif text-2xl font-medium leading-[1.25] text-[#212321]">POS</h3>
+            <p class="text-base leading-[1.65] text-[#212321]/85 sm:text-[15px]">Blends flexibility and cost; referrals are sometimes required depending on the specific plan.</p>
           </div>
         </div>
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12">
-          <div class="relative size-12 shrink-0">
-            <img src="../assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 8.33% 18.99% 25%"><div class="absolute" style="inset:-1.01%"><img src="../assets/ins-plan-ppo.svg" alt="" class="block size-full max-w-none" /></div></div></div>
-          </div>
-          <div class="flex flex-col gap-4">
-            <h3 class="font-serif text-2xl font-medium leading-8 text-[#262323]">PPO</h3>
-          <p class="text-base leading-[1.6] text-[#262323] sm:text-[18px] sm:leading-7">The most flexible option, no referral needed to see a specialist, including for behavioral health.</p>
-          </div>
-        </div>
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12">
-          <div class="relative size-12 shrink-0">
-            <img src="../assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:14.58% 10.42% 12.5% 14.58%"><div class="absolute" style="inset:-2.14% -2.08%"><img src="../assets/ins-plan-epo.svg" alt="" class="block size-full max-w-none" /></div></div></div>
-          </div>
-          <div class="flex flex-col gap-4">
-            <h3 class="font-serif text-2xl font-medium leading-8 text-[#262323]">EPO</h3>
-          <p class="text-base leading-[1.6] text-[#262323] sm:text-[18px] sm:leading-7">No referral required in most cases, but covers in-network care only, except in emergencies.</p>
-          </div>
-        </div>
-        <div class="flex flex-col gap-8 rounded-2xl bg-white p-6 drop-shadow-[0_0_15px_rgba(0,0,0,0.05)] xl:gap-12">
-          <div class="relative size-12 shrink-0">
-            <img src="../assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" />
-            <div class="absolute left-0 top-0 size-[52px] overflow-hidden"><div class="absolute" style="inset:12.5% 25%"><div class="absolute" style="inset:-2.08% -3.13%"><img src="../assets/ins-plan-pos.svg" alt="" class="block size-full max-w-none" /></div></div></div>
-          </div>
-          <div class="flex flex-col gap-4">
-            <h3 class="font-serif text-2xl font-medium leading-8 text-[#262323]">POS</h3>
-          <p class="text-base leading-[1.6] text-[#262323] sm:text-[18px] sm:leading-7">Blends flexibility and cost; referrals are sometimes required depending on the specific plan.</p>
-          </div>
+        <div class="flex gap-4 sm:hidden">
+          <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="../assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+          <button type="button" class="arrow-next" data-next aria-label="Next"><img src="../assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
         </div>
       </div>
       <div class="flex flex-col gap-2 rounded-2xl bg-white px-6 py-6 text-base leading-[1.65] text-[#212321] sm:px-8 sm:py-7">
@@ -337,7 +336,7 @@
       <div class="wrap flex flex-col items-start gap-6 py-12 sm:py-16 lg:flex-row lg:items-center lg:gap-10 xl:py-20">
         <span class="flex size-[72px] shrink-0 items-center justify-center rounded-full bg-white"><img src="../assets/ins-cost-wallet.svg" alt="" class="size-[34px]" /></span>
         <div class="flex flex-1 flex-col gap-3">
-          <h2 class="font-serif text-[28px] leading-[40px] sm:text-[40px] sm:leading-[46px] xl:text-[48px]">What to Expect: <span class="italic">Costs &amp; Copays</span></h2>
+          <h2 class="font-serif text-[28px] leading-[38px] sm:text-[40px] sm:leading-[46px] xl:text-[48px]">What to Expect: <span class="italic">Costs &amp; Copays</span></h2>
           <div class="flex flex-col gap-3 text-base leading-[26px] text-white/80 sm:text-[18px] sm:leading-[30px]">
             <p>Because Aetna offers a range of plan types, your specific deductible, copay, and coinsurance depend on your individual plan - they're not the same for every member.</p>
             <p>Rather than estimate a general range that may not apply to you, our admissions team confirms your exact costs directly as part of your free benefits verification, so you know precisely what to expect before treatment begins.</p>
@@ -488,7 +487,7 @@
     <!-- ============ GETTING STARTED ============ -->
     <section class="wrap flex flex-col gap-10 pb-16 lg:flex-row lg:items-center lg:gap-12 lg:pb-24 xl:pb-[108px]">
       <div class="flex flex-1 flex-col gap-5 rounded-2xl bg-white px-6 py-8 sm:p-12">
-        <h2 class="h2 mb-1 text-ink">Getting started with NuView Treatment</h2>
+        <h2 class="h2 mb-1 text-ink">Getting Started With NuView Treatment</h2>
         <p class="text-base italic leading-7 text-black sm:text-[18px]">Reaching out starts with a conversation, not a commitment. You'll share your insurance information, and our team will confirm your benefits, walk you through what your plan actually covers, and answer any questions along the way.</p>
         <p class="text-base leading-7 text-black sm:text-[18px]">From there, you'll complete a brief, confidential clinical assessment so we can recommend the right level of care for your situation. If your plan requires authorization before treatment begins, we handle that conversation directly, so you don't have to navigate it yourself.</p>
         <p class="text-base leading-7 text-black sm:text-[18px]">Once everything's confirmed, you can begin treatment on a timeline that makes sense for you.</p>
@@ -669,5 +668,6 @@
     </div>
   </footer>
 
+  <script src="../js/sliders.js"></script>
 </body>
 </html>
