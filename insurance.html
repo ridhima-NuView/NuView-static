@@ -41,9 +41,9 @@
   <style type="text/tailwindcss">
     @layer components {
       .wrap { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-20; }
-      .h2 { @apply font-serif font-normal text-[28px] leading-[38px] tracking-[-0.56px] sm:text-[40px] sm:leading-[54px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
+      .h2 { @apply font-serif font-normal text-[24px] leading-[36px] tracking-[-0.48px] sm:text-[40px] sm:leading-[54px] sm:tracking-[-0.56px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
       .body-text { @apply text-base leading-[26px] sm:text-[18px] sm:leading-[28px]; }
-      .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-b-4 px-6 py-5 text-sm font-semibold uppercase leading-4 transition-colors sm:px-10; }
+      .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-b-4 px-6 py-4 text-sm font-semibold uppercase leading-4 transition-colors sm:px-10 sm:py-5; }
       .btn-primary { @apply btn border-brand border-b-brand-dark bg-brand text-white hover:bg-[#17736b]; }
       .btn-outline { @apply btn border-ink text-ink hover:bg-ink/5; }
       .btn-white { @apply btn border-white border-b-ink bg-white text-ink drop-shadow-[0_4px_8px_rgba(0,0,0,0.1)] hover:bg-mint; }
@@ -53,7 +53,7 @@
       .arrow-btn { @apply flex size-11 shrink-0 items-center justify-center rounded-full transition disabled:opacity-40 max-sm:[&>img]:size-5 sm:size-14; } /* smaller on mobile */
       .arrow-prev { @apply arrow-btn border border-brand/35 bg-white hover:bg-mint; }
       .arrow-next { @apply arrow-btn bg-brand hover:bg-[#17736b]; }
-      .plan-pill { @apply inline-flex items-center gap-2 rounded-full border border-brand/[0.18] bg-brand/[0.06] px-3.5 py-2 text-sm leading-normal text-[#212321] transition-colors hover:border-brand hover:bg-brand/10 sm:px-[18px] sm:py-2.5 sm:text-[15px]; }
+      .plan-pill { @apply inline-flex items-center gap-2 rounded-full border border-brand/[0.18] bg-brand/[0.06] px-3.5 py-2 text-sm leading-normal text-[#141515] transition-colors hover:border-brand hover:bg-brand/10 sm:px-[18px] sm:py-2.5; }
     }
   </style>
   <link rel="stylesheet" href="css/site.css" />
@@ -71,62 +71,62 @@
 
         <nav class="hidden items-center gap-4 xl:flex min-[1400px]:gap-6" aria-label="Main">
           <div class="group/dd relative">
-            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#212321] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
             <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 left-0">
               <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
-                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="about-us.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Who we are</a><a href="our-staff.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Our Staff</a><a href="our-facility.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Our Facility</a><a href="testimonial.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Testimonials</a><a href="media-center.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Media Center</a><a href="faq.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">FAQ</a></div>
+                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="about-us.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Who we are</a><a href="our-staff.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Our Staff</a><a href="our-facility.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Our Facility</a><a href="testimonial.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Testimonials</a><a href="media-center.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Media Center</a><a href="faq.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">FAQ</a></div>
               </div>
             </div>
           </div>
           <div class="group/dd relative">
-            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#212321] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
             <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 left-0">
               <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
-                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="https://nuviewtreatment.com/mental-health-disorders" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Mental Health</a><a href="substance-use-disorder.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Substance Use</a><a href="dual-diagnosis-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Dual Diagnosis</a></div>
+                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="https://nuviewtreatment.com/mental-health-disorders" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Mental Health</a><a href="substance-use-disorder.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Substance Use</a><a href="dual-diagnosis-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Dual Diagnosis</a></div>
               </div>
             </div>
           </div>
           <div class="group/dd relative">
-            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#212321] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
             <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 left-0">
               <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
-                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="treatment-programs/partial-hospitalization-program.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Partial Hospitalization Program (PHP)</a><a href="treatment-programs/intensive-outpatient-program.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Intensive Outpatient Program (IOP)</a><a href="treatment-programs/evening-iop.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Evening IOP</a><a href="treatment-programs/telehealth.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Telehealth</a></div>
+                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="treatment-programs/partial-hospitalization-program.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Partial Hospitalization Program (PHP)</a><a href="treatment-programs/intensive-outpatient-program.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Intensive Outpatient Program (IOP)</a><a href="treatment-programs/evening-iop.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Evening IOP</a><a href="treatment-programs/telehealth.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Telehealth</a></div>
               </div>
             </div>
           </div>
           <div class="group/dd relative">
-            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#212321] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
             <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 left-0">
               <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
-                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="https://nuviewtreatment.com/individual-therapy" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Individual Therapy</a><a href="group-therapy.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Group Therapy</a><a href="case-management.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Case Management</a><a href="medical-services.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Medical Services</a></div>
+                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="https://nuviewtreatment.com/individual-therapy" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Individual Therapy</a><a href="group-therapy.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Group Therapy</a><a href="case-management.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Case Management</a><a href="medical-services.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Medical Services</a></div>
               </div>
             </div>
           </div>
           <div class="group/dd relative">
-            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#212321] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
             <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 left-1/2 -translate-x-1/2">
               <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
                 <div class="grid w-[600px] grid-cols-2 gap-2">
-                  <div class="flex flex-col"><p class="px-4 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.08em] text-brand">Veterans — VA benefits</p><a href="veterans.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Treatment for Veterans</a><a href="veterans/addiction-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Drug &amp; Alcohol Treatment for Veterans</a><a href="https://nuviewtreatment.com/veterans/ptsd-and-trauma-treatment" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">PTSD &amp; Trauma Treatment for Veterans</a><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Using VA Community Care</a></div>
-                  <div class="flex flex-col"><p class="px-4 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.08em] text-brand">TRICARE &amp; Military Families</p><a href="https://nuviewtreatment.com/insurance/tricare" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">TRICARE Coverage</a><a href="tricare-mental-health-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">TRICARE Mental Health Treatment</a><a href="tricare-rehab.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">TRICARE Drug &amp; Alcohol Treatment</a><a href="military-families.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Military Spouses &amp; Families</a></div>
+                  <div class="flex flex-col"><p class="px-4 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.08em] text-brand">Veterans — VA benefits</p><a href="veterans.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Treatment for Veterans</a><a href="veterans/addiction-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Drug &amp; Alcohol Treatment for Veterans</a><a href="https://nuviewtreatment.com/veterans/ptsd-and-trauma-treatment" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">PTSD &amp; Trauma Treatment for Veterans</a><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Using VA Community Care</a></div>
+                  <div class="flex flex-col"><p class="px-4 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.08em] text-brand">TRICARE &amp; Military Families</p><a href="https://nuviewtreatment.com/insurance/tricare" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">TRICARE Coverage</a><a href="tricare-mental-health-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">TRICARE Mental Health Treatment</a><a href="tricare-rehab.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">TRICARE Drug &amp; Alcohol Treatment</a><a href="military-families.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Military Spouses &amp; Families</a></div>
                 </div>
                 <a href="refer-a-veteran.html" class="mt-2 block rounded-xl border-t border-brand/10 px-4 pb-2.5 pt-3 text-[15px] font-medium leading-[22px] text-brand hover:bg-mint">For VA providers: Refer a Veteran</a>
               </div>
             </div>
           </div>
           <div class="group/dd relative">
-            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#212321] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
             <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 right-0">
               <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
-                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="insurance.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Check My Coverage</a><a href="insurance/aetna.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Aetna</a><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">VA Community Care (TriWest)</a><a href="https://nuviewtreatment.com/insurance/blue-cross-blue-shield" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Blue Cross Blue Shield</a><a href="https://nuviewtreatment.com/insurance/cigna" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Cigna</a><a href="https://nuviewtreatment.com/insurance/unitedhealthcare" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">UnitedHealthcare</a><a href="insurance.html#all-plans" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">See all plans we accept</a></div>
+                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="insurance.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Check My Coverage</a><a href="insurance/aetna.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Aetna</a><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">VA Community Care (TriWest)</a><a href="https://nuviewtreatment.com/insurance/blue-cross-blue-shield" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Blue Cross Blue Shield</a><a href="https://nuviewtreatment.com/insurance/cigna" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Cigna</a><a href="https://nuviewtreatment.com/insurance/unitedhealthcare" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">UnitedHealthcare</a><a href="insurance.html#all-plans" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">See all plans we accept</a></div>
               </div>
             </div>
           </div>
           <div class="group/dd relative">
-            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#212321] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
             <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 right-0">
               <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
-                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="admission-process.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">How Admission Works</a><a href="refer-a-client.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Refer A Client</a><a href="refer-a-veteran.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Refer a Veteran</a><a href="contact-us.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Contact Us</a></div>
+                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="admission-process.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">How Admission Works</a><a href="refer-a-client.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Refer A Client</a><a href="refer-a-veteran.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Refer a Veteran</a><a href="contact-us.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Contact Us</a></div>
               </div>
             </div>
           </div>
@@ -146,31 +146,31 @@
       <nav id="mobile-menu" class="mt-2 hidden max-h-[calc(100dvh-104px)] overflow-y-auto rounded-[20px] bg-white p-3 shadow-[0_0_50px_rgba(0,0,0,0.08)] max-xl:group-has-[#menu-toggle:checked]/header:block" aria-label="Mobile">
         <details class="group/m">
           <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
-          <div class="flex flex-col pb-2 pl-3"><a href="about-us.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Who we are</a><a href="our-staff.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Our Staff</a><a href="our-facility.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Our Facility</a><a href="testimonial.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Testimonials</a><a href="media-center.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Media Center</a><a href="faq.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">FAQ</a></div>
+          <div class="flex flex-col pb-2 pl-3"><a href="about-us.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Who we are</a><a href="our-staff.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Our Staff</a><a href="our-facility.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Our Facility</a><a href="testimonial.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Testimonials</a><a href="media-center.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Media Center</a><a href="faq.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">FAQ</a></div>
         </details>
         <details class="group/m">
           <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
-          <div class="flex flex-col pb-2 pl-3"><a href="https://nuviewtreatment.com/mental-health-disorders" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Mental Health</a><a href="substance-use-disorder.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Substance Use</a><a href="dual-diagnosis-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Dual Diagnosis</a></div>
+          <div class="flex flex-col pb-2 pl-3"><a href="https://nuviewtreatment.com/mental-health-disorders" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Mental Health</a><a href="substance-use-disorder.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Substance Use</a><a href="dual-diagnosis-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Dual Diagnosis</a></div>
         </details>
         <details class="group/m">
           <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
-          <div class="flex flex-col pb-2 pl-3"><a href="treatment-programs/partial-hospitalization-program.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Partial Hospitalization Program (PHP)</a><a href="treatment-programs/intensive-outpatient-program.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Intensive Outpatient Program (IOP)</a><a href="treatment-programs/evening-iop.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Evening IOP</a><a href="treatment-programs/telehealth.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Telehealth</a></div>
+          <div class="flex flex-col pb-2 pl-3"><a href="treatment-programs/partial-hospitalization-program.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Partial Hospitalization Program (PHP)</a><a href="treatment-programs/intensive-outpatient-program.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Intensive Outpatient Program (IOP)</a><a href="treatment-programs/evening-iop.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Evening IOP</a><a href="treatment-programs/telehealth.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Telehealth</a></div>
         </details>
         <details class="group/m">
           <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
-          <div class="flex flex-col pb-2 pl-3"><a href="https://nuviewtreatment.com/individual-therapy" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Individual Therapy</a><a href="group-therapy.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Group Therapy</a><a href="case-management.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Case Management</a><a href="medical-services.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Medical Services</a></div>
+          <div class="flex flex-col pb-2 pl-3"><a href="https://nuviewtreatment.com/individual-therapy" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Individual Therapy</a><a href="group-therapy.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Group Therapy</a><a href="case-management.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Case Management</a><a href="medical-services.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Medical Services</a></div>
         </details>
         <details class="group/m">
           <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
-          <div class="flex flex-col pb-2 pl-3"><p class="px-4 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.08em] text-brand">Veterans — VA benefits</p><a href="veterans.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Treatment for Veterans</a><a href="veterans/addiction-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Drug &amp; Alcohol Treatment for Veterans</a><a href="https://nuviewtreatment.com/veterans/ptsd-and-trauma-treatment" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">PTSD &amp; Trauma Treatment for Veterans</a><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Using VA Community Care</a><p class="px-4 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.08em] text-brand">TRICARE &amp; Military Families</p><a href="https://nuviewtreatment.com/insurance/tricare" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">TRICARE Coverage</a><a href="tricare-mental-health-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">TRICARE Mental Health Treatment</a><a href="tricare-rehab.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">TRICARE Drug &amp; Alcohol Treatment</a><a href="military-families.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Military Spouses &amp; Families</a><a href="refer-a-veteran.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand font-medium text-brand">For VA providers: Refer a Veteran</a></div>
+          <div class="flex flex-col pb-2 pl-3"><p class="px-4 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.08em] text-brand">Veterans — VA benefits</p><a href="veterans.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Treatment for Veterans</a><a href="veterans/addiction-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Drug &amp; Alcohol Treatment for Veterans</a><a href="https://nuviewtreatment.com/veterans/ptsd-and-trauma-treatment" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">PTSD &amp; Trauma Treatment for Veterans</a><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Using VA Community Care</a><p class="px-4 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.08em] text-brand">TRICARE &amp; Military Families</p><a href="https://nuviewtreatment.com/insurance/tricare" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">TRICARE Coverage</a><a href="tricare-mental-health-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">TRICARE Mental Health Treatment</a><a href="tricare-rehab.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">TRICARE Drug &amp; Alcohol Treatment</a><a href="military-families.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Military Spouses &amp; Families</a><a href="refer-a-veteran.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand font-medium text-brand">For VA providers: Refer a Veteran</a></div>
         </details>
         <details class="group/m">
           <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
-          <div class="flex flex-col pb-2 pl-3"><a href="insurance.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Check My Coverage</a><a href="insurance/aetna.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Aetna</a><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">VA Community Care (TriWest)</a><a href="https://nuviewtreatment.com/insurance/blue-cross-blue-shield" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Blue Cross Blue Shield</a><a href="https://nuviewtreatment.com/insurance/cigna" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Cigna</a><a href="https://nuviewtreatment.com/insurance/unitedhealthcare" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">UnitedHealthcare</a><a href="insurance.html#all-plans" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">See all plans we accept</a></div>
+          <div class="flex flex-col pb-2 pl-3"><a href="insurance.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Check My Coverage</a><a href="insurance/aetna.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Aetna</a><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">VA Community Care (TriWest)</a><a href="https://nuviewtreatment.com/insurance/blue-cross-blue-shield" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Blue Cross Blue Shield</a><a href="https://nuviewtreatment.com/insurance/cigna" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Cigna</a><a href="https://nuviewtreatment.com/insurance/unitedhealthcare" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">UnitedHealthcare</a><a href="insurance.html#all-plans" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">See all plans we accept</a></div>
         </details>
         <details class="group/m">
           <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
-          <div class="flex flex-col pb-2 pl-3"><a href="admission-process.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">How Admission Works</a><a href="refer-a-client.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Refer A Client</a><a href="refer-a-veteran.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Refer a Veteran</a><a href="contact-us.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#212321] hover:bg-mint hover:text-brand">Contact Us</a></div>
+          <div class="flex flex-col pb-2 pl-3"><a href="admission-process.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">How Admission Works</a><a href="refer-a-client.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Refer A Client</a><a href="refer-a-veteran.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Refer a Veteran</a><a href="contact-us.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Contact Us</a></div>
         </details>
       </nav>
     </div>
@@ -190,15 +190,21 @@
       <div class="absolute inset-x-0 bottom-0 h-[247px] bg-[linear-gradient(180deg,rgba(240,255,254,0)_0%,rgba(240,255,254,0.25)_30%,rgba(240,255,254,0.7)_60%,#f0fffe_100%)]"></div>
 
       <div class="wrap relative">
-        <div class="flex flex-col gap-6 py-[60px] sm:py-20 lg:min-h-[772px] lg:w-[700px] lg:pb-20 lg:pt-[112px]">
-          <h1 class="font-serif text-[36px] font-normal leading-[46px] text-ink sm:text-[52px] sm:leading-[66px] lg:max-w-[640px] xl:text-[60px] xl:leading-[76px]"><span class="italic">Insurance Accepted</span> at NuView Treatment Center</h1>
-          <p class="body-text text-ink/85 lg:max-w-[640px]">Navigating insurance shouldn't add stress to an already difficult decision. NuView Treatment Center works with major insurers to help make treatment accessible.</p>
-          <p class="body-text text-ink/85">Not sure where your plan fits in?</p>
+        <div class="pb-8 pt-4 sm:py-20 lg:min-h-[772px] lg:w-[700px] lg:pb-20 lg:pt-[112px]">
+          <!-- Mobile: centered mint card with brand mark (same as Our Facility hero) -->
+          <div class="relative overflow-hidden max-sm:rounded-3xl max-sm:border max-sm:border-brand/[0.12] max-sm:bg-gradient-to-r max-sm:from-[#e2f6f4] max-sm:to-[#f6fdfc] max-sm:px-5 max-sm:py-12">
+            <div class="pointer-events-none absolute -right-16 -top-10 h-[195px] w-[228px] rotate-[21.29deg] sm:hidden" aria-hidden="true"><img src="assets/hero-mark.svg" alt="" class="block size-full max-w-none" /></div>
+          <div class="relative z-10 flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
+          <h1 class="font-serif text-[30px] font-normal leading-[42px] text-ink sm:text-[52px] sm:leading-[66px] xl:text-[60px] xl:leading-[76px] lg:max-w-[640px]"><span class="italic">Insurance Accepted</span> at NuView Treatment Center</h1>
+          <p class="body-text text-ink/85 lg:max-w-[640px] max-sm:text-[14px] max-sm:leading-[22px]">Navigating insurance shouldn't add stress to an already difficult decision. NuView Treatment Center works with major insurers to help make treatment accessible.</p>
+          <p class="body-text text-ink/85 max-sm:text-[14px] max-sm:leading-[22px]">Not sure where your plan fits in?</p>
           <div class="btn-pair sm:gap-4">
             <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />Speak with Admissions</a>
             <a href="#verify-insurance" class="btn-outline"><img src="assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a>
           </div>
           <p class="rounded-lg bg-ink/[0.06] px-3.5 py-2 text-[13px] leading-5 text-ink/80 lg:max-w-[600px]">Our team offers a complimentary, confidential, no-obligation insurance verification, so you can find out exactly what's covered before you commit to anything.</p>
+          </div>
+          </div>
         </div>
       </div>
     </section>
@@ -229,33 +235,33 @@
 
     <!-- ============ WHERE YOU ARE (intro + 3 steps) ============ -->
     <section class="wrap grid gap-10 pb-16 lg:grid-cols-[minmax(0,520px)_minmax(0,1fr)] lg:items-center lg:gap-16 lg:pb-24 xl:gap-20 xl:pb-[120px]">
-      <div class="flex flex-col gap-6 text-[#212321]">
+      <div class="flex flex-col gap-6 text-[#141515]">
         <h2 class="h2 mb-2 text-ink">Most People Start <span class="italic">Where You Are</span> Right Now</h2>
-        <p class="text-base italic leading-[1.65] text-[#212321]/80">Before anyone asks about treatment, they usually ask about coverage first. That's normal, and it's exactly where our admissions team starts too.</p>
-        <p class="text-base leading-[1.65] text-[#212321]/80">We've walked through this process with people carrying every kind of plan: direct contracts, out-of-state coverage, plans they're not even sure apply here.</p>
-        <p class="text-base leading-[1.65] text-[#212321]/80 lg:pt-2">Here's a guide to help you figure out where you stand, before you talk to anyone.</p>
+        <p class="text-base italic leading-[1.65] text-[#141515]/80">Before anyone asks about treatment, they usually ask about coverage first. That's normal, and it's exactly where our admissions team starts too.</p>
+        <p class="text-base leading-[1.65] text-[#141515]/80">We've walked through this process with people carrying every kind of plan: direct contracts, out-of-state coverage, plans they're not even sure apply here.</p>
+        <p class="text-base leading-[1.65] text-[#141515]/80 lg:pt-2">Here's a guide to help you figure out where you stand, before you talk to anyone.</p>
       </div>
       <!-- Steps: each step draws the connector line down to the next number -->
       <ol class="rounded-3xl bg-brand/[0.07] px-5 pb-2 pt-8 sm:px-12 sm:pb-3 sm:pt-12">
         <li class="relative flex gap-5 pb-9 before:absolute before:bottom-0 before:left-[25px] before:top-[52px] before:w-0.5 before:bg-brand/30 before:content-[''] last:before:hidden sm:gap-6">
           <span class="flex size-[52px] shrink-0 items-center justify-center rounded-full border-[6px] border-[#e6f9f7] bg-brand text-lg font-medium text-white">01</span>
           <div class="flex flex-col gap-2 pt-2">
-            <h3 class="font-serif text-[24px] leading-[1.25] text-[#212321] sm:text-[26px]">Find your insurer</h3>
-            <p class="text-[15px] leading-[1.6] text-[#212321]/80 sm:text-base">Check whether NuView is in-network or out-of-network with your plan.</p>
+            <h3 class="font-serif text-[22px] leading-[30px] text-[#141515] sm:text-[26px] sm:leading-[1.25]">Find your insurer</h3>
+            <p class="text-[15px] leading-[1.6] text-[#141515]/80 sm:text-base">Check whether NuView is in-network or out-of-network with your plan.</p>
           </div>
         </li>
         <li class="relative flex gap-5 pb-9 before:absolute before:bottom-0 before:left-[25px] before:top-[52px] before:w-0.5 before:bg-brand/30 before:content-[''] last:before:hidden sm:gap-6">
           <span class="flex size-[52px] shrink-0 items-center justify-center rounded-full border-[6px] border-[#e6f9f7] bg-brand text-lg font-medium text-white">02</span>
           <div class="flex flex-col gap-2 pt-2">
-            <h3 class="font-serif text-[24px] leading-[1.25] text-[#212321] sm:text-[26px]">Understand what that means</h3>
-            <p class="text-[15px] leading-[1.6] text-[#212321]/80 sm:text-base">Either way, coverage may apply — the process and your cost-share just differ.</p>
+            <h3 class="font-serif text-[22px] leading-[30px] text-[#141515] sm:text-[26px] sm:leading-[1.25]">Understand what that means</h3>
+            <p class="text-[15px] leading-[1.6] text-[#141515]/80 sm:text-base">Either way, coverage may apply — the process and your cost-share just differ.</p>
           </div>
         </li>
         <li class="relative flex gap-5 pb-9 before:absolute before:bottom-0 before:left-[25px] before:top-[52px] before:w-0.5 before:bg-brand/30 before:content-[''] last:before:hidden sm:gap-6">
           <span class="flex size-[52px] shrink-0 items-center justify-center rounded-full border-[6px] border-[#e6f9f7] bg-brand text-lg font-medium text-white">03</span>
           <div class="flex flex-col gap-2 pt-2">
-            <h3 class="font-serif text-[24px] leading-[1.25] text-[#212321] sm:text-[26px]">Let us verify the details</h3>
-            <p class="text-[15px] leading-[1.6] text-[#212321]/80 sm:text-base">We confirm your exact benefits in writing before you commit to anything.</p>
+            <h3 class="font-serif text-[22px] leading-[30px] text-[#141515] sm:text-[26px] sm:leading-[1.25]">Let us verify the details</h3>
+            <p class="text-[15px] leading-[1.6] text-[#141515]/80 sm:text-base">We confirm your exact benefits in writing before you commit to anything.</p>
           </div>
         </li>
       </ol>
@@ -263,7 +269,7 @@
 
     <!-- ============ IN-NETWORK vs OUT-OF-NETWORK ============ -->
     <section class="wrap flex flex-col items-center gap-10 pb-16 lg:gap-12 lg:pb-24 xl:pb-[120px]">
-      <div class="flex max-w-[1280px] flex-col items-center gap-3 text-center text-[#212321]">
+      <div class="flex max-w-[1280px] flex-col items-center gap-3 text-center text-[#141515]">
         <h2 class="h2 mb-3">Understanding <span class="italic">In-Network vs. Out-of-Network</span> Coverage</h2>
         <p class="body-text">NuView works with a range of insurance plans, some in-network and some out-of-network.</p>
         <p class="body-text">If your plan falls into the out-of-network category, that doesn't mean your coverage is invalid or unusable. It just means the process looks a little different.</p>
@@ -271,7 +277,7 @@
       <div class="grid w-full gap-6 lg:grid-cols-2">
         <div class="flex flex-col items-start gap-5 rounded-3xl bg-brand p-6 text-white sm:p-12">
           <span class="pill bg-white/[0.16] tracking-[1.04px] text-white"><span class="size-1.5 rounded-full bg-current"></span>In-network</span>
-          <h3 class="font-serif text-[28px] leading-[38px] sm:text-[48px] sm:leading-[1.2]">In-Network Partners</h3>
+          <h3 class="font-serif text-[22px] leading-[30px] sm:text-[48px] sm:leading-[1.2]">In-Network Partners</h3>
           <p class="text-base leading-[1.5] text-white/85 sm:text-[17px]">These are the insurers NuView holds direct contracts with. Working with in-network partners often means lower out-of-pocket costs, broader coverage, and fewer complications/delays for you and your team.</p>
           <ul class="flex flex-col gap-3 text-base leading-[1.45] sm:text-[17px]">
             <li class="flex items-start gap-3"><img src="assets/ins-check-white.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="https://nuviewtreatment.com/insurance/pinnacle-claims-management" target="_blank" rel="noopener" class="underline hover:text-[#bff0ea]">Pinnacle Claims Management</a></span></li>
@@ -280,10 +286,10 @@
             <li class="flex items-start gap-3"><img src="assets/ins-check-white.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="https://nuviewtreatment.com/insurance/prime-healthcare" target="_blank" rel="noopener" class="underline hover:text-[#bff0ea]">Prime Healthcare</a></span></li>
           </ul>
         </div>
-        <div class="flex flex-col items-start gap-5 rounded-3xl border border-brand/[0.12] bg-white p-6 text-[#212321] sm:p-12">
+        <div class="flex flex-col items-start gap-5 rounded-3xl border border-brand/[0.12] bg-white p-6 text-[#141515] sm:p-12">
           <span class="pill tracking-[1.04px]"><span class="size-1.5 rounded-full bg-current"></span>Out-of-network</span>
-          <h3 class="font-serif text-[28px] leading-[38px] sm:text-[48px] sm:leading-[1.2]">Out-of-Network Partners</h3>
-          <p class="text-base leading-[1.5] text-[#212321]/80 sm:text-[17px]">Out-of-network simply means NuView doesn't hold a direct contract with these payers. Many still provide meaningful benefits toward treatment, and our team verifies this for you at no cost.</p>
+          <h3 class="font-serif text-[22px] leading-[30px] sm:text-[48px] sm:leading-[1.2]">Out-of-Network Partners</h3>
+          <p class="text-base leading-[1.5] text-[#141515]/80 sm:text-[17px]">Out-of-network simply means NuView doesn't hold a direct contract with these payers. Many still provide meaningful benefits toward treatment, and our team verifies this for you at no cost.</p>
           <ul class="flex flex-col gap-3 text-base leading-[1.45] sm:text-[17px]">
             <li class="flex items-start gap-3"><img src="assets/ins-check-teal.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="https://nuviewtreatment.com/insurance/blue-cross-blue-shield" target="_blank" rel="noopener" class="underline hover:text-brand">Blue Cross Blue Shield</a></span></li>
             <li class="flex items-start gap-3"><img src="assets/ins-check-teal.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="insurance/aetna.html" class="underline hover:text-brand">Aetna</a>, <a href="https://nuviewtreatment.com/insurance/cigna" target="_blank" rel="noopener" class="underline hover:text-brand">Cigna</a></span></li>
@@ -299,7 +305,7 @@
       <div class="wrap flex flex-col items-start gap-6 py-12 sm:py-16 lg:flex-row lg:items-center lg:gap-10 xl:py-20">
         <span class="flex size-[72px] shrink-0 items-center justify-center rounded-full bg-white"><img src="assets/ins-band-shield.svg" alt="" class="size-[34px]" /></span>
         <div class="flex flex-1 flex-col gap-3">
-          <h2 class="font-serif text-[28px] leading-[38px] sm:text-[40px] sm:leading-[46px] xl:text-[48px]">What Out-of-Network <span class="italic">Actually Means for You</span></h2>
+          <h2 class="font-serif text-[24px] leading-[36px] sm:text-[40px] sm:leading-[46px] xl:text-[48px]">What Out-of-Network <span class="italic">Actually Means for You</span></h2>
           <p class="text-base leading-[26px] text-white/80 sm:text-[18px] sm:leading-[30px]">Out-of-network coverage typically involves a different claims process and possibly a different cost-share than in-network coverage, but it's still a valid path to treatment. Our admissions team verifies your specific benefits before treatment begins, at no cost and with no obligation.</p>
         </div>
         <a href="tel:3233077997" class="btn-white max-sm:w-full"><img src="assets/icon-phone-dark.svg" alt="" class="size-4 -scale-x-100" />Check my benefits</a>
@@ -309,7 +315,7 @@
     <!-- ============ ALL PLANS WE VERIFY (A–W index) ============ -->
     <!-- To add a plan, copy one plan-pill link into the right letter group -->
     <section id="all-plans" class="wrap flex scroll-mt-28 flex-col items-center gap-10 py-16 lg:py-24 xl:py-[120px]">
-      <div class="flex flex-col items-center gap-6 text-center text-[#212321]">
+      <div class="flex flex-col items-center gap-6 text-center text-[#141515]">
         <h2 class="h2">All Plans <span class="italic">We Verify</span></h2>
         <p class="body-text">Find your plan below - look for whatever name is printed on your insurance card, even if it's a parent company or an older name. If you don't see it, that doesn't mean you're not covered. Call <a href="tel:3233077997" class="whitespace-nowrap font-semibold underline hover:text-brand">(323) 307-7997</a> and we'll check.</p>
       </div>
@@ -416,7 +422,7 @@
           </div>
         </div>
       </div>
-      <p class="flex items-start gap-4 text-[15px] italic leading-[1.4] text-[#212321]/80 sm:items-center sm:text-[17px]"><img src="assets/ins-info.svg" alt="" class="size-6 shrink-0" />Some plans appear under more than one name. Whichever name is on your card, the link takes you to the right page.</p>
+      <p class="flex items-start gap-4 text-[15px] italic leading-[1.4] text-[#141515]/80 sm:items-center sm:text-[17px]"><img src="assets/ins-info.svg" alt="" class="size-6 shrink-0" />Some plans appear under more than one name. Whichever name is on your card, the link takes you to the right page.</p>
     </section>
 
     <!-- ============ WHAT OUR TEAM CHECKS + VERIFY FORM ============ -->
@@ -475,7 +481,7 @@
 
     <!-- ============ WHAT TREATMENT LOOKS LIKE ============ -->
     <section class="wrap flex flex-col gap-12 pb-16 lg:pb-24 xl:pb-[120px]">
-      <div class="flex flex-col gap-6 text-[#212321]">
+      <div class="flex flex-col gap-6 text-[#141515]">
         <h2 class="h2">Once we know what your plan covers, <span class="italic">here's what treatment looks like</span></h2>
         <p class="body-text">NuView is a behavioral health provider offering therapy, case management, medical services and a full continuum of programs across California. We can verify your benefits for any of them.</p>
       </div>
@@ -485,34 +491,34 @@
           <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
             <div class="flex flex-col gap-4">
               <span class="block size-12 sm:size-14"><img src="assets/prog-php.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Partial Hospitalization Program</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">A structured, full-day program for people who need intensive support but not 24-hour residential care.</p>
+              <h4 class="text-[18px] font-medium leading-[1.3] text-[#141515] sm:text-xl sm:leading-[1.25]">Partial Hospitalization Program</h4>
+              <p class="text-base leading-[1.5] text-[#141515]/75">A structured, full-day program for people who need intensive support but not 24-hour residential care.</p>
             </div>
-            <a href="https://nuviewtreatment.com/treatment-programs/partial-hospitalization-program" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="https://nuviewtreatment.com/treatment-programs/partial-hospitalization-program" target="_blank" rel="noopener" class="self-start text-base font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
           <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
             <div class="flex flex-col gap-4">
               <span class="block size-12 sm:size-14"><img src="assets/prog-iop.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Intensive Outpatient Program</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">Fewer weekly hours than PHP, designed to fit around work, school or family obligations.</p>
+              <h4 class="text-[18px] font-medium leading-[1.3] text-[#141515] sm:text-xl sm:leading-[1.25]">Intensive Outpatient Program</h4>
+              <p class="text-base leading-[1.5] text-[#141515]/75">Fewer weekly hours than PHP, designed to fit around work, school or family obligations.</p>
             </div>
-            <a href="https://nuviewtreatment.com/treatment-programs/intensive-outpatient-program" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="https://nuviewtreatment.com/treatment-programs/intensive-outpatient-program" target="_blank" rel="noopener" class="self-start text-base font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
           <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
             <div class="flex flex-col gap-4">
               <span class="block size-12 sm:size-14"><img src="assets/prog-evening.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Evening Track</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">Structured evening care that supports recovery while allowing you to maintain your daily routine.</p>
+              <h4 class="text-[18px] font-medium leading-[1.3] text-[#141515] sm:text-xl sm:leading-[1.25]">Evening Track</h4>
+              <p class="text-base leading-[1.5] text-[#141515]/75">Structured evening care that supports recovery while allowing you to maintain your daily routine.</p>
             </div>
-            <a href="https://nuviewtreatment.com/treatment-programs/evening-iop" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="https://nuviewtreatment.com/treatment-programs/evening-iop" target="_blank" rel="noopener" class="self-start text-base font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
           <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
             <div class="flex flex-col gap-4">
               <span class="block size-12 sm:size-14"><img src="assets/prog-tele.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Telehealth Services</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">Virtual sessions for eligible California residents, for added flexibility and access.</p>
+              <h4 class="text-[18px] font-medium leading-[1.3] text-[#141515] sm:text-xl sm:leading-[1.25]">Telehealth Services</h4>
+              <p class="text-base leading-[1.5] text-[#141515]/75">Virtual sessions for eligible California residents, for added flexibility and access.</p>
             </div>
-            <a href="https://nuviewtreatment.com/treatment-programs/telehealth" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="https://nuviewtreatment.com/treatment-programs/telehealth" target="_blank" rel="noopener" class="self-start text-base font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
         </div>
       </div>
@@ -522,34 +528,34 @@
           <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
             <div class="flex flex-col gap-4">
               <span class="block size-12 sm:size-14"><img src="assets/svc-individual.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Individual Therapy</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">One-on-one sessions with a licensed therapist.</p>
+              <h4 class="text-[18px] font-medium leading-[1.3] text-[#141515] sm:text-xl sm:leading-[1.25]">Individual Therapy</h4>
+              <p class="text-base leading-[1.5] text-[#141515]/75">One-on-one sessions with a licensed therapist.</p>
             </div>
-            <a href="https://nuviewtreatment.com/individual-therapy" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="https://nuviewtreatment.com/individual-therapy" target="_blank" rel="noopener" class="self-start text-base font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
           <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
             <div class="flex flex-col gap-4">
               <span class="block size-12 sm:size-14"><img src="assets/svc-group.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Group Therapy</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">Peer support facilitated by a clinician.</p>
+              <h4 class="text-[18px] font-medium leading-[1.3] text-[#141515] sm:text-xl sm:leading-[1.25]">Group Therapy</h4>
+              <p class="text-base leading-[1.5] text-[#141515]/75">Peer support facilitated by a clinician.</p>
             </div>
-            <a href="https://nuviewtreatment.com/group-therapy" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="https://nuviewtreatment.com/group-therapy" target="_blank" rel="noopener" class="self-start text-base font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
           <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
             <div class="flex flex-col gap-4">
               <span class="block size-12 sm:size-14"><img src="assets/svc-case.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Case Management</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">Coordinated support connecting you with the right resources throughout treatment.</p>
+              <h4 class="text-[18px] font-medium leading-[1.3] text-[#141515] sm:text-xl sm:leading-[1.25]">Case Management</h4>
+              <p class="text-base leading-[1.5] text-[#141515]/75">Coordinated support connecting you with the right resources throughout treatment.</p>
             </div>
-            <a href="https://nuviewtreatment.com/case-management" target="_blank" rel="noopener" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="https://nuviewtreatment.com/case-management" target="_blank" rel="noopener" class="self-start text-base font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
           <div class="flex flex-col justify-between gap-5 rounded-2xl bg-white p-5 sm:gap-6 sm:p-7">
             <div class="flex flex-col gap-4">
               <span class="block size-12 sm:size-14"><img src="assets/svc-medical.svg" alt="" class="m-1 size-10" /></span>
-              <h4 class="text-xl font-medium leading-[1.25] text-[#212321]">Medical Services</h4>
-              <p class="text-[15px] leading-[1.5] text-[#212321]/75">Oversight from a psychiatric provider and clinical team as part of your care.</p>
+              <h4 class="text-[18px] font-medium leading-[1.3] text-[#141515] sm:text-xl sm:leading-[1.25]">Medical Services</h4>
+              <p class="text-base leading-[1.5] text-[#141515]/75">Oversight from a psychiatric provider and clinical team as part of your care.</p>
             </div>
-            <a href="medical-services.html" class="self-start text-[15px] font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
+            <a href="medical-services.html" class="self-start text-base font-medium leading-[1.5] text-brand underline hover:text-brand-dark">Learn more&nbsp; →</a>
           </div>
         </div>
       </div>
@@ -561,93 +567,93 @@
 
       <div class="wrap flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-12 xl:gap-20">
         <div class="flex flex-1 flex-col gap-8 lg:sticky lg:top-[120px] lg:gap-[120px]">
-          <h2 class="h2 text-[#212321]">Most Asked Questions About <span class="italic">Insurance Coverage</span></h2>
+          <h2 class="h2 text-[#141515]">Most Asked Questions About <span class="italic">Insurance Coverage</span></h2>
           <div><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a></div>
         </div>
 
         <div class="flex flex-1 flex-col">
           <details class="group border-b border-muted" name="faq" open>
             <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
-              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Does insurance cover the full cost of treatment?</span>
+              <span class="text-base font-semibold capitalize leading-7 text-[#141515] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Does insurance cover the full cost of treatment?</span>
               <span class="relative size-10 shrink-0 sm:size-12">
                 <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
                 <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
               </span>
             </summary>
             <div class="overflow-hidden">
-              <p class="body-text pb-6 text-[#212321]">It depends on your plan. Some plans cover treatment in full, others cover a portion, and your share of the cost depends on things like your deductible and copay. Our team will walk you through your specific coverage before you begin.</p>
+              <p class="body-text pb-6 text-[#141515]">It depends on your plan. Some plans cover treatment in full, others cover a portion, and your share of the cost depends on things like your deductible and copay. Our team will walk you through your specific coverage before you begin.</p>
             </div>
           </details>
           <details class="group border-b border-muted" name="faq">
             <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
-              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">What if I don't have insurance?</span>
+              <span class="text-base font-semibold capitalize leading-7 text-[#141515] transition-colors duration-300 group-open:text-brand sm:text-[18px]">What if I don't have insurance?</span>
               <span class="relative size-10 shrink-0 sm:size-12">
                 <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
                 <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
               </span>
             </summary>
             <div class="overflow-hidden">
-              <p class="body-text pb-6 text-[#212321]">You still have options. Reach out to our admissions team to discuss self-pay rates and other ways to make treatment accessible.</p>
+              <p class="body-text pb-6 text-[#141515]">You still have options. Reach out to our admissions team to discuss self-pay rates and other ways to make treatment accessible.</p>
             </div>
           </details>
           <details class="group border-b border-muted" name="faq">
             <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
-              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">How long does insurance verification take?</span>
+              <span class="text-base font-semibold capitalize leading-7 text-[#141515] transition-colors duration-300 group-open:text-brand sm:text-[18px]">How long does insurance verification take?</span>
               <span class="relative size-10 shrink-0 sm:size-12">
                 <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
                 <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
               </span>
             </summary>
             <div class="overflow-hidden">
-              <p class="body-text pb-6 text-[#212321]">Most verifications are completed within a few hours, sometimes the same day you reach out.</p>
+              <p class="body-text pb-6 text-[#141515]">Most verifications are completed within a few hours, sometimes the same day you reach out.</p>
             </div>
           </details>
           <details class="group border-b border-muted" name="faq">
             <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
-              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Will insurance verification affect my coverage or premiums?</span>
+              <span class="text-base font-semibold capitalize leading-7 text-[#141515] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Will insurance verification affect my coverage or premiums?</span>
               <span class="relative size-10 shrink-0 sm:size-12">
                 <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
                 <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
               </span>
             </summary>
             <div class="overflow-hidden">
-              <p class="body-text pb-6 text-[#212321]">No. Verifying your benefits is simply a check - it doesn't change your plan, your premium, or your coverage in any way.</p>
+              <p class="body-text pb-6 text-[#141515]">No. Verifying your benefits is simply a check - it doesn't change your plan, your premium, or your coverage in any way.</p>
             </div>
           </details>
           <details class="group border-b border-muted" name="faq">
             <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
-              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Do I need a referral to start treatment at NuView?</span>
+              <span class="text-base font-semibold capitalize leading-7 text-[#141515] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Do I need a referral to start treatment at NuView?</span>
               <span class="relative size-10 shrink-0 sm:size-12">
                 <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
                 <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
               </span>
             </summary>
             <div class="overflow-hidden">
-              <p class="body-text pb-6 text-[#212321]">Some plans require a referral, others don't. This is one of the things our team checks during verification, so you won't need to figure it out on your own.</p>
+              <p class="body-text pb-6 text-[#141515]">Some plans require a referral, others don't. This is one of the things our team checks during verification, so you won't need to figure it out on your own.</p>
             </div>
           </details>
           <details class="group border-b border-muted" name="faq">
             <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
-              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Is my information kept confidential?</span>
+              <span class="text-base font-semibold capitalize leading-7 text-[#141515] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Is my information kept confidential?</span>
               <span class="relative size-10 shrink-0 sm:size-12">
                 <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
                 <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
               </span>
             </summary>
             <div class="overflow-hidden">
-              <p class="body-text pb-6 text-[#212321]">Yes. Insurance verification is completely confidential and won't be visible to your employer.</p>
+              <p class="body-text pb-6 text-[#141515]">Yes. Insurance verification is completely confidential and won't be visible to your employer.</p>
             </div>
           </details>
           <details class="group border-b border-muted" name="faq">
             <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
-              <span class="text-base font-semibold capitalize leading-7 text-[#212321] transition-colors duration-300 group-open:text-brand sm:text-[18px]">What if NuView is out-of-network with my plan?</span>
+              <span class="text-base font-semibold capitalize leading-7 text-[#141515] transition-colors duration-300 group-open:text-brand sm:text-[18px]">What if NuView is out-of-network with my plan?</span>
               <span class="relative size-10 shrink-0 sm:size-12">
                 <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
                 <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
               </span>
             </summary>
             <div class="overflow-hidden">
-              <p class="body-text pb-6 text-[#212321]">Out-of-network doesn't mean no coverage. Many out-of-network plans still provide meaningful benefits toward treatment, and our team verifies exactly what applies to you.</p>
+              <p class="body-text pb-6 text-[#141515]">Out-of-network doesn't mean no coverage. Many out-of-network plans still provide meaningful benefits toward treatment, and our team verifies exactly what applies to you.</p>
             </div>
           </details>
         </div>
@@ -726,7 +732,7 @@
 
         <div class="xl:w-[330px]">
           <div class="flex flex-col items-center gap-5 rounded-2xl bg-mint p-6">
-            <p class="text-center font-serif text-2xl capitalize leading-8 text-[#101111]">Are you covered for behavioral health treatment? Check your insurance.</p>
+            <p class="text-center font-serif text-[22px] capitalize leading-[30px] text-[#141515] sm:text-2xl sm:leading-8">Are you covered for behavioral health treatment? Check your insurance.</p>
             <a href="tel:3233077997" class="btn-primary">Check My Insurance</a>
           </div>
         </div>
