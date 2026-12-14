@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personalized Mental Health Treatment in Adelanto, CA</title>
+  <meta name="description" content="Evidence-based mental health care in Adelanto, CA, can include confidential assessments and personalized treatment planning designed for lasting recovery." />
+  <link rel="canonical" href="https://nuviewtreatment.com/mental-health-adelanto" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#1c837a', dark: '#015049' },
+            ink: '#141515',
+            mint: '#f0fffe',
+            muted: '#7b7d7b',
+            field: '#e7e9ea',
+          },
+          fontFamily: {
+            serif: ['Baskervville', 'Georgia', 'serif'],
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          keyframes: {
+            marquee: { '0%': { transform: 'translateX(0)' }, '100%': { transform: 'translateX(-50%)' } },
+            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(10px)' } },
+          },
+          animation: {
+            marquee: 'marquee 30s linear infinite',
+            float: 'float 2.4s ease-in-out infinite',
+          },
+        },
+      },
+    };
+  </script>
+  <style type="text/tailwindcss">
+    @layer components {
+      .wrap { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-20; }
+      .h2 { @apply font-serif font-normal text-[24px] leading-[36px] tracking-[-0.48px] sm:text-[40px] sm:leading-[54px] sm:tracking-[-0.56px] xl:text-[48px] xl:leading-[64px] xl:tracking-[-0.96px]; }
+      .body-text { @apply text-base leading-[26px] sm:text-[18px] sm:leading-[28px]; }
+      .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-b-4 px-6 py-4 text-sm font-semibold uppercase leading-4 transition-colors sm:px-10 sm:py-5; }
+      .btn-primary { @apply btn border-brand border-b-brand-dark bg-brand text-white hover:bg-[#17736b]; }
+      .btn-outline { @apply btn border-ink text-ink hover:bg-ink/5; }
+      .btn-white { @apply btn border-white border-b-ink bg-white text-ink drop-shadow-[0_4px_8px_rgba(0,0,0,0.1)] hover:bg-mint; }
+      .btn-outline-white { @apply btn border-white text-white hover:bg-white/10; }
+      .btn-pair { @apply grid w-full grid-cols-1 gap-4 sm:flex sm:w-auto sm:flex-wrap sm:gap-5; } /* mobile: equal full-width stack; sm+: Figma widths */
+      .pill { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand/10 py-1.5 pl-3 pr-3.5 text-[13px] font-medium uppercase leading-5 tracking-[1.3px] text-brand; }
+      .arrow-btn { @apply flex size-11 shrink-0 items-center justify-center rounded-full transition disabled:opacity-40 max-sm:[&>img]:size-5 sm:size-14; } /* smaller on mobile */
+      .arrow-prev { @apply arrow-btn border border-brand/35 bg-white hover:bg-mint; }
+      .arrow-next { @apply arrow-btn bg-brand hover:bg-[#17736b]; }
+    }
+  </style>
+  <style>
+    /* Care team filter: hide cards whose data-team list lacks the checked value */
+    .team-filter:has(input[value="leadership"]:checked) [data-team]:not([data-team~="leadership"]),
+    .team-filter:has(input[value="operations-team"]:checked) [data-team]:not([data-team~="operations-team"]),
+    .team-filter:has(input[value="clinical-team"]:checked) [data-team]:not([data-team~="clinical-team"]),
+    .team-filter:has(input[value="medical-professionals"]:checked) [data-team]:not([data-team~="medical-professionals"]) { display: none; }
+  </style>
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+
+<body class="bg-mint font-sans text-ink antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header class="group/header sticky top-0 z-50">
+    <div class="mx-auto max-w-[1440px] px-4 py-3 sm:px-8 sm:py-4 xl:px-12">
+      <div class="flex items-center justify-between gap-4 rounded-[20px] bg-white/70 p-2 backdrop-blur-md">
+        <a href="index.html" class="shrink-0 pl-1">
+          <img src="assets/nuview-logo.svg" alt="NuView Treatment Center" width="192" height="47" class="h-9 w-auto sm:h-[46.75px]" />
+        </a>
+
+        <nav class="hidden items-center gap-4 xl:flex min-[1400px]:gap-6" aria-label="Main">
+          <div class="group/dd relative">
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 left-0">
+              <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
+                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="about-us.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Who we are</a><a href="our-staff.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Our Staff</a><a href="our-facility.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Our Facility</a><a href="testimonial.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Testimonials</a><a href="media-center.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Media Center</a><a href="faq.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">FAQ</a></div>
+              </div>
+            </div>
+          </div>
+          <div class="group/dd relative">
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 left-0">
+              <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
+                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="mental-health-disorders.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Mental Health</a><a href="substance-use-disorder.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Substance Use</a><a href="dual-diagnosis-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Dual Diagnosis</a></div>
+              </div>
+            </div>
+          </div>
+          <div class="group/dd relative">
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 left-0">
+              <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
+                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="treatment-programs/partial-hospitalization-program.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Partial Hospitalization Program (PHP)</a><a href="treatment-programs/intensive-outpatient-program.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Intensive Outpatient Program (IOP)</a><a href="treatment-programs/evening-iop.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Evening IOP</a><a href="treatment-programs/telehealth.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Telehealth</a></div>
+              </div>
+            </div>
+          </div>
+          <div class="group/dd relative">
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 left-0">
+              <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
+                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="https://nuviewtreatment.com/individual-therapy" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Individual Therapy</a><a href="group-therapy.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Group Therapy</a><a href="case-management.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Case Management</a><a href="medical-services.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Medical Services</a></div>
+              </div>
+            </div>
+          </div>
+          <div class="group/dd relative">
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 left-1/2 -translate-x-1/2">
+              <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
+                <div class="grid w-[600px] grid-cols-2 gap-2">
+                  <div class="flex flex-col"><p class="px-4 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.08em] text-brand">Veterans — VA benefits</p><a href="veterans.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Treatment for Veterans</a><a href="veterans/addiction-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Drug &amp; Alcohol Treatment for Veterans</a><a href="https://nuviewtreatment.com/veterans/ptsd-and-trauma-treatment" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">PTSD &amp; Trauma Treatment for Veterans</a><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Using VA Community Care</a></div>
+                  <div class="flex flex-col"><p class="px-4 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.08em] text-brand">TRICARE &amp; Military Families</p><a href="https://nuviewtreatment.com/insurance/tricare" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">TRICARE Coverage</a><a href="tricare-mental-health-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">TRICARE Mental Health Treatment</a><a href="tricare-rehab.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">TRICARE Drug &amp; Alcohol Treatment</a><a href="military-families.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Military Spouses &amp; Families</a></div>
+                </div>
+                <a href="refer-a-veteran.html" class="mt-2 block rounded-xl border-t border-brand/10 px-4 pb-2.5 pt-3 text-[15px] font-medium leading-[22px] text-brand hover:bg-mint">For VA providers: Refer a Veteran</a>
+              </div>
+            </div>
+          </div>
+          <div class="group/dd relative">
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 right-0">
+              <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
+                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="insurance.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Check My Coverage</a><a href="insurance/aetna.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Aetna</a><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">VA Community Care (TriWest)</a><a href="https://nuviewtreatment.com/insurance/blue-cross-blue-shield" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Blue Cross Blue Shield</a><a href="https://nuviewtreatment.com/insurance/cigna" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Cigna</a><a href="https://nuviewtreatment.com/insurance/unitedhealthcare" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">UnitedHealthcare</a><a href="insurance.html#all-plans" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">See all plans we accept</a></div>
+              </div>
+            </div>
+          </div>
+          <div class="group/dd relative">
+            <button type="button" aria-haspopup="true" class="flex items-center gap-2 whitespace-nowrap py-2 text-base font-medium leading-6 text-[#141515] hover:text-brand group-hover/dd:text-brand group-focus-within/dd:text-brand">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-hover/dd:rotate-180 group-focus-within/dd:rotate-180" /></button>
+            <div class="invisible absolute top-full z-50 pt-3 opacity-0 transition duration-150 group-hover/dd:visible group-hover/dd:opacity-100 group-focus-within/dd:visible group-focus-within/dd:opacity-100 right-0">
+              <div class="rounded-2xl border border-brand/10 bg-white p-2 shadow-[0_16px_40px_rgba(20,21,21,0.10)]">
+                <div class="flex w-max min-w-[240px] max-w-[340px] flex-col"><a href="admission-process.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">How Admission Works</a><a href="refer-a-client.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Refer A Client</a><a href="refer-a-veteran.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Refer a Veteran</a><a href="contact-us.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand focus-visible:bg-mint focus-visible:outline-none">Contact Us</a></div>
+              </div>
+            </div>
+          </div>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="tel:3233077997" class="btn-primary !px-5 !py-4 sm:!px-10 sm:!py-5" aria-label="Call (323) 307-7997">
+            <img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />
+          </a>
+          <label class="flex size-12 cursor-pointer items-center justify-center rounded-xl text-ink hover:bg-ink/5 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40 xl:hidden">
+          <input id="menu-toggle" type="checkbox" class="sr-only" aria-controls="mobile-menu" aria-label="Menu" />
+            <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </label>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="mt-2 hidden max-h-[calc(100dvh-104px)] overflow-y-auto rounded-[20px] bg-white p-3 shadow-[0_0_50px_rgba(0,0,0,0.08)] max-xl:group-has-[#menu-toggle:checked]/header:block" aria-label="Mobile">
+        <details class="group/m">
+          <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">About Us <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
+          <div class="flex flex-col pb-2 pl-3"><a href="about-us.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Who we are</a><a href="our-staff.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Our Staff</a><a href="our-facility.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Our Facility</a><a href="testimonial.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Testimonials</a><a href="media-center.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Media Center</a><a href="faq.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">FAQ</a></div>
+        </details>
+        <details class="group/m">
+          <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">What We Treat <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
+          <div class="flex flex-col pb-2 pl-3"><a href="mental-health-disorders.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Mental Health</a><a href="substance-use-disorder.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Substance Use</a><a href="dual-diagnosis-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Dual Diagnosis</a></div>
+        </details>
+        <details class="group/m">
+          <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">Programs <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
+          <div class="flex flex-col pb-2 pl-3"><a href="treatment-programs/partial-hospitalization-program.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Partial Hospitalization Program (PHP)</a><a href="treatment-programs/intensive-outpatient-program.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Intensive Outpatient Program (IOP)</a><a href="treatment-programs/evening-iop.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Evening IOP</a><a href="treatment-programs/telehealth.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Telehealth</a></div>
+        </details>
+        <details class="group/m">
+          <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">Services <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
+          <div class="flex flex-col pb-2 pl-3"><a href="https://nuviewtreatment.com/individual-therapy" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Individual Therapy</a><a href="group-therapy.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Group Therapy</a><a href="case-management.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Case Management</a><a href="medical-services.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Medical Services</a></div>
+        </details>
+        <details class="group/m">
+          <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">Veterans &amp; Military <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
+          <div class="flex flex-col pb-2 pl-3"><p class="px-4 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.08em] text-brand">Veterans — VA benefits</p><a href="veterans.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Treatment for Veterans</a><a href="veterans/addiction-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Drug &amp; Alcohol Treatment for Veterans</a><a href="https://nuviewtreatment.com/veterans/ptsd-and-trauma-treatment" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">PTSD &amp; Trauma Treatment for Veterans</a><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Using VA Community Care</a><p class="px-4 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.08em] text-brand">TRICARE &amp; Military Families</p><a href="https://nuviewtreatment.com/insurance/tricare" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">TRICARE Coverage</a><a href="tricare-mental-health-treatment.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">TRICARE Mental Health Treatment</a><a href="tricare-rehab.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">TRICARE Drug &amp; Alcohol Treatment</a><a href="military-families.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Military Spouses &amp; Families</a><a href="refer-a-veteran.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand font-medium text-brand">For VA providers: Refer a Veteran</a></div>
+        </details>
+        <details class="group/m">
+          <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">Insurance <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
+          <div class="flex flex-col pb-2 pl-3"><a href="insurance.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Check My Coverage</a><a href="insurance/aetna.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Aetna</a><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">VA Community Care (TriWest)</a><a href="https://nuviewtreatment.com/insurance/blue-cross-blue-shield" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Blue Cross Blue Shield</a><a href="https://nuviewtreatment.com/insurance/cigna" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Cigna</a><a href="https://nuviewtreatment.com/insurance/unitedhealthcare" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">UnitedHealthcare</a><a href="insurance.html#all-plans" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">See all plans we accept</a></div>
+        </details>
+        <details class="group/m">
+          <summary class="flex cursor-pointer list-none items-center justify-between rounded-xl px-4 py-3 font-medium hover:bg-mint [&::-webkit-details-marker]:hidden">Admissions <img src="assets/icon-chevron-down.svg" alt="" class="size-4 transition-transform group-open/m:rotate-180" /></summary>
+          <div class="flex flex-col pb-2 pl-3"><a href="admission-process.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">How Admission Works</a><a href="refer-a-client.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Refer A Client</a><a href="refer-a-veteran.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Refer a Veteran</a><a href="contact-us.html" class="block rounded-xl px-4 py-2.5 text-[15px] leading-[22px] text-[#141515] hover:bg-mint hover:text-brand">Contact Us</a></div>
+        </details>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative isolate overflow-x-clip bg-mint">
+
+    <!-- ============ HERO (split: text left, photo right) ============ -->
+    <section class="relative overflow-hidden">
+      <div class="pointer-events-none absolute inset-0 hidden sm:block" aria-hidden="true">
+        <div class="absolute inset-0 lg:left-[max(40%,calc(50%_-_144px))] lg:[-webkit-mask-image:linear-gradient(90deg,transparent_0%,rgba(0,0,0,0.06)_10%,rgba(0,0,0,0.2)_20%,rgba(0,0,0,0.45)_30%,rgba(0,0,0,0.72)_40%,rgba(0,0,0,0.92)_50%,#000_58%)] lg:[mask-image:linear-gradient(90deg,transparent_0%,rgba(0,0,0,0.06)_10%,rgba(0,0,0,0.2)_20%,rgba(0,0,0,0.45)_30%,rgba(0,0,0,0.72)_40%,rgba(0,0,0,0.92)_50%,#000_58%)]">
+          <img src="assets/sober-hero.jpg" alt="" class="size-full -scale-x-100 object-cover object-[45%_30%]" fetchpriority="high" />
+        </div>
+        <div class="absolute inset-0 bg-mint/80 lg:hidden"></div>
+        <div class="absolute inset-x-0 bottom-0 h-[261px] bg-[linear-gradient(180deg,rgba(240,255,254,0)_0%,rgba(240,255,254,0.25)_30%,rgba(240,255,254,0.7)_60%,#f0fffe_100%)]"></div>
+      </div>
+
+      <div class="loc-hero wrap relative flex flex-col justify-center pb-8 pt-4 sm:py-20 lg:min-h-[calc(100svh-108px)] lg:py-10 lg:pr-[min(44%,634px)]">
+      <div class="relative overflow-hidden max-sm:rounded-3xl max-sm:border max-sm:border-brand/[0.12] max-sm:bg-gradient-to-r max-sm:from-[#e2f6f4] max-sm:to-[#f6fdfc] max-sm:px-5 max-sm:py-12">
+        <div class="pointer-events-none absolute -right-16 -top-10 h-[195px] w-[228px] rotate-[21.29deg] sm:hidden" aria-hidden="true"><img src="assets/hero-mark.svg" alt="" class="block size-full max-w-none" /></div>
+      <div class="relative z-10 flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
+        <h1 class="max-w-[813px] font-serif text-[30px] font-normal leading-[42px] text-ink sm:text-[52px] sm:leading-[66px] lg:max-w-[560px] xl:max-w-[813px] xl:text-[60px] xl:leading-[76px]"><span class="italic">Mental Health Treatment</span> in Adelanto, CA</h1>
+        <p class="body-text max-sm:text-[14px] max-sm:leading-[22px] max-w-[682px] text-ink/85 lg:max-w-[540px] xl:max-w-[682px]">Explore evidence-based, personalized mental health treatment options in Adelanto, CA — designed around your healing, life, and goals.</p>
+        <div class="btn-pair sm:items-center sm:gap-4">
+          <a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a>
+          <a href="insurance.html" class="btn-outline"><img src="assets/icon-shield.svg" alt="" class="size-4 -scale-x-100" />Verify Your Insurance</a>
+        </div>
+        <p class="rounded-lg bg-ink/[0.06] px-3.5 py-2 text-[13px] leading-5 text-ink/80">Clinically reviewed by <a href="https://nuviewtreatment.com/our-staff/linda-whiteside" target="_blank" rel="noopener" class="font-semibold text-brand hover:underline">Linda Whiteside</a>, MA, LPCC, License #11764 | Reviewed <time datetime="2026-11-25">25 November 2026</time></p>
+        <!-- Trust badges: auto-scrolling strip (two identical sets for a seamless loop) -->
+        <div class="h-12 w-full max-w-[640px] [-webkit-mask-image:linear-gradient(90deg,#000_80%,transparent)] [mask-image:linear-gradient(90deg,#000_80%,transparent)] overflow-hidden rounded-lg bg-gradient-to-r from-white/55 via-white/55 via-[62%] to-white/0">
+          <ul class="flex h-full w-max animate-marquee items-center pl-[18px] text-[15px] leading-[22px] hover:[animation-play-state:paused]" aria-label="Accreditations">
+                <li class="flex shrink-0 items-center gap-3.5 pr-3.5">
+                  <span class="flex items-center gap-2"><img src="assets/badge-jc-icon.png" alt="" class="size-7 rounded-full object-contain" /><a href="https://www.jointcommission.org/en-us/about-us/recognizing-excellence/find-accredited-organizations/677132" target="_blank" rel="noopener" class="font-semibold text-ink/85 hover:text-brand">Joint Commission accredited</a></span>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                  <span class="flex items-center gap-2"><img src="assets/badge-ls-icon.png" alt="" class="size-7 rounded-full object-contain" /><a href="https://www.legitscript.com/websites/?checker_keywords=nuviewtreatment.com" target="_blank" rel="noopener" class="font-semibold text-ink/85 hover:text-brand">LegitScript approved</a></span>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                  <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="font-semibold text-ink/85 hover:text-brand">DHCS-Certified</a>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                </li>
+                <li class="flex shrink-0 items-center gap-3.5 pr-3.5" aria-hidden="true">
+                  <span class="flex items-center gap-2"><img src="assets/badge-jc-icon.png" alt="" class="size-7 rounded-full object-contain" /><a href="https://www.jointcommission.org/en-us/about-us/recognizing-excellence/find-accredited-organizations/677132" target="_blank" rel="noopener" tabindex="-1" class="font-semibold text-ink/85 hover:text-brand">Joint Commission accredited</a></span>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                  <span class="flex items-center gap-2"><img src="assets/badge-ls-icon.png" alt="" class="size-7 rounded-full object-contain" /><a href="https://www.legitscript.com/websites/?checker_keywords=nuviewtreatment.com" target="_blank" rel="noopener" tabindex="-1" class="font-semibold text-ink/85 hover:text-brand">LegitScript approved</a></span>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                  <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" tabindex="-1" class="font-semibold text-ink/85 hover:text-brand">DHCS-Certified</a>
+                  <span class="text-ink/50" aria-hidden="true">•</span>
+                </li>
+          </ul>
+        </div>
+      </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ============ IF YOU NEED HELP RIGHT NOW (crisis banner) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-5 rounded-3xl border-[1.5px] border-brand bg-white px-6 py-8 sm:flex-row sm:items-center sm:gap-8 sm:px-10 sm:py-10 xl:px-14">
+        <span class="flex size-14 shrink-0 items-center justify-center rounded-full bg-[#e6f9f7]"><img src="assets/icon-crisis-shield.svg" alt="" class="size-8" /></span>
+        <div class="flex flex-col gap-2 text-[#141515]">
+          <h2 class="font-serif text-[22px] font-medium leading-[30px] sm:text-[28px] sm:leading-9">If You Need Help Right Now</h2>
+          <p class="body-text text-[#141515]/85">If you or someone you know requires immediate emergency services, call <a href="tel:911" class="font-semibold underline hover:text-brand">9-1-1</a> or the <a href="tel:988" class="font-semibold underline hover:text-brand">9-8-8</a> Suicide &amp; Crisis Lifeline. For the San Bernardino County 24/7 crisis line, call <a href="tel:18887431478" class="font-semibold underline hover:text-brand">1-888-743-1478</a> (Behavioral Health Helpline) or <a href="tel:18003980018" class="font-semibold underline hover:text-brand">1-800-398-0018</a> (Mobile Crisis).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GETTING MENTAL HEALTH SUPPORT IN ADELANTO (heading left, text right) ============ -->
+    <section class="wrap flex flex-col gap-6 pb-16 lg:flex-row lg:gap-16 lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 text-[#141515] lg:w-[42%] lg:shrink-0">Getting <span class="italic">Mental Health Support</span> in Adelanto</h2>
+      <div class="body-text flex flex-1 flex-col gap-4 text-[#141515]/85">
+        <p>Adelanto, in the Victor Valley of the high desert, gets its name from a Spanish word meaning "advance." If you're watching a partner, relative or close friend struggle, you may be wondering how to help them take a first step forward.</p>
+        <p>Changes can be subtle at first. Someone might pull away from people, lose interest in things they used to enjoy or seem wound up all the time. You don't need to be certain what's wrong before reaching out on their behalf.</p>
+        <p>At NuView, treatment draws on approaches research supports, including individual therapy, skills training for handling stress and difficult emotions, and relapse prevention so gains hold once things improve. The focus includes healthier relationships, which matters for the whole household.</p>
+      </div>
+    </section>
+
+    <!-- ============ NEED SOMEONE TO TALK TO (two outlined cards) ============ -->
+    <section class="bg-white"><div class="wrap flex flex-col items-center gap-8 py-16 lg:py-24 xl:py-[120px] lg:gap-10">
+      <h2 class="h2 text-center text-[#141515]"><span class="italic">Need Someone</span> To Talk To?</h2>
+      <p class="body-text text-center text-[#141515]">No matter what you are going through, we are here for you. Reach out today.</p>
+      <div class="mt-2 grid w-full gap-4 md:grid-cols-2 lg:mt-2 lg:gap-6">
+        <a href="tel:3233077997" class="flex items-center gap-5 rounded-[20px] border border-brand bg-white px-6 py-7 transition-shadow hover:shadow-[0_0_25px_rgba(0,0,0,0.08)] sm:gap-6 sm:px-8 sm:py-9"><span class="relative block size-16 shrink-0"><img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" /><span class="absolute left-0 top-0 size-[52px] overflow-hidden"><span class="absolute" style="inset:20.83% 10.42%"><span class="absolute" style="inset:-2.68% -1.97%"><img src="assets/ins-who-member.svg" alt="" class="block size-full max-w-none" /></span></span></span></span><span class="font-serif text-[22px] leading-[1.25] text-[#141515] sm:text-[26px]">I’m seeking treatment for myself</span></a>
+        <a href="tel:3233077997" class="flex items-center gap-5 rounded-[20px] border border-brand bg-white px-6 py-7 transition-shadow hover:shadow-[0_0_25px_rgba(0,0,0,0.08)] sm:gap-6 sm:px-8 sm:py-9"><span class="relative block size-16 shrink-0"><img src="assets/icon-tint.svg" alt="" class="absolute left-6 top-6 size-9" /><span class="absolute left-0 top-0 size-[52px] overflow-hidden"><span class="absolute" style="inset:12.08% 15.83% 14.58% 10.42%"><span class="absolute" style="inset:-2.13% -2.12%"><img src="assets/tp-family.svg" alt="" class="block size-full max-w-none" /></span></span></span></span><span class="font-serif text-[22px] leading-[1.25] text-[#141515] sm:text-[26px]">I’m seeking information for a friend or family member</span></a>
+      </div>
+    </div></section>
+
+    <!-- ============ WHAT CAN TREATMENT LOOK LIKE (text left, telehealth card right) ============ -->
+    <section class="wrap flex flex-col gap-10 py-16 lg:flex-row lg:items-start lg:gap-16 lg:py-24 xl:gap-20 xl:py-[120px]">
+      <div class="flex flex-1 flex-col gap-6">
+        <h2 class="h2 text-[#141515]">What Can <span class="italic">NuView's Mental Health Treatment</span> Look Like in Adelanto?</h2>
+        <div class="body-text flex flex-col gap-4 text-[#141515]/85">
+          <p>Adelanto sits about 95 miles from <a href="index.html" class="underline hover:text-brand">NuView</a>'s outpatient facility in Los Angeles, up in the High Desert. That's a long trip in both directions, and doing it several times a week isn't realistic for most people.</p>
+          <p>How you receive care is up to you: telehealth from home, or in-person programs in Los Angeles.</p>
+          <p>Telehealth at NuView means working with licensed clinicians over secure, HIPAA-compliant video. The care is clinician-led, personalized, and every bit as attentive as what our in-person clients receive.</p>
+          <p>For High Desert residents, it also means no Cajon Pass on treatment days. You can take part from home, keep your routine in place, and stay close to the people who support you.</p>
+          <p>If in-person care suits you better, our Los Angeles facility offers both Partial Hospitalization (PHP) and Intensive Outpatient (IOP) programs, and our team can help with questions about relocating, including recommending supportive places to stay. PHP provides more hours of support each week, and IOP offers a lighter schedule with the same clinical focus. Before you begin, a licensed clinician will assess your symptoms and needs to confirm the right level of care.</p>
+        </div>
+      </div>
+      <div class="flex flex-col gap-6 rounded-3xl bg-brand px-6 py-10 text-white sm:px-10 sm:py-12 lg:sticky lg:top-[120px] lg:w-[420px] lg:shrink-0 xl:w-[460px]">
+        <h3 class="font-serif text-[22px] font-medium leading-[30px] sm:text-2xl sm:leading-[1.25]">What You Will Need for Telehealth Treatment</h3>
+        <ul class="flex flex-col gap-3">
+          <li class="flex items-start gap-3 rounded-xl bg-white/10 px-4 py-3.5 text-[15px] leading-6 sm:text-base sm:leading-7"><img src="assets/coc-check.svg" alt="" class="size-5 shrink-0 sm:mt-0.5 sm:size-6" />A device with a camera, like a phone, tablet, or laptop</li>
+          <li class="flex items-start gap-3 rounded-xl bg-white/10 px-4 py-3.5 text-[15px] leading-6 sm:text-base sm:leading-7"><img src="assets/coc-check.svg" alt="" class="size-5 shrink-0 sm:mt-0.5 sm:size-6" />A reliable internet connection</li>
+          <li class="flex items-start gap-3 rounded-xl bg-white/10 px-4 py-3.5 text-[15px] leading-6 sm:text-base sm:leading-7"><img src="assets/coc-check.svg" alt="" class="size-5 shrink-0 sm:mt-0.5 sm:size-6" />A private area where you feel at ease</li>
+        </ul>
+        <p class="text-base leading-[1.65] text-white/90">If your video drops during a session, your clinician will call you back.</p>
+      </div>
+    </section>
+
+    <!-- ============ QUICK CHECK-IN (outlined white banner) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-8 rounded-[28px] border-[1.5px] border-brand bg-white px-6 py-10 sm:px-12 sm:py-12 lg:flex-row lg:items-center lg:gap-14 xl:px-14">
+        <div class="flex flex-1 flex-col gap-3.5 text-[#141515]">
+          <h2 class="h2">A Quick Mental Health Check-In: <span class="italic">How Are You Feeling Today?</span></h2>
+          <p class="body-text font-medium">Taking a moment to check in with yourself can make a world of difference.</p>
+          <p class="body-text text-[#141515]/85">Please take a moment to reflect on how you are feeling now. This quick mental health check-in allows you to reflect on your feelings lately. By honestly answering these questions, you will gain insight into your emotional state and can better understand the support you might need moving forward.</p>
+        </div>
+        <div class="btn-pair shrink-0"><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-checklist-white.svg" alt="" class="size-[18px]" />Take the Test</a></div>
+      </div>
+    </section>
+
+    <!-- ============ LOCAL RESOURCES (two white cards) ============ -->
+    <section class="bg-white"><div class="wrap flex flex-col gap-10 py-16 lg:gap-12 lg:py-24 xl:py-[120px]">
+      <h2 class="h2 text-center text-[#141515]">Local Resources for Your <span class="italic">Mental Health Needs</span> in Adelanto</h2>
+      <div class="grid gap-4 md:grid-cols-2 lg:gap-6">
+        <div class="flex flex-col gap-5 rounded-3xl bg-[#e6f9f7] p-6 sm:p-10">
+          <span class="pill w-fit bg-white"><img src="assets/dot-teal.svg" alt="" class="size-1.5" />24/7 Crisis &amp; Access Line</span>
+          <h3 class="font-serif text-[22px] font-medium leading-[30px] text-[#141515] sm:text-2xl sm:leading-[1.25]"><a href="https://www.google.com/maps/place/?q=place_id:ChIJlYdWkMpxw4ARm9K6wNjkLac" target="_blank" rel="noopener noreferrer" class="hover:text-brand">San Bernardino County Department of Behavioral Health</a></h3>
+          <p class="body-text text-[#141515]/85">Both lines are available 24/7. You can also text <a href="sms:9094200560" class="font-semibold underline hover:text-brand">(909) 420-0560</a>.</p>
+          <p class="body-text text-[#141515]">Behavioral Health Helpline <a href="tel:18887431478" class="font-semibold underline hover:text-brand">1-888-743-1478</a> or Mobile Crisis <a href="tel:18003980018" class="font-semibold underline hover:text-brand">1-800-398-0018</a></p>
+        </div>
+        <div class="flex flex-col gap-5 rounded-3xl bg-[#e6f9f7] p-6 sm:p-10">
+          <span class="pill w-fit bg-white"><img src="assets/dot-teal.svg" alt="" class="size-1.5" />Police Department (Non-Emergency)</span>
+          <h3 class="font-serif text-[22px] font-medium leading-[30px] text-[#141515] sm:text-2xl sm:leading-[1.25]">San Bernardino County Sheriff – Victor Valley Station</h3>
+          <p class="body-text text-[#141515]/85">11613 Bartlett Ave, Adelanto, CA 92301</p>
+          <p class="body-text"><a href="tel:7605526800" class="font-semibold underline hover:text-brand">(760) 552-6800</a></p>
+        </div>
+      </div>
+    </div></section>
+
+    <!-- ============ BEHAVIORAL HEALTH SUPPORT SYSTEMS (text + link buttons) ============ -->
+    <section class="wrap flex flex-col items-center gap-8 py-16 text-center lg:py-24 xl:py-[120px]">
+      <h2 class="h2 text-[#141515]">Behavioral Health <span class="italic">Support Systems</span></h2>
+      <p class="body-text max-w-[1000px] text-[#141515]/85">Residents of Adelanto looking for free, ongoing support can connect with several established community organizations. Alcoholics Anonymous has meetings nearby, SMART Recovery offers skills-focused sessions in person or online, and NAMI provides peer support and mental health resources for individuals and their families.</p>
+      <div class="btn-pair sm:justify-center">
+        <a href="https://www.nami.org/find-your-local-nami/california/" target="_blank" rel="noopener" class="btn-outline">NAMI California</a>
+        <a href="https://meetings.smartrecovery.org/meetings/?coordinates=50&amp;location=coords%3A34.58277%2C-117.40922%7CCalifornia%7CAdelanto%2C+CA" target="_blank" rel="noopener" class="btn-outline">SMART Recovery Meetings in Adelanto</a>
+        <a href="https://www.aa.org/find-aa/north-america?dist_center%5Bcoordinates%5D%5Blat%5D=34.58277&amp;dist_center%5Bcoordinates%5D%5Blng%5D=-117.40922&amp;dist_center%5Bgeocoder%5D%5Bgeolocation_geocoder_address%5D=Adelanto%2C+CA%2C+USA&amp;dist=300" target="_blank" rel="noopener" class="btn-outline">AA Meetings in Adelanto</a>
+      </div>
+    </section>
+
+    <!-- ============ WHOLE-PERSON HEALING (text left, place card right) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="flex flex-col gap-8 rounded-3xl bg-[#e6f9f7] px-6 py-10 sm:px-12 sm:py-14 lg:flex-row lg:items-center lg:gap-14 xl:px-16 xl:py-[72px]">
+        <div class="flex flex-1 flex-col gap-5 text-[#141515]">
+          <h2 class="h2">A Whole-Person <span class="italic">Healing Experience</span> in Adelanto, CA</h2>
+          <p class="body-text text-[#141515]/85">Healing does not happen in isolation - it is shaped by the environment around you. Adelanto offers experiences that can become part of the healing itself, allowing you to build habits for a healthier, more fulfilling life.</p>
+        </div>
+        <div class="flex flex-col gap-4 rounded-2xl bg-white p-6 shadow-[0_0_50px_rgba(0,0,0,0.05)] sm:p-8 lg:w-[420px] lg:shrink-0">
+          <h3 class="font-serif text-[22px] font-medium leading-[30px] text-[#141515] sm:text-2xl sm:leading-[1.25]">Cultural and Social Experiences in Adelanto</h3>
+          <p class="text-[18px] font-semibold leading-7 text-[#141515]"><a href="https://www.google.com/maps/place/?q=place_id:ChIJ3-dhAspxw4AR12fRc5HaHRo" target="_blank" rel="noopener noreferrer" class="underline hover:text-brand">Adelanto Branch Library</a></p>
+          <p class="text-base leading-[1.65] text-[#141515]/85">11497 Bartlett Ave, Adelanto, CA 92301</p>
+          <p class="text-base leading-[1.65]"><a href="tel:7602438530" class="font-semibold underline hover:text-brand">(760) 243-8530</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS (slider) ============ -->
+    <section class="wrap flex flex-col items-center gap-12 pb-16 lg:pb-24 xl:pb-[120px]" data-slider>
+      <div class="flex flex-col items-center gap-6 text-center">
+        <span class="pill"><img src="assets/dot-teal.svg" alt="" class="size-1.5" />Testimonial</span>
+        <h2 class="h2 text-[#141515]">Testimonials: <span class="italic">Real Stories, Real Healing</span></h2>
+      </div>
+      <div class="no-scrollbar w-full snap-x snap-mandatory overflow-x-auto" data-track>
+        <div class="flex gap-6 lg:gap-12">
+          <article class="flex w-full shrink-0 snap-start flex-col gap-6 rounded-xl bg-white p-6 sm:p-10 lg:w-[calc(50%-24px)] xl:p-12" data-card>
+            <img src="assets/icon-quote.svg" alt="" class="size-12 rotate-180" />
+            <div class="flex flex-col gap-3">
+              <p class="font-serif text-[22px] font-medium capitalize leading-[30px] text-muted sm:text-2xl sm:leading-8">Andrew Stevens</p>
+              <div class="flex items-center gap-5"><span class="text-[18px] font-semibold leading-7">5.0</span><img src="assets/stars.svg" alt="5 out of 5 stars" class="h-4 w-[114.5px]" /></div>
+            </div>
+            <img src="assets/line-testimonial.svg" alt="" class="h-px w-full" />
+            <div class="body-text flex flex-col gap-3"><p>Absolutely can’t say enough great things about NuView. The individual therapy I received was top tier. The group sessions were very informative. And the case management and doctor here are awesome. They even have outings every week, which is great for having some fun while healing. I made some great friends here as well that I can rely on for life. Thank you NuView for everything you’ve done for me and others. 100% recommend this place for anyone struggling and needs help to get back on the right track.</p></div>
+          </article>
+          <article class="flex w-full shrink-0 snap-start flex-col gap-6 rounded-xl bg-white p-6 sm:p-10 lg:w-[calc(50%-24px)] xl:p-12" data-card>
+            <img src="assets/icon-quote.svg" alt="" class="size-12 rotate-180" />
+            <div class="flex flex-col gap-3">
+              <p class="font-serif text-[22px] font-medium capitalize leading-[30px] text-muted sm:text-2xl sm:leading-8">Anna Grant</p>
+              <div class="flex items-center gap-5"><span class="text-[18px] font-semibold leading-7">5.0</span><img src="assets/stars.svg" alt="5 out of 5 stars" class="h-4 w-[114.5px]" /></div>
+            </div>
+            <img src="assets/line-testimonial.svg" alt="" class="h-px w-full" />
+            <div class="body-text flex flex-col gap-3"><p>Definitely the best and probably the last treatment center I'll be going to. They've got everything I need here, from amazing staff at the front desk, in admissions, to therapists and doctors, and the instructors have taught me everything from my own brain chemistry to boxing and surfing. They've helped me with my mental illness as well as finding my footing in life again with work and school, can't recommend enough.</p></div>
+          </article>
+          <article class="flex w-full shrink-0 snap-start flex-col gap-6 rounded-xl bg-white p-6 sm:p-10 lg:w-[calc(50%-24px)] xl:p-12" data-card>
+            <img src="assets/icon-quote.svg" alt="" class="size-12 rotate-180" />
+            <div class="flex flex-col gap-3">
+              <p class="font-serif text-[22px] font-medium capitalize leading-[30px] text-muted sm:text-2xl sm:leading-8">Noah Jumnainpol</p>
+              <div class="flex items-center gap-5"><span class="text-[18px] font-semibold leading-7">5.0</span><img src="assets/stars.svg" alt="5 out of 5 stars" class="h-4 w-[114.5px]" /></div>
+            </div>
+            <img src="assets/line-testimonial.svg" alt="" class="h-px w-full" />
+            <div class="body-text flex flex-col gap-3"><p>Our road to recovery has been bumpy, and my husband has been to several facilities before discovering NuView IOP. He felt truly seen and heard, not just like a dollar sign. The care they have for their residents is clear in the holistic programs they offer, addressing physical, mental, emotional, and spiritual well-being. They don’t miss a thing.They also make sure you and your family are ready to tackle the challenges of returning to daily life. I highly recommend NuView to anyone looking for a treatment center, look no further. 🥰</p></div>
+          </article>
+          <article class="flex w-full shrink-0 snap-start flex-col gap-6 rounded-xl bg-white p-6 sm:p-10 lg:w-[calc(50%-24px)] xl:p-12" data-card>
+            <img src="assets/icon-quote.svg" alt="" class="size-12 rotate-180" />
+            <div class="flex flex-col gap-3">
+              <p class="font-serif text-[22px] font-medium capitalize leading-[30px] text-muted sm:text-2xl sm:leading-8">Tylin Fuller Walker</p>
+              <div class="flex items-center gap-5"><span class="text-[18px] font-semibold leading-7">5.0</span><img src="assets/stars.svg" alt="5 out of 5 stars" class="h-4 w-[114.5px]" /></div>
+            </div>
+            <img src="assets/line-testimonial.svg" alt="" class="h-px w-full" />
+            <div class="body-text flex flex-col gap-3"><p>So sad to have to move on one day, but I know I'll be okay because of everything NuView has given me! I'm better today based on the work that was poured into me here! I love every part of this place! Genuinely, the best parts of my week. From staff, to facility, to patients, just all around pure and healing energy.</p><p>Thank you NuView Fam!</p><p>Forever grateful,</p><p>Ty 💋♥️💪🏾</p></div>
+          </article>
+          <article class="flex w-full shrink-0 snap-start flex-col gap-6 rounded-xl bg-white p-6 sm:p-10 lg:w-[calc(50%-24px)] xl:p-12" data-card>
+            <img src="assets/icon-quote.svg" alt="" class="size-12 rotate-180" />
+            <div class="flex flex-col gap-3">
+              <p class="font-serif text-[22px] font-medium capitalize leading-[30px] text-muted sm:text-2xl sm:leading-8">Damien Trump</p>
+              <div class="flex items-center gap-5"><span class="text-[18px] font-semibold leading-7">5.0</span><img src="assets/stars.svg" alt="5 out of 5 stars" class="h-4 w-[114.5px]" /></div>
+            </div>
+            <img src="assets/line-testimonial.svg" alt="" class="h-px w-full" />
+            <div class="body-text flex flex-col gap-3"><p>I can’t thank the NuView Treatment Center LA staff enough! From the start, they made me feel safe and supported on my journey to recovery. Justin and Ali, who have faced similar struggles, really made me feel understood. They tailor the programs to meet our specific needs, showing how much they genuinely care about each individual.</p><p>The counseling and family therapy sessions have been incredibly valuable for my recovery and for my family members. They provide a space where I can openly address my challenges and get meaningful support. I’ve seen significant progress in understanding myself and I have rebuilt my relationship with my loved ones.</p><p>I wholeheartedly recommend NuView Treatment Center LA to anyone seeking help. Their compassionate approach and effective programs make a real difference. Keep up the fantastic work, NuView Team! Your dedication is truly inspiring. 💪✨</p></div>
+          </article>
+        </div>
+      </div>
+      <div class="flex gap-4">
+        <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+        <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
+      </div>
+      <p class="text-center text-sm leading-6 text-muted">Reviews are from verified Google reviewers. Individual experiences vary, and results are not guaranteed.</p>
+    </section>
+
+    <!-- ============ MEET YOUR CARE TEAM (filter tabs + slider) ============ -->
+    <!-- Filter chips are radios; the <style> in the head hides cards whose data-team does not match the checked chip. -->
+    <section class="team-filter bg-white"><div class="wrap flex flex-col items-center gap-10 py-16 lg:gap-12 lg:py-24 xl:py-[120px]" data-slider>
+      <h2 class="h2 text-center text-[#141515]">Meet Your <span class="italic">Care Team</span></h2>
+      <div class="no-scrollbar flex max-w-full gap-2 overflow-x-auto" role="radiogroup" aria-label="Filter team">
+        <label class="flex shrink-0 cursor-pointer items-center rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40"><input type="radio" name="team-filter" value="all" class="sr-only" checked />All</label>
+        <label class="flex shrink-0 cursor-pointer items-center rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40"><input type="radio" name="team-filter" value="leadership" class="sr-only" />Leadership</label>
+        <label class="flex shrink-0 cursor-pointer items-center rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40"><input type="radio" name="team-filter" value="operations-team" class="sr-only" />Operations Team</label>
+        <label class="flex shrink-0 cursor-pointer items-center rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40"><input type="radio" name="team-filter" value="clinical-team" class="sr-only" />Clinical Team</label>
+        <label class="flex shrink-0 cursor-pointer items-center rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand has-[:checked]:border-brand has-[:checked]:bg-brand has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand/40"><input type="radio" name="team-filter" value="medical-professionals" class="sr-only" />Medical Professionals</label>
+      </div>
+      <div class="no-scrollbar -my-10 w-full snap-x snap-mandatory overflow-x-auto py-10" data-track>
+        <div class="flex gap-4">
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card data-team="leadership">
+            <img src="assets/team-justin-cohen.jpg" alt="Justin Cohen, CADC II" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-[30px] text-white sm:text-[26px] sm:leading-8">Justin Cohen, CADC II</h3>
+              <p class="text-[15px] leading-7 text-white/85">Executive Director</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/justin-cohen" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Justin Cohen, CADC II, Executive Director"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card data-team="clinical-team">
+            <img src="assets/team-linda-whiteside.jpg" alt="Linda Whiteside" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-[30px] text-white sm:text-[26px] sm:leading-8">Linda Whiteside</h3>
+              <p class="text-[15px] leading-7 text-white/85">Clinical Supervisor</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/linda-whiteside" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Linda Whiteside, Clinical Supervisor"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card data-team="leadership operations-team">
+            <img src="assets/team-carolina-najera.jpg" alt="Carolina Najera" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-[30px] text-white sm:text-[26px] sm:leading-8">Carolina Najera</h3>
+              <p class="text-[15px] leading-7 text-white/85">Operations Manager</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/carolina-najera" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Carolina Najera, Operations Manager"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card data-team="clinical-team">
+            <img src="assets/team-alena-voss.jpg" alt="Alena Voss" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-[30px] text-white sm:text-[26px] sm:leading-8">Alena Voss</h3>
+              <p class="text-[15px] leading-7 text-white/85">Lead Therapist</p>
+            </div>
+            <a href="our-staff/alena-voss.html" class="absolute inset-0 z-10" aria-label="Alena Voss, Lead Therapist"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card data-team="operations-team">
+            <img src="assets/team-daniel-lathrop.jpg" alt="Daniel Lathrop" class="absolute max-w-none object-cover" style="left:-5.56%;top:-11.11%;width:111.11%;height:111.11%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-[30px] text-white sm:text-[26px] sm:leading-8">Daniel Lathrop</h3>
+              <p class="text-[15px] leading-7 text-white/85">Director of Business Development and Admissions</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/daniel-lathrop" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Daniel Lathrop, Director of Business Development and Admissions"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card data-team="medical-professionals">
+            <img src="assets/team-ryan-peterson.jpg" alt="Dr. Ryan Peterson" class="absolute max-w-none object-cover" style="left:0;top:-60px;width:100%;height:calc(100% + 60px)" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-[30px] text-white sm:text-[26px] sm:leading-8">Dr. Ryan Peterson</h3>
+              <p class="text-[15px] leading-7 text-white/85">Physician</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/dr-ryan-peterson" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Dr. Ryan Peterson, Physician"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card data-team="">
+            <img src="assets/team-joseph-mwangi.jpg" alt="Joseph Mwangi, PMHNP-BC" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-[30px] text-white sm:text-[26px] sm:leading-8">Joseph Mwangi, PMHNP-BC</h3>
+              <p class="text-[15px] leading-7 text-white/85">Psychiatric Practitioner</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/joseph-mwangi" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Joseph Mwangi, PMHNP-BC, Psychiatric Practitioner"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card data-team="clinical-team">
+            <img src="assets/team-julia-gache.jpg" alt="Julia Gache" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-[30px] text-white sm:text-[26px] sm:leading-8">Julia Gache</h3>
+              <p class="text-[15px] leading-7 text-white/85">Primary Therapist</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/julia-gache" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Julia Gache, Primary Therapist"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card data-team="clinical-team">
+            <img src="assets/team-ross-williams.jpg" alt="Ross Williams" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-[30px] text-white sm:text-[26px] sm:leading-8">Ross Williams</h3>
+              <p class="text-[15px] leading-7 text-white/85">Primary Therapist</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/ross-williams" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Ross Williams, Primary Therapist"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card data-team="operations-team">
+            <img src="assets/team-antonio-hill.jpg" alt="Antonio Hill" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-[30px] text-white sm:text-[26px] sm:leading-8">Antonio Hill</h3>
+              <p class="text-[15px] leading-7 text-white/85">Intake Coordinator</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/antonio-hill" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Antonio Hill, Intake Coordinator"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card data-team="operations-team">
+            <img src="assets/team-dakota-kreger.jpg" alt="Dakota Kreger" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-[30px] text-white sm:text-[26px] sm:leading-8">Dakota Kreger</h3>
+              <p class="text-[15px] leading-7 text-white/85">Behavioral Health Technician</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/dakota-kreger" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Dakota Kreger, Behavioral Health Technician"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card data-team="operations-team">
+            <img src="assets/team-thomas-green.jpg" alt="Thomas Green" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-[30px] text-white sm:text-[26px] sm:leading-8">Thomas Green</h3>
+              <p class="text-[15px] leading-7 text-white/85">Case Manager</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/thomas-green" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Thomas Green, Case Manager"></a>
+          </article>
+          <article class="relative aspect-[416/600] w-[85%] shrink-0 snap-start overflow-hidden rounded-[32px] bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] sm:w-[calc(50%-8px)] lg:w-[calc((100%-32px)/3)]" data-card data-team="clinical-team">
+            <img src="assets/team-cesar-resendiz.jpg" alt="Cesar Resendiz" class="absolute max-w-none object-cover" style="inset:0;width:100%;height:100%" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 h-[194px] backdrop-blur-[8px] [-webkit-mask-image:linear-gradient(to_bottom,transparent,#000_55%)] [mask-image:linear-gradient(to_bottom,transparent,#000_55%)]"></div>
+            <div class="absolute inset-x-0 bottom-0 flex h-[194px] flex-col items-center justify-end gap-2 bg-gradient-to-b from-[rgba(13,13,13,0)] via-[rgba(13,13,13,0.35)] to-[rgba(13,13,13,0.72)] p-6 text-center">
+              <h3 class="font-serif text-[22px] font-medium capitalize leading-[30px] text-white sm:text-[26px] sm:leading-8">Cesar Resendiz</h3>
+              <p class="text-[15px] leading-7 text-white/85">Clinical Care Manager</p>
+            </div>
+            <a href="https://nuviewtreatment.com/our-staff/cesar-resendiz" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Cesar Resendiz, Clinical Care Manager"></a>
+          </article>
+        </div>
+      </div>
+      <div class="flex gap-4">
+        <button type="button" class="arrow-prev" data-prev aria-label="Previous"><img src="assets/arrow-left-24.svg" alt="" class="size-6" /></button>
+        <button type="button" class="arrow-next" data-next aria-label="Next"><img src="assets/arrow-right-24-flipped.svg" alt="" class="size-6 -scale-x-100" /></button>
+      </div>
+    </div></section>
+
+    <!-- ============ INSURANCE AND PAYMENT (in-network vs out-of-network) ============ -->
+    <section id="verify-insurance" class="wrap flex scroll-mt-28 flex-col items-center gap-10 py-16 lg:gap-12 lg:py-24 xl:py-[120px]">
+      <div class="flex max-w-[1100px] flex-col items-center gap-5 text-center text-[#141515]">
+        <h2 class="h2">Insurance <span class="italic">and Payment</span></h2>
+        <p class="body-text text-[#141515]/85">NuView holds direct contracts with major private insurance companies. If your plan is with another insurer, you may be able to use out-of-network benefits, which can also contribute significantly to your treatment:</p>
+      </div>
+      <div class="grid w-full gap-6 lg:grid-cols-2">
+        <div class="flex flex-col items-start gap-5 rounded-3xl bg-brand p-6 text-white sm:p-12">
+          <span class="pill bg-white/[0.16] tracking-[1.04px] text-white"><span class="size-1.5 rounded-full bg-current"></span>In-Network</span>
+          <h3 class="font-serif text-[22px] font-medium leading-[30px] sm:text-[32px] sm:leading-[1.25]">In-Network Insurance Providers</h3>
+          <p class="text-base leading-[1.5] text-white/85 sm:text-[17px]">In-network insurance providers are those NuView has direct contracts with, which typically means lower out-of-pocket costs and a simpler billing process for your treatment:</p>
+          <ul class="flex flex-col gap-3 text-base leading-[1.45] sm:text-[17px]">
+            <li class="flex items-start gap-3"><img src="assets/ins-check-white.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="https://nuviewtreatment.com/insurance/pinnacle-claims-management" target="_blank" rel="noopener" class="underline hover:text-[#bff0ea]">Pinnacle Claims Management</a></span></li>
+            <li class="flex items-start gap-3"><img src="assets/ins-check-white.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="https://nuviewtreatment.com/insurance/prime-healthcare" target="_blank" rel="noopener" class="underline hover:text-[#bff0ea]">Prime Healthcare</a></span></li>
+            <li class="flex items-start gap-3"><img src="assets/ins-check-white.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="https://nuviewtreatment.com/insurance/triwest-va-community-care-network" target="_blank" rel="noopener" class="underline hover:text-[#bff0ea]">VA Community Care Network (CCN) through TriWest</a></span></li>
+            <li class="flex items-start gap-3"><img src="assets/ins-check-white.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="https://nuviewtreatment.com/insurance/western-growers-health" target="_blank" rel="noopener" class="underline hover:text-[#bff0ea]">Western Growers Health</a></span></li>
+          </ul>
+        </div>
+        <div class="flex flex-col items-start gap-5 rounded-3xl border border-brand/[0.12] bg-white p-6 text-[#141515] sm:p-12">
+          <span class="pill tracking-[1.04px]"><span class="size-1.5 rounded-full bg-current"></span>Out-of-Network</span>
+          <h3 class="font-serif text-[22px] font-medium leading-[30px] sm:text-[32px] sm:leading-[1.25]">Out-of-Network Insurance Providers</h3>
+          <p class="text-base leading-[1.5] text-[#141515]/80 sm:text-[17px]">Out-of-network insurance providers are those NuView does not have direct contracts with, but that can still provide meaningful benefits toward your treatment:</p>
+          <ul class="flex flex-col gap-3 text-base leading-[1.45] sm:text-[17px]">
+            <li class="flex items-start gap-3"><img src="assets/ins-check-teal.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="insurance/aetna.html" class="underline hover:text-brand">Aetna</a></span></li>
+            <li class="flex items-start gap-3"><img src="assets/ins-check-teal.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="https://nuviewtreatment.com/insurance/amerihealth" target="_blank" rel="noopener" class="underline hover:text-brand">AmeriHealth (Beacon)</a></span></li>
+            <li class="flex items-start gap-3"><img src="assets/ins-check-teal.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="https://nuviewtreatment.com/insurance/elevance-health" target="_blank" rel="noopener" class="underline hover:text-brand">Elevance Health (formerly Anthem)</a></span></li>
+            <li class="flex items-start gap-3"><img src="assets/ins-check-teal.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="https://nuviewtreatment.com/insurance/blue-cross-blue-shield" target="_blank" rel="noopener" class="underline hover:text-brand">Blue Cross Blue Shield plans nationwide (via BlueCard)</a></span></li>
+            <li class="flex items-start gap-3"><img src="assets/ins-check-teal.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="https://nuviewtreatment.com/insurance/cigna" target="_blank" rel="noopener" class="underline hover:text-brand">Cigna</a></span></li>
+            <li class="flex items-start gap-3"><img src="assets/ins-check-teal.svg" alt="" class="mt-[3px] size-[22px] shrink-0" /><span><a href="https://nuviewtreatment.com/insurance/tufts-health-plan" target="_blank" rel="noopener" class="underline hover:text-brand">Tufts Health Plan</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="btn-pair sm:justify-center"><a href="insurance.html" class="btn-primary"><img src="assets/icon-shield-white.svg" alt="" class="size-4 -scale-x-100" />Verify Insurance</a></div>
+    </section>
+
+    <!-- ============ INSURANCE PARTNERS (logo marquee) ============ -->
+    <section class="mx-auto flex w-full max-w-[1440px] flex-col items-center gap-6 px-5 pb-16 sm:px-8 lg:px-[120px] lg:pb-24 xl:pb-[120px]">
+      <div class="flex w-full flex-col items-center gap-6 text-center">
+        <h2 class="h2 max-w-[1184px] text-ink">We Accept Most <span class="italic">Private Insurance Policies</span></h2>
+        <img src="assets/line-insurance.svg" alt="" class="h-px w-full" />
+      </div>
+        <div class="insurance-mask h-9 w-full overflow-hidden" aria-label="Accepted insurance providers">
+          <div class="flex w-max animate-marquee hover:[animation-play-state:paused]">
+            <!-- set A -->
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[157px] overflow-hidden"><img src="assets/logo-bluecross.png" alt="BlueCross BlueShield" class="absolute max-w-none" style="height:152.23%;left:-5.71%;top:-31.51%;width:111.01%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[86px] overflow-hidden"><img src="assets/logo-cigna.png" alt="Cigna" class="absolute max-w-none" style="height:147.71%;left:-11.02%;top:-28.84%;width:117.43%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[119px] overflow-hidden"><img src="assets/logo-amerihealth.png" alt="AmeriHealth" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[132px] overflow-hidden"><img src="assets/logo-aetna.png" alt="Aetna" class="absolute max-w-none" style="height:193.55%;left:-12.34%;top:-38.71%;width:118.52%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[189px] overflow-hidden"><img src="assets/logo-anthem.png" alt="Anthem" class="absolute max-w-none" style="height:300%;left:0;top:-100%;width:100%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[120px] overflow-hidden"><img src="assets/logo-tricare.png" alt="TRICARE" class="absolute max-w-none" style="height:333.33%;left:0;top:-116.67%;width:100%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center"><div class="relative h-9 w-[161px] overflow-hidden"><img src="assets/logo-image18.png" alt="Insurance provider" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
+            <!-- set B (duplicate for seamless loop) -->
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[157px] overflow-hidden"><img src="assets/logo-bluecross.png" alt="" class="absolute max-w-none" style="height:152.23%;left:-5.71%;top:-31.51%;width:111.01%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[86px] overflow-hidden"><img src="assets/logo-cigna.png" alt="" class="absolute max-w-none" style="height:147.71%;left:-11.02%;top:-28.84%;width:117.43%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[119px] overflow-hidden"><img src="assets/logo-amerihealth.png" alt="" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[132px] overflow-hidden"><img src="assets/logo-aetna.png" alt="" class="absolute max-w-none" style="height:193.55%;left:-12.34%;top:-38.71%;width:118.52%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[189px] overflow-hidden"><img src="assets/logo-anthem.png" alt="" class="absolute max-w-none" style="height:300%;left:0;top:-100%;width:100%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[120px] overflow-hidden"><img src="assets/logo-tricare.png" alt="" class="absolute max-w-none" style="height:333.33%;left:0;top:-116.67%;width:100%" /></div></div>
+            <div class="flex h-9 w-[218px] shrink-0 items-center justify-center" aria-hidden="true"><div class="relative h-9 w-[161px] overflow-hidden"><img src="assets/logo-image18.png" alt="" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
+          </div>
+        </div>
+    </section>
+
+    <!-- ============ HOW TO GET STARTED (3-step timeline) ============ -->
+    <section class="bg-white"><div class="wrap flex flex-col items-center gap-12 py-16 lg:py-24 xl:py-[120px] lg:gap-16">
+      <div class="flex max-w-[1240px] flex-col items-center gap-6 text-center text-[#141515]">
+        <h2 class="h2 xl:tracking-[-0.96px]">How Can You <span class="italic">Get Started</span> With NuView?</h2>
+        <div class="body-text flex flex-col gap-4">
+          <p>Taking the first step toward healing is life-changing, which is why our team will be with you every step of the way to ensure you feel safe and comfortable.</p>
+          <p>Here is how you can begin your healing journey with us:</p>
+        </div>
+      </div>
+      <ol class="relative flex w-full flex-col lg:grid lg:grid-cols-3 lg:gap-8 lg:before:absolute lg:before:left-[calc((100%-64px)/6)] lg:before:right-[calc((100%-64px)/6)] lg:before:top-[31px] lg:before:h-0.5 lg:before:bg-brand/25 lg:before:content-['']">
+        <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">01</span>
+          <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
+            <h3 class="font-serif text-[22px] font-medium leading-[30px] text-[#141515] sm:text-2xl sm:leading-8">Reach Out</h3>
+            <p class="text-base leading-[1.6] text-[#141515]/80 sm:text-[18px]">Reach out to us at <a href="tel:3233077997" class="font-semibold underline hover:text-brand">(323) 307-7997</a>. We are here for you 24/7.</p>
+          </div>
+        </li>
+        <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">02</span>
+          <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
+            <h3 class="font-serif text-[22px] font-medium leading-[30px] text-[#141515] sm:text-2xl sm:leading-8">Clinical Assessment</h3>
+            <p class="text-base leading-[1.6] text-[#141515]/80 sm:text-[18px]">We conduct a clinical assessment by phone or video call to understand the diagnosis and your needs/goals and refer you to the right level of mental health care.</p>
+          </div>
+        </li>
+        <li class="relative flex gap-5 pb-10 before:absolute before:bottom-0 before:left-[31px] before:top-16 before:w-0.5 before:bg-brand/25 before:content-[''] last:pb-0 last:before:hidden lg:flex-col lg:items-center lg:pb-0 lg:text-center lg:before:hidden">
+          <span class="flex size-16 shrink-0 items-center justify-center rounded-full border-8 border-[#e6f9f7] bg-brand text-xl font-medium text-white">03</span>
+          <div class="flex flex-col gap-3 pt-3 lg:gap-5 lg:pt-0">
+            <h3 class="font-serif text-[22px] font-medium leading-[30px] text-[#141515] sm:text-2xl sm:leading-8">Begin Healing</h3>
+            <p class="text-base leading-[1.6] text-[#141515]/80 sm:text-[18px]">Join from home - we send a secure link and test your connection before your first session.</p>
+          </div>
+        </li>
+      </ol>
+    </div></section>
+
+    <!-- ============ ACCREDITATIONS ============ -->
+    <section class="py-16 lg:py-24 xl:py-[120px]">
+      <div class="mx-auto w-full max-w-[1440px] px-5 sm:px-8 xl:px-12">
+      <div class="flex flex-col items-center gap-12 xl:px-[120px]">
+        <div class="flex w-full flex-col gap-6">
+          <h2 class="h2 text-center">NuView Treatment Center is <span class="italic">Fully Accredited and Trusted By</span></h2>
+          <img src="assets/line-accr.svg" alt="" class="h-px w-full" />
+        </div>
+        <!-- Accreditation slider: to add a logo, copy one data-slide block -->
+        <div class="w-full" data-logo-slider>
+          <div class="no-scrollbar flex w-full snap-x snap-mandatory overflow-x-auto scroll-smooth" data-track>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[114px] overflow-hidden"><img src="assets/accr-1.png" alt="West Los Angeles Chamber of Commerce" class="absolute max-w-none" style="height:100%;left:-11.4%;top:-1.39%;width:126.32%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[144px] overflow-hidden"><img src="assets/accr-2.png" alt="LegitScript" class="absolute inset-0 size-full max-w-none object-cover" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[119px] overflow-hidden"><img src="assets/accr-3.png" alt="BBB Accredited Business A+ Rating" class="absolute max-w-none" style="height:129.73%;left:-27.93%;top:-18.25%;width:156.52%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[66px] overflow-hidden"><img src="assets/accr-4.png" alt="National Association of Addiction Treatment Providers" class="absolute max-w-none" style="height:100%;left:-56.97%;top:-1.39%;width:218.18%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[52px] overflow-hidden"><img src="assets/accr-5.png" alt="The Joint Commission Gold Seal" class="absolute max-w-none" style="height:100%;left:-87.31%;top:-1.39%;width:276.92%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><div class="relative h-12 w-[46px] overflow-hidden"><img src="assets/accr-6.png" alt="California Department of Health Care Services" class="absolute max-w-none" style="height:100%;left:-106.52%;top:-1.39%;width:313.04%" /></div></div>
+            <div class="flex h-12 shrink-0 basis-1/2 snap-start items-center justify-center sm:basis-1/3 lg:basis-1/6" data-slide><img src="assets/accr-7.webp" alt="SAMHSA - Substance Abuse and Mental Health Services Administration" class="h-12 w-auto max-w-[150px] object-contain" loading="lazy" /></div>
+          </div>
+        </div>
+        <div class="flex items-center justify-center gap-2" data-dots aria-label="Accreditation slides">
+          <img src="assets/dot-grey.svg" alt="" class="size-2" />
+          <span class="h-2 w-[72px] rounded-full bg-[#141515]"></span>
+          <img src="assets/dot-grey.svg" alt="" class="size-2" />
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <!-- ============ CTA: CHOOSE CARE YOU CAN TRUST (teal) ============ -->
+    <section class="wrap pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="relative flex flex-col items-center gap-10 overflow-hidden rounded-2xl bg-brand px-6 py-12 sm:p-12 xl:gap-12 xl:p-20">
+        <div class="relative z-10 flex max-w-[1184px] flex-col items-center gap-6 text-center text-white">
+          <h2 class="h2">Choose Care <span class="italic">You Can Trust</span></h2>
+          <div class="body-text flex flex-col gap-3">
+            <p>NuView is Joint Commission accredited, licensed by the California Department of Health Care Services (<a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore?location=34.039017%2C-118.387988%2C17" target="_blank" rel="noopener" class="underline hover:text-white/80">License 190093AP</a>), and <a href="https://www.legitscript.com/websites/?checker_keywords=nuviewtreatment.com" target="_blank" rel="noopener" class="underline hover:text-white/80">LegitScript approved</a>. So, when you reach out to us, you know you are in safe, qualified hands.</p>
+            <p>Our licensed clinical team, including <a href="https://nuviewtreatment.com/our-staff/joseph-mwangi" target="_blank" rel="noopener" class="underline hover:text-white/80">Joseph Mwangi, PMHNP-BC</a>, and <a href="https://nuviewtreatment.com/our-staff/linda-whiteside" target="_blank" rel="noopener" class="underline hover:text-white/80">Linda Whiteside, MA, LPCC</a>, works alongside the medical oversight of <a href="https://nuviewtreatment.com/our-staff/dr-ryan-peterson" target="_blank" rel="noopener" class="underline hover:text-white/80">Dr. Ryan Peterson</a> to deliver care you can rely on.</p>
+          </div>
+        </div>
+        <div class="btn-pair relative z-10 sm:justify-center">
+          <a href="our-staff.html" class="btn-white">Meet Our Team</a>
+          <a href="admission-process.html" class="btn-outline-white">Reach Out To Us Today</a>
+        </div>
+        <div class="pointer-events-none absolute right-[80px] top-[70px] size-[300px] -translate-y-1/2 translate-x-1/2 rotate-[21.29deg] sm:right-[130px] sm:top-[100px] sm:h-[461px] sm:w-[460px]" aria-hidden="true">
+          <img src="assets/cta-mark.svg" alt="" class="block size-full max-w-none" />
+        </div>
+        <div class="pointer-events-none absolute left-[-152px] top-[274px] size-[497px]" aria-hidden="true">
+          <div class="absolute" style="inset:-50.3%"><img src="assets/cta-glow.svg" alt="" class="block size-full max-w-none" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="relative pb-16 lg:pb-24 xl:pb-[120px]">
+      <div class="pointer-events-none absolute inset-x-0 top-[-217px] -z-10 h-[567px] bg-gradient-to-t from-[rgba(105,28,131,0)] from-[27.64%] via-[rgba(105,28,131,0.05)] via-[63.472%] to-[rgba(105,28,131,0)]"></div>
+      <div class="wrap flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-12 xl:gap-20">
+        <div class="flex flex-1 flex-col gap-8 lg:sticky lg:top-[120px] lg:gap-[120px]">
+          <h2 class="h2 text-[#141515]">Frequently Asked <span class="italic">Questions</span></h2>
+          <div><a href="tel:3233077997" class="btn-primary"><img src="assets/icon-phone.svg" alt="" class="size-4 -scale-x-100" />(323) 307-7997</a></div>
+        </div>
+        <div class="flex flex-1 flex-col">
+          <details class="group border-b border-muted" name="faq" open>
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#141515] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Does NuView offer trauma care to Adelanto residents?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#141515]">Yes. We provide trauma-focused care for acute trauma, chronic trauma and PTSD, and Adelanto residents can take part through telehealth. Your experiences guide how treatment is shaped.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#141515] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Does NuView offer bipolar care to Adelanto residents?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#141515]">Yes. Adelanto residents managing bipolar I, bipolar II or cyclothymic disorder can get care at NuView. A psychiatric provider is part of the team, and medication management is available alongside therapy where appropriate.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#141515] transition-colors duration-300 group-open:text-brand sm:text-[18px]">What do Adelanto residents need to set up telehealth?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#141515]">Eligible Adelanto residents book sessions with NuView, then log in from a private space to meet their clinical team on screen. Encrypted messaging and an online portal come with the program.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#141515] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Who answers when Adelanto residents call NuView?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#141515]">NuView's admissions team answers at <a href="tel:3233077997" class="font-semibold underline hover:text-brand">(323) 307-7997</a>. They listen without judgment, answer questions about care and explain what happens next.</p>
+            </div>
+          </details>
+          <details class="group border-b border-muted" name="faq">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 py-6 group-open:pb-4">
+              <span class="text-base font-semibold capitalize leading-7 text-[#141515] transition-colors duration-300 group-open:text-brand sm:text-[18px]">Can Adelanto residents get group therapy?</span>
+              <span class="relative size-10 shrink-0 sm:size-12">
+                <img src="assets/icon-faq-plus.svg" alt="" class="absolute inset-0 size-full transition duration-300 ease-out group-open:rotate-45 group-open:opacity-0" />
+                <img src="assets/icon-faq-close.svg" alt="" class="absolute inset-0 size-full -rotate-45 opacity-0 transition duration-300 ease-out group-open:rotate-0 group-open:opacity-100" />
+              </span>
+            </summary>
+            <div class="overflow-hidden">
+              <p class="body-text pb-6 text-[#141515]">Yes. NuView holds group sessions led by therapists, and Adelanto residents can join through telehealth. Groups run alongside individual therapy as part of the plan.</p>
+            </div>
+          </details>
+          <p class="pt-6 text-sm leading-6 text-muted">This content has been reviewed and edited in accordance with our editorial policy. <a href="editorial-policy.html" class="font-semibold text-brand underline">Read our editorial policy</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RELATED (link chips) ============ -->
+    <section class="wrap flex flex-col items-center gap-8 pb-16 lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 text-center text-[#141515]">Related</h2>
+      <ul class="flex flex-wrap justify-center gap-3">
+        <li><a href="https://nuviewtreatment.com/blog/anxiety-disorder" target="_blank" rel="noopener" class="flex items-center gap-2 rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand hover:text-brand">Anxiety<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-4" /></a></li>
+        <li><a href="https://nuviewtreatment.com/blog/depression-treatment" target="_blank" rel="noopener" class="flex items-center gap-2 rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand hover:text-brand">Depression<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-4" /></a></li>
+        <li><a href="https://nuviewtreatment.com/individual-therapy/trauma-focused-therapy" target="_blank" rel="noopener" class="flex items-center gap-2 rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand hover:text-brand">Trauma<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-4" /></a></li>
+        <li><a href="https://nuviewtreatment.com/blog/ptsd-treatment" target="_blank" rel="noopener" class="flex items-center gap-2 rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand hover:text-brand">PTSD<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-4" /></a></li>
+        <li><a href="https://nuviewtreatment.com/blog/bipolar-disorder" target="_blank" rel="noopener" class="flex items-center gap-2 rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand hover:text-brand">Bipolar<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-4" /></a></li>
+        <li><a href="treatment-programs/partial-hospitalization-program.html" class="flex items-center gap-2 rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand hover:text-brand">PHP<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-4" /></a></li>
+        <li><a href="treatment-programs/intensive-outpatient-program.html" class="flex items-center gap-2 rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand hover:text-brand">IOP<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-4" /></a></li>
+        <li><a href="treatment-programs/evening-iop.html" class="flex items-center gap-2 rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand hover:text-brand">Evening Track<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-4" /></a></li>
+        <li><a href="treatment-programs/telehealth.html" class="flex items-center gap-2 rounded-full border border-brand/20 bg-white px-5 py-2.5 text-[15px] font-medium leading-6 text-[#141515] transition-colors hover:border-brand hover:text-brand">Telehealth<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-4" /></a></li>
+      </ul>
+    </section>
+
+    <!-- ============ NEARBY CITIES (letter tabs) ============ -->
+    <!-- Letter tabs are radio buttons; css/site.css shows only the city cards whose data-letter matches the checked tab. -->
+    <section class="areas wrap flex flex-col items-center gap-10 pb-16 lg:pb-24 xl:pb-[120px]">
+      <h2 class="h2 text-center text-[#141515]">Nearby <span class="italic">Cities</span></h2>
+      <div class="w-full border-b border-ink/10">
+        <div class="no-scrollbar mx-auto flex w-max max-w-full gap-2 overflow-x-auto" role="radiogroup" aria-label="Filter cities by first letter">
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#7b7d7b] transition-colors hover:text-brand has-[:checked]:text-[#1C837A] has-[:checked]:shadow-[inset_0_-2px_0_#1C837A] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="a" class="sr-only" checked />A</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#7b7d7b] transition-colors hover:text-brand has-[:checked]:text-[#1C837A] has-[:checked]:shadow-[inset_0_-2px_0_#1C837A] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="b" class="sr-only" />B</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#7b7d7b] transition-colors hover:text-brand has-[:checked]:text-[#1C837A] has-[:checked]:shadow-[inset_0_-2px_0_#1C837A] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="h" class="sr-only" />H</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#7b7d7b] transition-colors hover:text-brand has-[:checked]:text-[#1C837A] has-[:checked]:shadow-[inset_0_-2px_0_#1C837A] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="l" class="sr-only" />L</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#7b7d7b] transition-colors hover:text-brand has-[:checked]:text-[#1C837A] has-[:checked]:shadow-[inset_0_-2px_0_#1C837A] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="p" class="sr-only" />P</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#7b7d7b] transition-colors hover:text-brand has-[:checked]:text-[#1C837A] has-[:checked]:shadow-[inset_0_-2px_0_#1C837A] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="r" class="sr-only" />R</label>
+          <label class="flex min-w-10 shrink-0 cursor-pointer justify-center px-3.5 py-3 text-base font-semibold leading-6 text-[#7b7d7b] transition-colors hover:text-brand has-[:checked]:text-[#1C837A] has-[:checked]:shadow-[inset_0_-2px_0_#1C837A] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-inset has-[:focus-visible]:ring-brand/40"><input type="radio" name="city-letter" value="v" class="sr-only" />V</label>
+        </div>
+      </div>
+      <ul class="flex w-full flex-wrap justify-center gap-4">
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="a"><a href="https://nuviewtreatment.com/mental-health-apple-valley" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-base font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Apple Valley<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="b"><a href="https://nuviewtreatment.com/mental-health-barstow" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-base font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Barstow<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="h"><a href="https://nuviewtreatment.com/mental-health-helendale" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-base font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Helendale<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="h"><a href="https://nuviewtreatment.com/mental-health-hesperia" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-base font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Hesperia<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="h"><a href="https://nuviewtreatment.com/mental-health-highland-california" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-base font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Highland<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="l"><a href="https://nuviewtreatment.com/mental-health-lake-arrowhead" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-base font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Lake Arrowhead<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="p"><a href="https://nuviewtreatment.com/mental-health-phelan" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-base font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Phelan<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="r"><a href="https://nuviewtreatment.com/mental-health-rialto" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-base font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Rialto<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="r"><a href="https://nuviewtreatment.com/mental-health-running-springs" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-base font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Running Springs<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="w-full sm:w-[calc((100%-48px)/3)]" data-letter="v"><a href="https://nuviewtreatment.com/mental-health-victorville" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 rounded-xl border border-brand/10 bg-white px-6 py-4 text-base font-medium leading-6 text-ink shadow-[0_0_30px_rgba(0,0,0,0.04)] transition-colors hover:border-brand">Victorville<img src="assets/icon-chevron-right-teal.svg" alt="" class="size-5" /></a></li>
+        <li class="areas-empty hidden body-text text-muted">No cities listed for this letter yet.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative bg-ink text-white">
+    <div class="mx-auto flex max-w-[1440px] flex-col gap-12 px-5 pb-12 pt-16 sm:px-8 lg:pt-24 xl:px-12 xl:pt-[120px]">
+      <div class="grid gap-12 md:grid-cols-2 xl:flex xl:items-start">
+        <div class="flex flex-col gap-4 xl:flex-1">
+          <a href="index.html" class="w-fit"><img src="assets/nuview-logo-white.svg" alt="NuView Treatment Center" width="131" height="32" class="h-8 w-[131px]" /></a>
+          <p class="body-text">NuView Treatment Center offers evidence-based, personalized care for persons facing mental health and substance use challenges. Our licensed clinicians deliver personalized services, grounded in scientific, ethical, and privacy standards to support your safety and long-term recovery.</p>
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="https://www.legitscript.com/websites/?checker_keywords=nuviewtreatment.com" target="_blank" rel="noopener"><img src="assets/badge-legitscript.png" alt="LegitScript Certified" class="h-24 w-[89px] object-cover" loading="lazy" /></a>
+            <a href="https://www.jointcommission.org/en-us/about-us/recognizing-excellence/find-accredited-organizations/677132" target="_blank" rel="noopener"><img src="assets/badge-jointcommission.png" alt="The Joint Commission National Quality Approval" class="size-24 object-cover" loading="lazy" /></a>
+            <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener"><img src="assets/badge-dhcs-white.webp" alt="California Department of Health Care Services" class="h-24 w-auto object-contain" loading="lazy" /></a>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-4 whitespace-nowrap">
+          <p class="text-[22px] font-semibold capitalize leading-8">Explore</p>
+          <ul class="flex flex-col gap-2 text-base leading-7">
+            <li><a href="index.html" class="hover:text-[#8fd6cf]">Home</a></li>
+            <li><a href="about-us.html" class="hover:text-[#8fd6cf]">About Us</a></li>
+            <li><a href="our-facility.html" class="hover:text-[#8fd6cf]">Our Facility</a></li>
+            <li><a href="what-we-treat.html" class="hover:text-[#8fd6cf]">What We Treat</a></li>
+            <li><a href="treatment-programs.html" class="hover:text-[#8fd6cf]">Treatment Programs</a></li>
+            <li><a href="https://nuviewtreatment.com/aa-meetings-los-angeles" target="_blank" rel="noopener" class="hover:text-[#8fd6cf]">AA Meetings</a></li>
+            <li><a href="admission-process.html" class="hover:text-[#8fd6cf]">Admission</a></li>
+            <li><a href="contact-us.html" class="hover:text-[#8fd6cf]">Contact Us</a></li>
+            <li><a href="blog.html" class="hover:text-[#8fd6cf]">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-4 xl:w-[305px]">
+          <p class="text-[22px] font-semibold capitalize leading-8">Find Us</p>
+          <div class="flex flex-col gap-3 text-base leading-7">
+            <div class="flex items-center gap-4"><img src="assets/footer-phone.svg" alt="" class="size-5 shrink-0" /><a href="tel:3233077997" class="hover:text-[#8fd6cf]">(323) 307-7997</a></div>
+            <div class="flex items-center gap-4"><img src="assets/footer-mail.svg" alt="" class="size-5 shrink-0" /><a href="mailto:info@nuviewtreatment.com" class="break-all hover:text-[#8fd6cf]">info@nuviewtreatment.com</a></div>
+            <div class="flex items-start gap-4">
+              <span class="relative mt-1 size-5 shrink-0 overflow-hidden"><span class="absolute" style="inset:8.33% 12.5% 0.78% 12.5%"><img src="assets/footer-location.svg" alt="" class="absolute inset-0 size-full max-w-none" /></span></span>
+              <a href="https://maps.app.goo.gl/9pTVAacDhUZpMX3v8" target="_blank" rel="noopener" class="hover:text-[#8fd6cf]">2370 S Robertson Blvd Los Angeles, CA 90034</a>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <a href="https://www.facebook.com/nuviewtreatment/" target="_blank" rel="noopener" aria-label="NuView on Facebook" class="flex size-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-brand"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="https://www.instagram.com/nuviewtc/" target="_blank" rel="noopener" aria-label="NuView on Instagram" class="flex size-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-brand"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="https://www.youtube.com/@nuviewtreatment" target="_blank" rel="noopener" aria-label="NuView on YouTube" class="flex size-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-brand"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
+            <a href="https://www.linkedin.com/company/nuview-treatment" target="_blank" rel="noopener" aria-label="NuView on LinkedIn" class="flex size-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-brand"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g fill="currentColor" stroke="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></g></svg></a>
+            <a href="https://www.tiktok.com/@nuviewtreatment" target="_blank" rel="noopener" aria-label="NuView on TikTok" class="flex size-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-brand"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+          </div>
+        </div>
+
+        <div class="xl:w-[330px]">
+          <div class="flex flex-col items-center gap-5 rounded-2xl bg-mint p-6">
+            <p class="text-center font-serif text-[22px] capitalize leading-[30px] text-[#141515] sm:text-2xl sm:leading-8">Are you covered for behavioral health treatment? Check your insurance.</p>
+            <a href="tel:3233077997" class="btn-primary">Check My Insurance</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-white/10 p-4 text-xs capitalize leading-4">
+        <p class="mb-4"><strong>Disclaimer:</strong> The information on this website is provided for general informational purposes only and describes services offered by NuView Treatment Center. It is not a substitute for professional medical advice, diagnosis, or treatment, or for a comprehensive psychiatric and physical evaluation by a licensed clinician. Do not disregard or delay seeking professional advice because of something you read on this site. Treatment plans and outcomes vary, and no specific results are guaranteed.</p>
+        <p class="mb-4">If you are experiencing an emergency, call 911 or go to the nearest emergency room. If you or someone you know is in crisis, call or text 988 (U.S. Suicide &amp; Crisis Lifeline).</p>
+        <p>See our <a href="privacy-policy.html" class="underline">Privacy Policy</a> for more information.</p>
+      </div>
+
+      <img src="assets/line-footer.svg" alt="" class="h-px w-full" />
+
+      <p class="text-center text-xs capitalize leading-6">
+        <a href="https://gis.dhcs.ca.gov/datasets/CADHCS::sud-recovery-treatment-facilities/explore" target="_blank" rel="noopener" class="font-bold underline">Certified by the State Department of Health Care Services 190093AP 11/30/2028</a><br />
+        ©2026 NuView Treatment Center. All Rights Reserved |
+        <a href="hipaa-policy.html" class="font-bold underline">HIPAA Policy</a> |
+        <a href="editorial-policy.html" class="font-bold underline">Editorial Policy</a> |
+        <a href="#cookie-settings" role="button" class="font-bold underline">Cookie Settings</a>
+      </p>
+    </div>
+  </footer>
+
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does NuView offer trauma care to Adelanto residents?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We provide trauma-focused care for acute trauma, chronic trauma and PTSD, and Adelanto residents can take part through telehealth. Your experiences guide how treatment is shaped."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does NuView offer bipolar care to Adelanto residents?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Adelanto residents managing bipolar I, bipolar II or cyclothymic disorder can get care at NuView. A psychiatric provider is part of the team, and medication management is available alongside therapy where appropriate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do Adelanto residents need to set up telehealth?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Eligible Adelanto residents book sessions with NuView, then log in from a private space to meet their clinical team on screen. Encrypted messaging and an online portal come with the program."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who answers when Adelanto residents call NuView?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NuView's admissions team answers at (323) 307-7997. They listen without judgment, answer questions about care and explain what happens next."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Adelanto residents get group therapy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. NuView holds group sessions led by therapists, and Adelanto residents can join through telehealth. Groups run alongside individual therapy as part of the plan."
+      }
+    }
+  ]
+}
+  </script>
+  <script src="js/sliders.js"></script>
+</body>
+</html>
